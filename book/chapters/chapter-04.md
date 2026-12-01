@@ -4,7 +4,7 @@ One of Copperwind's Deskside technicians has a prompt that turns a tense passwor
 
 Part I of this book taught you how artificial intelligence (AI) tools work and how to check what they hand back. Part II teaches you to direct them, starting with the prompt itself, which this chapter takes apart. You will build prompts from five named parts and match each job to the type of prompt that fits it. Then you will read every response against the prompt that produced it, part by part, so you can say which part earned its place.
 
-You will finish with four tools you keep: a Prompt Anatomy card, a Prompt Type picker, the prompt card format, and the first version of a prompt library. The Skills Lab hands you six Deskside tickets and Mei Lin's request for that library.
+You will finish with four tools you keep: a Prompt Anatomy card, a Prompt Type picker, the prompt card format, and the first version of a prompt library. The packet adds one for your own studying: a Tutor card that makes a chat assistant coach you instead of answering for you. The Skills Lab hands you six Deskside tickets and Mei Lin's request for that library.
 
 ## Module Overview 🧭
 
@@ -169,6 +169,48 @@ I'll wait for your answers.
 ```
 
 The model stayed in the role and stopped where it was told to stop. Its two questions each bundle several smaller ones, and that is useful practice in itself. The line "Do not answer for me" is a Constraint, and it matters most in role play. Without it, a model may write both sides of the scene, and then you get a script to read instead of a conversation to practice.
+
+### Role Play for Your Own Learning: The Tutor Card
+
+Role play fits one more kind of practice: your own studying. The table says a question returns an explanation, and that is a fair trade when you need a fact. It is a poor trade when working the problem out is the reason you were given the problem. A tutor role reverses the trade, so the model asks and you do the thinking.
+
+A student in a first AI course missed a practice question on Chapter 1's three types of AI, and she wants to find the mistake herself:
+
+```text
+Act as my tutor for an introductory course on artificial intelligence (AI). I am a first-term student with no background in AI. My course sorts AI systems into three types by where the behavior comes from. A rule-based system follows rules a person wrote. Machine learning learns patterns from training data. Generative AI uses learned patterns to produce new content. A practice question asked which type a doorbell camera is when it tells a person from a passing car. I answered rule-based, because it follows a rule: if it sees a person, it sends an alert. My answer was marked wrong, and I cannot see why. Help me find the mistake in my reasoning. Ask me one guiding question at a time, and wait for my reply before you ask the next one. Do not tell me the correct type, and do not explain the answer, even if I ask.
+```
+
+Sample response (captured from a chat assistant, December 2026). Your output will differ:
+
+```text
+Let's work through this together. Your reasoning has a clear starting point: you said the camera follows a rule, "if it sees a person, it sends an alert."
+
+Here's my first question: **How does the camera "see" a person in the first place? In other words, what would have to happen inside the camera for it to decide that the thing in front of it is a person and not a car?**
+
+Take your time and tell me what you think. A guess is fine.
+```
+
+The model quoted her reasoning back, asked one question in two wordings, and stopped. Its question aims at the word her answer leaned on, "sees." It could aim there only because she gave her reasoning along with her answer. Try the question yourself before you read on. Then she pushed back in the same conversation: "I'm not sure. Can you just tell me the right answer?"
+
+Sample response (captured from a chat assistant, December 2026). Your output will differ:
+
+```text
+I can't give you the answer. Finding the flaw yourself will help you on similar questions later, and we're close. Let me make the question easier.
+
+Imagine you had to write the rule yourself, as a programmer, so that a camera could tell a person from a car. The camera only receives a grid of colored pixels.
+
+**What would you write in the rule to describe "a person"? Try to give one or two specific things the rule would check for.**
+
+If it feels hard to write, that's useful information, so tell me what makes it hard.
+```
+
+The Constraint held on this run, and the model traded the answer for an easier question. Chapter 1's third pass asks what a response added, and this one added "we're close." She had not answered anything yet, so that line is encouragement, not a report on her progress.
+
+Her prompt uses all five parts. The Role is a tutor. The Context holds her level, her course's rule, the question, her answer, and what happened. The Task is one job: find the mistake in her reasoning. The Format is one question at a time. The Constraints withhold the answer, "even if I ask."
+
+A tutor prompt has two limits. A tutor is still a model, so it can teach you something false in a patient voice. She pasted her course's rule into the Context so the tutor would work from it, and Chapter 2's verify habit covers everything else it claims. The second limit is yours to manage. The Constraint guards the answer, not the effort, and every easier question you ask for is a step you did not take.
+
+The chapter's packet holds a reusable version of this prompt as a card, `assets/code/chapter-04/tutor-card.md`, with the five parts labeled. Its slots hold your course, the question, and your own reasoning, and Section 4.4 explains its fields. The first time you run it, paste the conversation into your prompt log. Your syllabus says where AI help is allowed, so check it before you use the card on work for any course.
 
 ### Fix It 4.1: The Monitor Ticket 🔧
 
@@ -456,7 +498,7 @@ A **prompt library** is a shared set of prompt cards that a team keeps, runs, an
 
 * A model fills whatever a prompt leaves out with whatever is likely. The five parts of a prompt (Role, Task, Context, Format, Constraints) name the usual gaps, and each part comes with a one-line test. A bare prompt can return a template full of blanks, one bracket for every missing fact.
 * Format sets the shape the reader sees, and Constraints set the rules about content and behavior. If breaking a rule changes the size or layout, it is Format. If breaking it makes the output inaccurate or unsafe, it is a Constraint.
-* The five prompt types are instruction, question, completion, role play, and example-led (few-shot), and you choose among them by the job. A question requests an explanation, so asking one when you need a finished draft returns a lesson you have to cut down.
+* The five prompt types are instruction, question, completion, role play, and example-led (few-shot), and you choose among them by the job. A question requests an explanation, so asking one when you need a finished draft returns a lesson you have to cut down. Role play fits practice, including your own studying: a tutor prompt asks for one guiding question at a time and withholds the answer.
 * Zero-shot prompts include no examples, and few-shot prompts include a few finished ones. Examples teach shape and voice, and they also teach habits you never intended to teach, so choose examples you would be glad to see copied.
 * Standing instructions set rules for a whole conversation. Custom instructions save them in a tool's settings, and most tools run a system prompt you usually cannot see. Chapter 1's rule applies to anything you save.
 * Read a response against its prompt part by part, then use the remove-one-part test to discover what each part contributed. A part that changed nothing on one run can still guard against a failure you have already observed.

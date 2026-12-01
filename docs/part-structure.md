@@ -183,7 +183,7 @@ conversation with a chat assistant, and check what it tells them.
 **Outcome(s):** CLO 3
 **Outline section(s):** II.A (Prompt basics), II.B (Prompt types)
 **Rigor step:** A literacy course types a question. This chapter asks for prompts built from named parts and read back against the prompt.
-**Artifacts:** the Prompt Anatomy card (the five parts, each with a one-line test), the Prompt Type picker (job to type), the prompt card format, and prompt library v1 (three to five cards for Copperwind's Deskside inbox).
+**Artifacts:** the Prompt Anatomy card (the five parts, each with a one-line test), the Prompt Type picker (job to type), the prompt card format, and prompt library v1 (three to five cards for Copperwind's Deskside inbox). Added 2026-12-01 on Mr. Vega's instruction: the Tutor card, a personal prompt card for the student's own studying (Section 4.2, outside the library and the lab).
 
 **Content:**
 
@@ -260,6 +260,14 @@ fixed here and used verbatim in every chapter, packet, and worksheet.
   input; Good output looks like (two or three criteria); Strategies
   used (added in Chapter 5); Last run (tool, date); Notes. The file
   `prompt-card-template.md` ships in every Part II packet.
+* **The Tutor card** (Chapter 4, Section 4.2, added 2026-12-01): a
+  prompt card in the standard format for the student's own studying.
+  A role play prompt casts the chat assistant as a tutor, asks for one
+  guiding question at a time, and withholds the answer, "even if I
+  ask." It is a personal card. It is not part of Copperwind's library
+  v1, no lab task uses it, and no Try It Yourself builds it (the
+  count stays locked at five). File `tutor-card.md` in the Chapter 4
+  packet only. Chapters 3 and 12 do not mention it yet.
 * **The Prompt Strategy Checklist** (Chapter 5), nine strategies in
   this order: specificity and context; examples (few-shot); output
   structure; step-by-step reasoning request; decomposition; persona

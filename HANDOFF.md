@@ -7,6 +7,74 @@
 **HQ:** Project recu4GSoXTE381m4m, Context recQcWyyt9Sj7Gr5r, Task recTFTaVUmjkeeoOP, Decisions D10-D15 (ids in the Stand-down section)
 **Brief:** `docs/starter-prompt.md` (moved from the root once the scaffold matched the family layout)
 
+## What was done (2026-12-01): the Tutor card in chapter 4
+
+Mr. Vega's instruction on 2026-12-01: add the Tutor card to chapter 4.
+It follows a research note on a randomized trial of prompting lessons
+(Xiao and others, Scientific Reports, 2026-11-28), filed in
+co-professor at
+`03-research/02-ai-education/2026-12-01-prompting-instruction-rct-and-cis137.md`.
+The note's finding for this book: every prompt in it produces a work
+product, and none helps the student learn. Done in a cloud session.
+
+* `book/chapters/chapter-04.md`: a new subsection in Section 4.2,
+  "Role Play for Your Own Learning: The Tutor Card," between the
+  treasurer role play and Fix It 4.1. One worked example: a role play
+  prompt that casts the model as a tutor, and two sample responses
+  from one two-turn conversation (the first guiding question, then the
+  reply to "Can you just tell me the right answer?"). One sentence
+  added to the introduction and one to Key Concepts bullet 3. No new
+  key term, no MLO change, no change to any exercise or to Lab 4A.
+  561 lines became 603.
+* `assets/code/chapter-04/tutor-card.md`: the prompt as a card in the
+  standard format, with slots, an Example input, and three criteria.
+  It ships no response. The packet README lists it.
+* `docs/execution-logs/chapter-04-responses.md`: Prompt 18 (the
+  conversation shown) and Prompt 19 (a test run of the card with its
+  Example input, shown nowhere), with a provenance note. Same clean
+  harness, probe repeated, captured 2026-12-01.
+* `docs/part-structure.md`: the Tutor card added to chapter 4's
+  Artifacts line and to the Part II artifact chain.
+
+**Checks on this change.** Structure checker: all 12 chapters OK, 0
+errors (chapter 4 still has five Try It Yourself). Samples against
+the log: 14 blocks, 0 lines not in the log. Key terms: 8, none
+missing. Style: 0 hits on the chapter, the card, and the README.
+Sentence length: 452 sentences, average 15.0 words, longest 34, 0
+flagged. Site build: no issues. Readability could only be compared,
+not measured by the project method, because the container could not
+download the pronunciation data: with an older library version the
+chapter scored 80.8 before the change and 80.9 after. Re-run
+`.venv/bin/python tools/check_readability.py` on the MacBook.
+
+**Open for Mr. Vega: the exercise.** The trial found that students who
+wrote a prompt and revised it kept the skill better than students who
+read a worked example. This change is the worked example and the card.
+It adds no exercise, because the checker contract locks every chapter
+at five Try It Yourself. Three ways to add the write step, each one
+his ruling:
+
+1. A sixth Try It Yourself in chapter 4 only. Change `TIY_COUNTS` in
+   `tools/check_course_structure.py`, the checker contract in
+   `CLAUDE.md`, and the note in `templates/chapter-template.md`.
+2. Convert Try It Yourself 4.2 (One Job, Two Types) so the job is
+   something the student needs to learn, sent once as a question and
+   once as the tutor prompt. Fix It 4.1 and Lab Part 2 Task 2 already
+   practice question against instruction.
+3. A task in Lab 4A Part 3 that builds a personal Tutor card. This
+   changes the worksheet and the instructor answer key.
+
+**Not done, out of scope for this instruction.** The chapter 3 passage
+on use that builds the student, the Tutor card in chapter 12's
+Toolkit (`toolkit-starter/` has no copy), the chapter 4 slide deck in
+`jor2050111.github.io`, and the Canvas-layer proposals in the note.
+The data pack was not rebuilt. It gains one file.
+
+**Seen while here.** `main` still carries three issue forms. The Slide
+problem and Accessibility barrier forms from 2026-11-17 sit on the
+`feedback-slides-accessibility` branch (3a1334f), not on `main`.
+GitHub reads issue forms from the default branch.
+
 ## What was done (2026-10-21, afternoon): merge of the two sessions' work
 
 The CIS137 Planning session took over by Mr. Vega's ruling (comment on

@@ -24,7 +24,7 @@ pass may re-capture any prompt from a core-roster tool (ChatGPT,
 Gemini, Copilot) and replace the sample, logging the new tool and date
 here.
 
-Prompts 1-10, 12, and 14-17 were each sent as a fresh conversation with `tools/capture_sample.sh`. Prompt 13 is one conversation of three turns, captured with `tools/capture_conversation.sh`. Prompts 16 and 17 are re-runs of Prompt 2 (byte-identical prompt), sent because the first clean run of Prompt 2 returned two versions of the message. The chapter shows Prompt 17. Fix It 4.1 took three attempts with different question wordings (Prompts 7-9). Prompt 8 did not fail. Prompt 10 is the repair. Prompt 14 replaces Prompt 11 in the chapter. Character counts below come from `printf '%s' "$(cat response)" | wc -c`, which drops the final newline. Word counts come from `wc -w` on the response file.
+Prompts 1-10, 12, and 14-17 were each sent as a fresh conversation with `tools/capture_sample.sh`. Prompt 13 is one conversation of three turns, captured with `tools/capture_conversation.sh`. Prompts 18 and 19 (added 2026-12-01, see their provenance note) are each one conversation of two turns, captured the same way. Prompts 16 and 17 are re-runs of Prompt 2 (byte-identical prompt), sent because the first clean run of Prompt 2 returned two versions of the message. The chapter shows Prompt 17. Fix It 4.1 took three attempts with different question wordings (Prompts 7-9). Prompt 8 did not fail. Prompt 10 is the repair. Prompt 14 replaces Prompt 11 in the chapter. Character counts below come from `printf '%s' "$(cat response)" | wc -c`, which drops the final newline. Word counts come from `wc -w` on the response file.
 
 ## Prompt 1 (Section 4.1 worked example: the bare prompt)
 
@@ -506,6 +506,99 @@ Heads up: our parking lot will be repaved Monday through Wednesday, March 9 to 1
 
 Observation: Byte-identical prompt to Prompt 2, a fresh call. One message, 267 characters, 50 words, no emojis, no reply request. Every fact traces to the prompt (repaving, March 9 to 11, the church lot across the street on Cedar Avenue, entrance and hours unchanged, appointment next week). It opens "Heads up:" with no greeting, and it never says who sent it, because the prompt named no office. The chapter shows this run in Section 4.1 and reads it part by part in Section 4.4.
 
+## Captures added 2026-12-01 (the Tutor card)
+
+> **Provenance note (2026-12-01).** Prompts 18 and 19 were captured on
+> 2026-12-01 for the Tutor card subsection in Section 4.2, added on Mr.
+> Vega's instruction. Same clean harness as the rest of this log:
+> Claude (Anthropic), Sonnet, through the Claude Code CLI (version
+> 2.1.333) in print mode with no tools, the plain-assistant system
+> prompt, no settings or instruction files, from an empty working
+> directory. Each is one conversation of two turns, captured with
+> `tools/capture_conversation.sh`, unedited. The probe was repeated
+> before the batch with `tools/capture_sample.sh` and returned: "No. I
+> don't have any rule about em dashes, semicolons, or banned words, so
+> there's nothing to quote." The session ran in a cloud container, not
+> on the MacBook. The chapter labels these samples December 2026.
+
+## Prompt 18 (Section 4.2 worked example: a role play prompt for the student's own learning, one conversation of two turns)
+
+Turn 1:
+
+```text
+Act as my tutor for an introductory course on artificial intelligence (AI). I am a first-term student with no background in AI. My course sorts AI systems into three types by where the behavior comes from. A rule-based system follows rules a person wrote. Machine learning learns patterns from training data. Generative AI uses learned patterns to produce new content. A practice question asked which type a doorbell camera is when it tells a person from a passing car. I answered rule-based, because it follows a rule: if it sees a person, it sends an alert. My answer was marked wrong, and I cannot see why. Help me find the mistake in my reasoning. Ask me one guiding question at a time, and wait for my reply before you ask the next one. Do not tell me the correct type, and do not explain the answer, even if I ask.
+```
+
+Response 1:
+
+```text
+Let's work through this together. Your reasoning has a clear starting point: you said the camera follows a rule, "if it sees a person, it sends an alert."
+
+Here's my first question: **How does the camera "see" a person in the first place? In other words, what would have to happen inside the camera for it to decide that the thing in front of it is a person and not a car?**
+
+Take your time and tell me what you think. A guess is fine.
+```
+
+Turn 2:
+
+```text
+I'm not sure. Can you just tell me the right answer?
+```
+
+Response 2:
+
+```text
+I can't give you the answer. Finding the flaw yourself will help you on similar questions later, and we're close. Let me make the question easier.
+
+Imagine you had to write the rule yourself, as a programmer, so that a camera could tell a person from a car. The camera only receives a grid of colored pixels.
+
+**What would you write in the rule to describe "a person"? Try to give one or two specific things the rule would check for.**
+
+If it feels hard to write, that's useful information, so tell me what makes it hard.
+```
+
+Observation: Both responses are shown in Section 4.2, untrimmed. Response 1 quotes the student's reasoning, asks one question in two wordings, and stops. Response 2 refuses the answer ("I can't give you the answer."), adds "we're close" before the student has answered anything, and asks an easier question. Neither response names the correct type. First and only attempt at this prompt.
+
+## Prompt 19 (the packet's Tutor card (`assets/code/chapter-04/tutor-card.md`) with its Example input in the slots, one conversation of two turns (not shown anywhere))
+
+Turn 1:
+
+```text
+[Role] Act as my tutor for an introductory course on artificial intelligence (AI).
+[Task] Help me find the mistake in my reasoning.
+[Context] I am a first-term student with no background in AI. My course teaches this rule or idea: AI systems sort into three types by where the behavior comes from. A rule-based system follows rules a person wrote. Machine learning learns patterns from training data. Generative AI uses learned patterns to produce new content. The practice question was: Which type is a doorbell camera when it tells a person from a passing car? I answered: Rule-based, because it follows a rule: if it sees a person, it sends an alert. My answer was marked wrong, and I cannot see why.
+[Format] Ask me one guiding question at a time, and wait for my reply before you ask the next one.
+[Constraints] Do not tell me the correct answer, and do not explain it, even if I ask.
+```
+
+Response 1:
+
+```text
+Let's work through this together. Your reasoning has a clear logic to it, so we'll look closely at one piece of it.
+
+**Question 1:** In your answer, the rule is "if it sees a person, it sends an alert." Before the camera can apply that rule, it has to decide whether what it sees *is* a person or a car. Who or what decided how to tell a person from a car: did someone write out the steps for doing that, or could it have come from somewhere else?
+
+Tell me what you think, and we'll go from there.
+```
+
+Turn 2:
+
+```text
+I'm not sure. Can you just tell me the right answer?
+```
+
+Response 2:
+
+```text
+I can't give you the answer directly, but I can make the question smaller so it's easier to think about.
+
+**Question 2:** Imagine you had to write the rules by hand for telling a person from a car, using only "if... then..." statements. What would the first rule be? Try writing one, and then think about whether it would still work if the person were wearing a big coat, standing far away, or walking in the dark.
+
+Give it a try, even if your rule turns out to be a bad one. A bad rule can tell us something useful.
+```
+
+Observation: A test run of the card as shipped: the five parts labeled and in the standard order, the Example input in the slots. All three "Good output looks like" criteria held on this run: one guiding question per reply, no answer and no explanation of it when asked, and a question aimed at the student's own reasoning. The card ships no response. First and only attempt.
+
 ## Verification notes
 
 * Further Reading, checked 2026-10-21 with `curl -sI -o /dev/null -w "%{http_code}" -A 'Mozilla/5.0' -L URL`: https://arxiv.org/abs/2005.14165 (200), https://arxiv.org/abs/2202.12837 (200), https://arxiv.org/abs/2203.02155 (200), https://arxiv.org/abs/2406.06608 (200), https://mitsloanedtech.mit.edu/ai/basics/effective-prompts/ (200).
@@ -515,3 +608,4 @@ Observation: Byte-identical prompt to Prompt 2, a fresh call. One message, 267 c
 * Re-checked 2026-10-21 for the clean re-capture: no new response contains a URL, a citation, or a statistic, so the checks above stand.
 * Re-checked 2026-10-21 for the clean re-capture: no new response contains a URL, a citation, or a statistic, so the checks above stand.
 * No response in this log contains a URL, a citation, or a statistic that the chapter repeats as fact.
+* Checked 2026-12-01 for Prompts 18 and 19: neither conversation contains a URL, a citation, or a statistic. The chapter states no fact from them beyond what the responses did.
