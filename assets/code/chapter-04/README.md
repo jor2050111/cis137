@@ -2,9 +2,9 @@
 
 Starter files for Chapter 4's Try It Yourself exercises and for Skills
 Lab 4A: The Deskside Prompt Library. Students open these in any text
-editor and never retype their contents. The three tool files (the
-card template, the anatomy card, and the type picker) are meant to be
-copied and reused after the course.
+editor and never retype their contents. The four tool files (the
+card template, the anatomy card, the type picker, and the Tutor card)
+are meant to be copied and reused after the course.
 
 ## Contents
 
@@ -15,6 +15,7 @@ copied and reused after the course.
 | `prompt-card-template.md` | Markdown template for one prompt card | Try It Yourself 4.3 to 4.5, Lab Part 3 |
 | `prompt-anatomy-card.md` | Markdown card listing the five parts of a prompt and their tests | Try It Yourself 4.1, Lab Part 1 |
 | `prompt-type-picker.md` | Markdown table matching jobs to prompt types | Try It Yourself 4.2, Lab Part 2 |
+| `tutor-card.md` | Markdown prompt card for the student's own studying, with slots | Section 4.2 (not a lab file) |
 
 ## File details
 
@@ -45,6 +46,14 @@ blank "Your prompt" column, and a short check to run before sending.
 question, completion, role play, and example-led) with the job each
 one fits, one example each, and what to watch for. Its "Your jobs"
 table is blank for students to fill.
+
+**tutor-card.md** is a filled prompt card for the student's own
+studying: a role play prompt that casts the chat assistant as a tutor,
+asks for one guiding question at a time, and withholds the answer. Its
+slots hold the course, the practice question, and the student's own
+reasoning. Section 4.2 shows the prompt it is built from. No lab task
+uses it, and its Strategies used and Last run fields are blank for the
+student to fill.
 
 The pack ships no AI responses. Students generate every response live
 in a tool from the course roster.
