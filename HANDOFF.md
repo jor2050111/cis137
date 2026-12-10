@@ -1,6 +1,6 @@
 # CIS137 Textbook: HANDOFF
 
-**Last updated:** 2026-12-09 (independent review of the book and the decks for the early Spring 2027 offering: 16 must-fix items, 119 Major locations, nothing changed in the book yet. Before that: 2026-10-22, evening, tickets-only contributor path, the 96.8 evaluation on 6a33f7b)
+**Last updated:** 2026-12-09 (independent review of the book and the decks for the early Spring 2027 offering: 16 must-fix items, 125 Major locations, nothing changed in the book yet. Before that: 2026-10-22, evening, tickets-only contributor path, the 96.8 evaluation on 6a33f7b)
 **Repo:** https://github.com/jor2050111/cis137
 **Live site:** https://jor2050111.github.io/cis137/
 **Task list:** cis137-fall27 (`export CLAUDE_CODE_TASK_LIST_ID=cis137-fall27`; the term is HQ Decision "First offering term")
@@ -20,14 +20,14 @@ fact. Review only. No file under `book/` or `assets/` changed.
 hold every finding with its verdict, `refresh-list.md` holds every
 time-sensitive line). HQ task recznP3ICZIfclZQw.
 
-**Method in one paragraph.** 29 first-read reports from Codex, Gemini,
+**Method in one paragraph.** 31 first-read reports from Codex, Gemini,
 and Opus in isolated threads on a clean-room copy (this file, the
 October reviews, and the scores removed), with 25 seeded defects nobody
-was told about. Then every Blocker and Major finding (446) went to a
+was told about. Then every Blocker and Major finding (470) went to a
 refuter from a different model with the real repo and this file. Fable
 ruled and read the top items first-hand.
 
-**Result.** 16 items to fix before students reach them, and 119 more
+**Result.** 16 items to fix before students reach them, and 125 more
 locations that hold at Major. The first five, all verified by Fable:
 
 * `chapter-04.md:425` and `glossary.md:276` tell students private
