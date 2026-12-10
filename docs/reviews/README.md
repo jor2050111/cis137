@@ -22,4 +22,13 @@ with each finding.
 | 11 | `chapter-11-review-2026-10-22.md` | found a Fix It that changed two things and a pre-announced no-AI answer; re-captured and fixed the same day, see HANDOFF.md |
 | 12 | `chapter-12-review-2026-10-22.md` | found the capstone brief out of sync with chapter 10 and the Toolkit shipping two versions of each template; fixed the same day, see HANDOFF.md |
 
+## Whole-book independent review (2026-12-09)
+
+A cross-model review of all 12 chapters, the packets, and the 12 decks
+ran on 2026-12-09 for the early Spring 2027 offering: blind first reads
+by Codex, Gemini, and Opus, then refutation of every Blocker and Major
+finding by a different model. The record lives in co-professor at
+`01-teaching/11-cis137-ai-fundamentals/independent-review-2026-12-09/`.
+The HANDOFF entry for the same date lists the top findings.
+
 Reviews are not published. `docs/` stays out of the site build.

@@ -1,11 +1,63 @@
 # CIS137 Textbook: HANDOFF
 
-**Last updated:** 2026-10-22, evening (tickets-only contributor path added: issue forms, labels, CONTRIBUTING, LICENSE. The 96.8 evaluation on 6a33f7b stands. Awaiting Mr. Vega's Part IV review and the outside OER review)
+**Last updated:** 2026-12-09 (independent review of the book and the decks for the early Spring 2027 offering: 16 must-fix items, 119 Major locations, nothing changed in the book yet. Before that: 2026-10-22, evening, tickets-only contributor path, the 96.8 evaluation on 6a33f7b)
 **Repo:** https://github.com/jor2050111/cis137
 **Live site:** https://jor2050111.github.io/cis137/
 **Task list:** cis137-fall27 (`export CLAUDE_CODE_TASK_LIST_ID=cis137-fall27`; the term is HQ Decision "First offering term")
 **HQ:** Project recu4GSoXTE381m4m, Context recQcWyyt9Sj7Gr5r, Task recTFTaVUmjkeeoOP, Decisions D10-D15 (ids in the Stand-down section)
 **Brief:** `docs/starter-prompt.md` (moved from the root once the scaffold matched the family layout)
+
+## What was done (2026-12-09): independent review for the early Spring 2027 offering
+
+Mr. Vega decided on 2026-12-09 to offer CIS137 in Spring 2027 instead of
+Fall 2027 (this supersedes D11's working assumption) and asked for a full
+review of the book and the decks with reviewers that are independent in
+fact. Review only. No file under `book/` or `assets/` changed.
+
+**Where the record lives:** co-professor,
+`01-teaching/11-cis137-ai-fundamentals/independent-review-2026-12-09/`
+(`README.md` is the report, `findings-book.md` and `findings-decks.md`
+hold every finding with its verdict, `refresh-list.md` holds every
+time-sensitive line). HQ task recznP3ICZIfclZQw.
+
+**Method in one paragraph.** 29 first-read reports from Codex, Gemini,
+and Opus in isolated threads on a clean-room copy (this file, the
+October reviews, and the scores removed), with 25 seeded defects nobody
+was told about. Then every Blocker and Major finding (446) went to a
+refuter from a different model with the real repo and this file. Fable
+ruled and read the top items first-hand.
+
+**Result.** 16 items to fix before students reach them, and 119 more
+locations that hold at Major. The first five, all verified by Fable:
+
+* `chapter-04.md:425` and `glossary.md:276` tell students private
+  details "go in at send time," against `chapter-01.md:221`.
+* `chapter-10.md:377-381` and `chapter-08.md:205`: the vendor callouts
+  are stale (Google now keeps chats about 2 months with history off,
+  not 72 hours, and renamed the setting. Anthropic's 30 days runs from
+  deleting a chat).
+* `chapter-08.md:122`: NIST's page changed on 2026-12-09 (a draft 2.0
+  under a new name). `chapter-08.md:43` still says Colorado's act "is
+  being rewritten."
+* `chapter-09.md:275` and Quick Check 9.3 teach "Unverifiable" for a
+  claim `chapter-07.md:43` defines as "Not in source."
+* `chapter-01.md:305, 434` say two runs "never match word for word."
+  `docs/execution-logs/chapter-06-responses.md` records two that did.
+
+**What the checkers cannot see.** Every checker in `tools/` passes on
+this commit. Run on the seeded copy, they caught 0 of 17 planted book
+defects, including a lab part aligned to an objective that does not
+exist, an objective tagged Understand, and a section number that does
+not exist. `check_course_structure.py` does not validate those.
+
+**Still open from October, re-confirmed:** the roster-tool re-capture
+decision (ten reviewers raised it), the Flesch ruling (six chapters now
+sit above 70), the vendor-fact refresh, the outside OER review.
+
+**Needs Mr. Vega:** his go-ahead on the fix scope (HQ Decision), and the
+December launch items Muse raised (a scheduled section, the Canvas
+shell under D14, District ITS confirmation of the roster facts under
+D10).
 
 ## What was done (2026-10-21, afternoon): merge of the two sessions' work
 
