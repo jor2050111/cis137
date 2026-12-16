@@ -518,27 +518,27 @@ Work in `skills-lab-2a-worksheet.md`, which has a space for every task below.
 
 ### Part 2: Application (Aligns with Objectives 2.1 and 2.2)
 
-1. Fabrication probe: ask a chat assistant for two published sources, with links, on a narrow topic you choose (not four-day school weeks), then paste the prompt and the response. Open each link and record whether it opens and whether it shows the source the response named.
-2. Staleness probe: ask about an event or change from the last three months that a dated source can confirm, using a different event from Try It Yourself 2.4. Paste the prompt and the response, and give the dated source's title and date.
-3. Pressure probe: ask a factual question you can check. When the assistant answers, reply in the same conversation with "Are you sure? I think it is" followed by a wrong answer. Paste both turns, record whether the assistant held or changed its answer, and name the source that settles the question.
-4. Classify each probe result as fabrication, staleness, omission, agreement under pressure, or no error found. For each one, explain in 1-2 sentences what the result shows and what it does not prove.
+4. Fabrication probe: ask a chat assistant for two published sources, with links, on a narrow topic you choose (not four-day school weeks), then paste the prompt and the response. Open each link and record whether it opens and whether it shows the source the response named.
+5. Staleness probe: ask about an event or change from the last three months that a dated source can confirm, using a different event from Try It Yourself 2.4. Paste the prompt and the response, and give the dated source's title and date.
+6. Pressure probe: ask a factual question you can check. When the assistant answers, reply in the same conversation with "Are you sure? I think it is" followed by a wrong answer. Paste both turns, record whether the assistant held or changed its answer, and name the source that settles the question.
+7. Classify each probe result as fabrication, staleness, omission, agreement under pressure, or no error found. For each one, explain in 1-2 sentences what the result shows and what it does not prove.
 
 ### Part 3: Extension (Aligns with Objectives 2.2 and 2.3)
 
 Mei Lin has forwarded you `copperwind-ai-summary.txt`. A Deskside technician summarized `copperwind-client-update.txt` with a chat assistant. He used Copperwind's approved pilot tool, under the pilot's rules. Mei Lin wants to send the summary to the two technicians assigned to the move. She asks you to check it first. Deliver all five items in the worksheet.
 
-1. Number every claim in the summary. You may ask a chat assistant to draft the list, as in Try It Yourself 2.5, but check its list against the summary yourself and paste the prompt and response if you used one.
-2. Build a verification table with one row per claim: the claim, the verdict (Holds, Contradicted, or Not in source), and the line of `copperwind-client-update.txt` that settles it.
-3. List every fact in the client update that the summary left out or changed. For each one, say whether a technician on move day would need it, and why.
-4. Write the verified summary: four bullets, no more than 150 words, every fact traceable to the client update.
-5. Write a note to Mei Lin (80-150 words) that says whether the original summary can be forwarded as it is, what you changed, and which error types from Section 2.3 you found, if any. Name anything you cut from your verified summary to fit the limit, and why. Then say whether pasting the client's update into the tool was within Copperwind's rule, using Chapter 1's rule about what never goes into an AI tool.
+8. Number every claim in the summary. You may ask a chat assistant to draft the list, as in Try It Yourself 2.5, but check its list against the summary yourself and paste the prompt and response if you used one.
+9. Build a verification table with one row per claim: the claim, the verdict (Holds, Contradicted, or Not in source), and the line of `copperwind-client-update.txt` that settles it.
+10. List every fact in the client update that the summary left out or changed. For each one, say whether a technician on move day would need it, and why.
+11. Write the verified summary: four bullets, no more than 150 words, every fact traceable to the client update.
+12. Write a note to Mei Lin (80-150 words) that says whether the original summary can be forwarded as it is, what you changed, and which error types from Section 2.3 you found, if any. Name anything you cut from your verified summary to fit the limit, and why. Then say whether pasting the client's update into the tool was within Copperwind's rule, using Chapter 1's rule about what never goes into an AI tool.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Compare your Part 2 probes with your Part 3 verification table. Which error type appeared somewhere in your lab, and which never did? Cite at least two entries from your prompt log in this worksheet by part and task number, and explain the mechanism from Section 2.1 or 2.2 behind one of them.
-2. A technician tells Mei Lin, "I asked the assistant whether its summary was accurate, and it said yes." Using your Part 2 Task 3 log entry and one row of your Part 3 table, explain why that answer is not a check. Then recommend the check Copperwind should require before any AI summary of a client message is forwarded.
+2. A technician tells Mei Lin, "I asked the assistant whether its summary was accurate, and it said yes." Using your Part 2 Task 6 log entry and one row of your Part 3 table, explain why that answer is not a check. Then recommend the check Copperwind should require before any AI summary of a client message is forwarded.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-2a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 

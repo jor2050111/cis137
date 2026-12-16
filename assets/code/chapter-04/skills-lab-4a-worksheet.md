@@ -55,7 +55,7 @@ Response:
 
 ## Part 2: Application
 
-### Part 2, Task 1: Three rows of the Prompt Type picker
+### Part 2, Task 4: Three rows of the Prompt Type picker
 
 Fill three rows of `prompt-type-picker.md` for three different
 Deskside jobs drawn from the tickets. At least one job must need
@@ -70,7 +70,7 @@ one line on why the chosen type wins.
 |  |  |  |  |
 |  |  |  |  |
 
-### Part 2, Task 2: One job, two types
+### Part 2, Task 5: One job, two types
 
 Pick one of the three jobs. Send it once as your chosen type and once
 as the runner-up, each in a fresh conversation, with the same facts in
@@ -95,7 +95,7 @@ Response:
 
 Which response a technician could use as it came back, and the line that shows it:
 
-### Part 2, Task 3: Reading the response part by part
+### Part 2, Task 6: Reading the response part by part
 
 Read your Part 1 Task 3 response against its prompt. Build a five-row
 table with one row per part: what the part asked, what the response
@@ -109,7 +109,7 @@ did, and whether it held or missed.
 | Format |  |  |  |
 | Constraints |  |  |  |
 
-### Part 2, Task 4: Standing instructions, tested twice
+### Part 2, Task 7: Standing instructions, tested twice
 
 Open a fresh conversation with standing instructions for the Deskside
 team: who the answers are for, the tone, the length or shape, and one
@@ -138,7 +138,7 @@ Response 3:
 
 ## Part 3: Extension
 
-### Part 3, Task 1: Library v1, your prompt cards
+### Part 3, Task 8: Library v1, your prompt cards
 
 Build library v1: three to five prompt cards in the
 `prompt-card-template.md` format, covering at least three of the six
@@ -206,7 +206,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 
 Which card is few-shot:
 
-### Part 3, Task 2: Each card, run once and scored
+### Part 3, Task 9: Each card, run once and scored
 
 Run each card once in a fresh conversation, using its Example input.
 Paste each prompt and response, and fill the card's Last run field.
@@ -251,7 +251,7 @@ Response:
 |  |  |
 |  |  |
 
-### Part 3, Task 3: The note to Mei Lin
+### Part 3, Task 10: The note to Mei Lin
 
 Write a note to Mei Lin (100 to 150 words). Name the card the Deskside
 team should try first and why, citing its run. Then name the one check
@@ -275,7 +275,7 @@ Your answer:
 ### Q2
 
 A technician tells Mei Lin, "I don't need cards. I just ask the
-assistant questions." Using your Part 2 Task 2 log entries, explain
+assistant questions." Using your Part 2 Task 5 log entries, explain
 when a question is the right type and what it cost on your job. Then
 explain what a card gives a colleague that a chat history does not.
 

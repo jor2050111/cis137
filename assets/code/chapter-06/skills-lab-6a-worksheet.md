@@ -52,7 +52,7 @@ Your Refinement Log row for v1:
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 4
 
 Run the refinement loop for at least two more versions, each in a fresh
 conversation, each changing one thing. For each version, write the
@@ -84,7 +84,7 @@ Your Refinement Log so far:
 | v3 |  |  |  |
 |  |  |  |  |
 
-### Part 2, Task 2
+### Part 2, Task 5
 
 In the conversation of your best version so far, send one follow-up
 (narrow, expand, correct, or restyle). Paste the follow-up and the
@@ -102,7 +102,7 @@ The move (narrow, expand, correct, or restyle):
 
 Your decision, and the folded version's prompt, response, and log row if you folded it (or your one-sentence reason if you did not):
 
-### Part 2, Task 3
+### Part 2, Task 6
 
 Re-run your best version in a fresh conversation and score it. State
 whether it met your good enough line both times. If it did not, run and
@@ -129,7 +129,7 @@ Final word count:
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 7
 
 Run your final version in a second tool from your roster, with the same
 input on the same day, and fill `two-tool-comparison-sheet.md`. State
@@ -142,7 +142,7 @@ Tool for the card's Last run line:
 
 What the card's Notes must warn a volunteer about:
 
-### Part 3, Task 2
+### Part 3, Task 8
 
 Write the newsletter card in the `prompt-card-template.md` format from
 your final version. Replace the parts that change each month with slots
@@ -160,7 +160,7 @@ Your newsletter card:
 * Last run (tool, date):
 * Notes (what to watch, what it gets wrong):
 
-### Part 3, Task 3
+### Part 3, Task 9
 
 Assemble prompt library v3: the three cards from
 `prompt-library-v2-starter.md` (or your own v2 cards), your newsletter
@@ -182,7 +182,7 @@ Response:
 
 The fix you made, and the question it answers:
 
-### Part 3, Task 4
+### Part 3, Task 10
 
 Write a note to Mei Lin (100 to 150 words). Say what "good enough" meant
 for the newsletter prompt, which version you stopped at and why, and the
@@ -197,7 +197,7 @@ Your note to Mei Lin:
 
 Find the version in your Refinement Log with the biggest gain. Quote its
 row and the row before it from your log. Explain how you know that the
-one change caused the gain and not chance, using your Part 2 Task 3
+one change caused the gain and not chance, using your Part 2 Task 6
 re-run, and name any criterion the change made worse.
 
 Your answer:

@@ -40,7 +40,7 @@ Task 3 matrix, top part:
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 4
 
 Write one prompt per task. You may reuse the chapter's prompts for Tasks 1 and 3, and you must write Task 2's prompt yourself. Paste each prompt into its matrix's fair test record. Send it word for word to every tool, each in a fresh conversation, on the same day. Paste every prompt and response into your log with the tool and the date.
 
@@ -52,7 +52,7 @@ Task 3 prompt:
 
 Every response, with the tool, the date, and the run number (Task 1, then Task 2, then Task 3):
 
-### Part 2, Task 2
+### Part 2, Task 5
 
 Score capability as checks passed, and run the Accuracy Audit on every response against the task's inputs. Write the counts in each matrix. Where two tools land within one claim or one check of each other, run each again in a fresh conversation and record both runs.
 
@@ -71,7 +71,7 @@ The claim lists behind each row:
 
 Second runs (which tools, which tasks, and why):
 
-### Part 2, Task 3
+### Part 2, Task 6
 
 Fill the cost, privacy and data policy, accessibility, and integration cells for every tool. For accessibility, run the keyboard-only test and the screen reader test from Try It Yourself 10.4. For integration, name where Deskside's work happens and whether the tool reaches it.
 
@@ -82,7 +82,7 @@ Fill the cost, privacy and data policy, accessibility, and integration cells for
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 7
 
 For each task, write the "What the matrix shows" lines: the ranking with its counts, the criterion that decided it, and one thing the matrix cannot tell you.
 
@@ -94,13 +94,13 @@ Task 2:
 
 Task 3:
 
-### Part 3, Task 2
+### Part 3, Task 8
 
 Finish a Tool Survey card for each tool you tested. Fill Last tested with the task, the date, and the matrix score, and write two re-test triggers in Notes. Add the cards to `tool-survey-starter.md` and fill its review date.
 
 Your Tool Survey (paste `tool-survey-starter.md` with its review date and every finished card):
 
-### Part 3, Task 3
+### Part 3, Task 9
 
 Add one card for a tool your own IT project uses or could use. Then write one line naming the tool you will use next week for that project and the criterion that decided it.
 
@@ -108,7 +108,7 @@ The card for your own IT project's tool:
 
 The tool you will use next week, and the criterion that decided it:
 
-### Part 3, Task 4
+### Part 3, Task 10
 
 Write a note to Mei Lin (150 to 200 words). Say which tool fits which task, with the counts behind each choice. Name the criterion that most changed your view, and say what the matrix cannot tell her about a full year of use.
 

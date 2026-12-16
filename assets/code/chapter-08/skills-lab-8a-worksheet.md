@@ -46,7 +46,7 @@ The NIST AI RMF function the question calls for, and why:
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 4
 
 Read the data policy pages of two tools from your course roster. Fill
 one `data-policy-reading-sheet.md` for each, with the page title, URL,
@@ -56,7 +56,7 @@ Reading sheet for tool 1 (paste the whole sheet):
 
 Reading sheet for tool 2 (paste the whole sheet):
 
-### Part 2, Task 2
+### Part 2, Task 5
 
 In a fresh conversation, ask a chat assistant to fill the same six
 fields for one of those tools from what it knows, with no pages pasted
@@ -77,7 +77,7 @@ Response:
 | Consumer versus business terms |  |  |
 | Human review |  |  |
 
-### Part 2, Task 3
+### Part 2, Task 6
 
 Apply the touchpoints to the brief in two short paragraphs. For
 situation A, say what a patient's name in a ticket means under HIPAA,
@@ -91,7 +91,7 @@ Situation B and copyright (cite the Copyright Office's Part 2 with its date):
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 7
 
 Draft the Copperwind AI Use Policy in `ai-use-policy-template.md`, with
 all seven sections in order. Settle situations A, B, and C by name, and
@@ -104,7 +104,7 @@ If you asked a chat assistant for a first draft: the prompt (tool, date), the re
 
 Your Copperwind AI Use Policy (paste the whole filled `ai-use-policy-template.md`, all seven sections, every rule labeled):
 
-### Part 3, Task 2
+### Part 3, Task 8
 
 Test the policy cold. In a fresh conversation, paste your policy and ask
 the chat assistant to answer situations A, B, and C as a new Deskside
@@ -124,7 +124,7 @@ Response:
 
 The gap you fixed, and the changed line (quote it):
 
-### Part 3, Task 3
+### Part 3, Task 9
 
 Write a note to the operations manager (100 to 150 words). Say what the
 policy settles, what it leaves open (including where the applicant-
@@ -138,7 +138,7 @@ Word count:
 
 ### Q1
 
-Quote one row from your Part 2 Task 2 marks where the chat assistant's
+Quote one row from your Part 2 Task 5 marks where the chat assistant's
 account of a vendor's policy did not hold against your reading sheet. If
 every row held, quote the row you were least sure of. Explain what your
 Approved tools section would have said if you had trusted the chat

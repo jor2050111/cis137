@@ -73,7 +73,7 @@ Repair-sheet block:
 
 ## Part 2: Application
 
-### Part 2, Task 1: Weak Prompts 2 and 3, run, scored, and diagnosed
+### Part 2, Task 4: Weak Prompts 2 and 3, run, scored, and diagnosed
 
 For Weak Prompts 2 and 3, run each as written, paste it, and score it. Diagnose each one with the Prompt Strategy Checklist, marking every one of the nine strategies Used, Missing, or Not needed. Name the missing strategy behind the worst failure, and say why in one sentence.
 
@@ -141,7 +141,7 @@ Diagnosis of Weak Prompt 3:
 
 The missing strategy behind the worst failure, and why (one sentence):
 
-### Part 2, Task 2: Weak Prompts 2 and 3, repaired one change at a time
+### Part 2, Task 5: Weak Prompts 2 and 3, repaired one change at a time
 
 Repair Weak Prompts 2 and 3 one change at a time. After each change, send the prompt fresh, paste the prompt and the response, score it, and fill a repair-sheet block. Stop when a run passes all five checks or after three changes, and say which happened.
 
@@ -323,7 +323,7 @@ Repair-sheet block:
 
 Weak Prompt 3: passed all five checks, or stopped after three changes?
 
-### Part 2, Task 3: The backup-service email, claim by claim
+### Part 2, Task 6: The backup-service email, claim by claim
 
 List every claim in your final backup-service email. Mark each one against the facts in the file as Holds, Contradicted, or Not in source (Chapter 2's verdicts). Fix any claim that is not Holds by hand, and say what you changed.
 
@@ -341,7 +341,7 @@ What you changed, and why:
 
 ## Part 3: Extension
 
-### Part 3, Task 1: Library v2
+### Part 3, Task 7: Library v2
 
 Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled.
 
@@ -411,7 +411,7 @@ New card: the Deskside section
 * Last run (tool, date):
 * Notes (what to watch, what it gets wrong):
 
-### Part 3, Task 2: One starter card, one strategy added
+### Part 3, Task 8: One starter card, one strategy added
 
 Choose one starter card and one strategy it lacks. Run the card as written and then with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
 
@@ -451,7 +451,7 @@ Output Checklist score (Yes, Partly, or No, with the line that decided it):
 
 Your attribution (two or three sentences):
 
-### Part 3, Task 3: The note to Mei Lin
+### Part 3, Task 9: The note to Mei Lin
 
 Write a note to Mei Lin (120 to 180 words). Name the strategy that paid off most across your repairs, and give the evidence: the scores before and after, and one quoted line from each run. Then name one card in your library the Deskside team should not use yet, and say what would make it ready.
 
@@ -467,6 +467,6 @@ Your answer:
 
 ### Q2
 
-Find the claim in your Part 2 Task 3 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
+Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
 
 Your answer:

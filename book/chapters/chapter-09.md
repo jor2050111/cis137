@@ -503,21 +503,21 @@ Work in `skills-lab-9a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objectives 9.1 and 9.2)
 
-1. Fill `use-evaluation-sheet.md` for the Deskside pilot. For each of the five factors, give the number, its source, what is missing, and a rating (Favors adoption, Mixed, or Against). Show the time-saved estimate step by step in minutes, and keep the pilot's results in counts, never percentages.
-2. Use a chat assistant to check your Use Evaluation. Write your own prompt. A good response uses only the pilot's numbers, flags every assumption, and adds no number of its own. Paste the prompt and the response. Then run the Accuracy Audit on the response against `deskside-pilot-numbers.txt`: list each claim, give each a verdict, and report the counts.
-3. State your recommendation (adopt, extend the pilot, or decline), the factor that decided it, and the one result from a longer pilot that would change it.
+4. Fill `use-evaluation-sheet.md` for the Deskside pilot. For each of the five factors, give the number, its source, what is missing, and a rating (Favors adoption, Mixed, or Against). Show the time-saved estimate step by step in minutes, and keep the pilot's results in counts, never percentages.
+5. Use a chat assistant to check your Use Evaluation. Write your own prompt. A good response uses only the pilot's numbers, flags every assumption, and adds no number of its own. Paste the prompt and the response. Then run the Accuracy Audit on the response against `deskside-pilot-numbers.txt`: list each claim, give each a verdict, and report the counts.
+6. State your recommendation (adopt, extend the pilot, or decline), the factor that decided it, and the one result from a longer pilot that would change it.
 
 ### Part 3: Extension (Aligns with Objectives 9.2 and 9.3)
 
-1. Write the Memo to the owner and Mei Lin in `memo-template.md`, under 400 words. Put the recommendation in the first sentence and give one paragraph per factor with its number and source. In the workforce impact paragraph, say what changes for the technicians, drawing on `technician-notes.txt`. In the risk paragraph, name what the AI Use Policy must cover before adoption, by section name. End with what we do not know and one next step.
-2. In the Memo's "What we do not know" paragraph or a paragraph of its own, judge one current claim about AI and work from your evidence log. Quote the claim, name its primary source and date, give your verdict, and say in one sentence how it bears on the recommendation.
+7. Write the Memo to the owner and Mei Lin in `memo-template.md`, under 400 words. Put the recommendation in the first sentence and give one paragraph per factor with its number and source. In the workforce impact paragraph, say what changes for the technicians, drawing on `technician-notes.txt`. In the risk paragraph, name what the AI Use Policy must cover before adoption, by section name. End with what we do not know and one next step.
+8. In the Memo's "What we do not know" paragraph or a paragraph of its own, judge one current claim about AI and work from your evidence log. Quote the claim, name its primary source and date, give your verdict, and say in one sentence how it bears on the recommendation.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Quote the rating and the number from your `use-evaluation-sheet.md` that decided your recommendation, and the prompt log entry behind it. Using `deskside-pilot-numbers.txt`, explain why that factor outweighed the others, and name the result in an extended pilot that would flip your recommendation.
-2. Quote the counts and the worst finding from your Part 2 Task 2 audit. Explain whether the chat assistant's check changed any number in your Memo, and what your audit says about using an AI tool to check an evaluation of an AI tool.
+2. Quote the counts and the worst finding from your Part 2 Task 5 audit. Explain whether the chat assistant's check changed any number in your Memo, and what your audit says about using an AI tool to check an evaluation of an AI tool.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-9a-lastname.md`. Keep every answer under its task heading, with your filled Use Evaluation sheet, evidence log, and Memo pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 

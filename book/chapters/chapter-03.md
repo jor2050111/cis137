@@ -501,24 +501,24 @@ Work in `skills-lab-3a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objectives 3.1 and 3.3)
 
-1. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Priya insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED.
-2. Revise the draft yourself into the final item, 150 to 200 words with a headline. Fix every CHANGED FROM SOURCE claim, and remove or source every NOT SOURCED claim. Confirm that every caveat in Sources A-C that applies to a claim you kept is still in the item. Keep Priya's second fact word for word, and confirm the first fact's date, time, and place match the brief. Give the final word count, then write two sentences on the biggest change you made and why.
-3. Write an image prompt for the item and generate one image in an image generator from your roster. Paste the image prompt with the tool and the date. Describe the image in two or three sentences, list what you checked (text in the image, faces, logos, and accuracy to the item), and write the alt text.
+5. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Priya insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED.
+6. Revise the draft yourself into the final item, 150 to 200 words with a headline. Fix every CHANGED FROM SOURCE claim, and remove or source every NOT SOURCED claim. Confirm that every caveat in Sources A-C that applies to a claim you kept is still in the item. Keep Priya's second fact word for word, and confirm the first fact's date, time, and place match the brief. Give the final word count, then write two sentences on the biggest change you made and why.
+7. Write an image prompt for the item and generate one image in an image generator from your roster. Paste the image prompt with the tool and the date. Describe the image in two or three sentences, list what you checked (text in the image, faces, logos, and accuracy to the item), and write the alt text.
 
 ### Part 3: Extension (Aligns with Objectives 3.2 and 3.3)
 
 Assemble the packet Priya requested, and deliver all three tasks in the worksheet.
 
-1. Write the disclosure line for the bottom of the item, in two or three sentences. Say what the AI tools did, what you did, and what you checked, and add nothing else.
-2. Reconcile your Part 1 Task 1 privacy plan with every prompt you sent in this lab. In two columns, list what went into a tool and what stayed out. Mark any difference from your plan and explain it, and for each item that stayed out, name the principle from Section 3.4 that kept it out.
-3. Write a cover note to Priya (100 to 150 words). List what the packet contains, and state the decision you made about Ruth's story in Part 1 Task 1 and which principles drove it. Then name one thing Priya should confirm before she sends the item.
+8. Write the disclosure line for the bottom of the item, in two or three sentences. Say what the AI tools did, what you did, and what you checked, and add nothing else.
+9. Reconcile your Part 1 Task 1 privacy plan with every prompt you sent in this lab. In two columns, list what went into a tool and what stayed out. Mark any difference from your plan and explain it, and for each item that stayed out, name the principle from Section 3.4 that kept it out.
+10. Write a cover note to Priya (100 to 150 words). List what the packet contains, and state the decision you made about Ruth's story in Part 1 Task 1 and which principles drove it. Then name one thing Priya should confirm before she sends the item.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Find the lead in your Part 1 Task 3 table that came closest to failing. Quote the lead from your log and what you found when you checked it. Explain what would have reached Priya's readers if you had trusted it, and which step of your check caught it.
-2. Send the Section 3.3 AI-or-person prompt with your final newsletter item as the passage, and paste the prompt and the response in this answer. Using your Part 2 Task 1 marks and your revision notes, explain why the tool's verdict is or is not evidence, and what evidence your disclosure rests on instead.
+2. Send the Section 3.3 AI-or-person prompt with your final newsletter item as the passage, and paste the prompt and the response in this answer. Using your Part 2 Task 5 marks and your revision notes, explain why the tool's verdict is or is not evidence, and what evidence your disclosure rests on instead.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-3a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 

@@ -511,24 +511,24 @@ Work in `skills-lab-12a-worksheet.md`, which has a space for every task below.
 
 ### Part 2: Application (Aligns with Objectives 12.1 and 12.2)
 
-1. Write and run at least two Work Orders from `toolkit-lastname/work-order-template.md`. For the Copperwind option, choose two of Jobs A-D in the brief. Run each Work Order in a fresh conversation at least twice, and score each run against its acceptance criteria with counts.
-2. Check each Work Order's best result with the checklist its acceptance criteria name. For any output that states facts, run the Accuracy Audit and fill `toolkit-lastname/audit-report-template.md`. When a run fails a criterion, change one thing, run again, and record it in `toolkit-lastname/refinement-log-template.md`.
-3. Fill `toolkit-lastname/selection-decision-template.md` for each job, with a Decision of adopt, extend the pilot, decline, or no AI here. For the Copperwind option, decide Job E without putting it into any tool, and give your reasons. For your own project, name the part of the job that stays with a person, and why.
-4. Fill `toolkit-lastname/verification-trail-readme-template.md` for your project: every piece, where it lives, and what a person checked. Complete "How to retrace one result" and "What nobody checked."
+5. Write and run at least two Work Orders from `toolkit-lastname/work-order-template.md`. For the Copperwind option, choose two of Jobs A-D in the brief. Run each Work Order in a fresh conversation at least twice, and score each run against its acceptance criteria with counts.
+6. Check each Work Order's best result with the checklist its acceptance criteria name. For any output that states facts, run the Accuracy Audit and fill `toolkit-lastname/audit-report-template.md`. When a run fails a criterion, change one thing, run again, and record it in `toolkit-lastname/refinement-log-template.md`.
+7. Fill `toolkit-lastname/selection-decision-template.md` for each job, with a Decision of adopt, extend the pilot, decline, or no AI here. For the Copperwind option, decide Job E without putting it into any tool, and give your reasons. For your own project, name the part of the job that stays with a person, and why.
+8. Fill `toolkit-lastname/verification-trail-readme-template.md` for your project: every piece, where it lives, and what a person checked. Complete "How to retrace one result" and "What nobody checked."
 
 ### Part 3: Extension (Aligns with Objectives 12.1, 12.2, and 12.3)
 
-1. Fill `toolkit-lastname/presentation-outline-template.md` for your stakeholder (Mei Lin, for the Copperwind option), with every evidence line naming its Verification Trail file and log entry. Give the presentation in the format your instructor sets.
-2. Test one claim from your presentation against your log, the way Fix It 12.1 did. Quote the claim and the log lines behind it, mark it Holds or not, and rewrite it from the counts if it fails.
-3. Write a reflection of at most 200 words from your log. Name two things AI did well and two it got wrong, each with its log entry, one thing that changed for the people who do the work, and what you would do differently.
-4. Write your Ethics Statement in `toolkit-lastname/ethics-statement-template.md`, all five sections, naming the file or log entry behind each claim.
-5. Assemble your Toolkit in `toolkit-lastname`. Save your best Work Order prompt as a prompt card from `prompt-card-template.md`, and add it to `prompt-library-v2-starter.md` so your library holds it. Then fill `toolkit-readme-template.md`, including "Which tools I will use next week."
+9. Fill `toolkit-lastname/presentation-outline-template.md` for your stakeholder (Mei Lin, for the Copperwind option), with every evidence line naming its Verification Trail file and log entry. Give the presentation in the format your instructor sets.
+10. Test one claim from your presentation against your log, the way Fix It 12.1 did. Quote the claim and the log lines behind it, mark it Holds or not, and rewrite it from the counts if it fails.
+11. Write a reflection of at most 200 words from your log. Name two things AI did well and two it got wrong, each with its log entry, one thing that changed for the people who do the work, and what you would do differently.
+12. Write your Ethics Statement in `toolkit-lastname/ethics-statement-template.md`, all five sections, naming the file or log entry behind each claim.
+13. Assemble your Toolkit in `toolkit-lastname`. Save your best Work Order prompt as a prompt card from `prompt-card-template.md`, and add it to `prompt-library-v2-starter.md` so your library holds it. Then fill `toolkit-readme-template.md`, including "Which tools I will use next week."
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Quote the presentation claim you tested in Part 3 Task 2 and the prompt log entries behind it. Explain whether it held, and how the result changed The limits in your outline.
+1. Quote the presentation claim you tested in Part 3 Task 10 and the prompt log entries behind it. Explain whether it held, and how the result changed The limits in your outline.
 2. Quote the Decision line you are least sure of from your Selection Decisions, and the run counts behind it from your log. Judge whether that decision should stand, and name the Ethics Statement section that bears on it most.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-12a-lastname.md`. Keep every answer under its task heading, with your filled templates pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Submit your Toolkit folder, `toolkit-lastname`, as a second deliverable (as a zip file if your course site asks for one).

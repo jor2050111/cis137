@@ -50,7 +50,7 @@ unchanged from their chapter packets: `prompt-card-template.md`
 `selection-decision-template.md` (Chapter 11).
 `prompt-library-v2-starter.md` is Chapter 6's starter library, copied
 unchanged, so a Toolkit started cold still has a prompt library. Lab
-Part 3, Task 5 adds the student's best Work Order prompt to it as a
+Part 3, Task 13 adds the student's best Work Order prompt to it as a
 card. With `library-readme-template.md` filled in, that starter becomes
 the student's v3 library.
 

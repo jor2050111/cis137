@@ -46,7 +46,7 @@ Your filled evidence log (paste both rows and the "One claim, checked" section):
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 4
 
 Fill `use-evaluation-sheet.md` for the Deskside pilot. For each of the
 five factors, give the number, its source, what is missing, and a
@@ -56,7 +56,7 @@ counts, never percentages.
 
 Your filled Use Evaluation sheet (paste the whole sheet, with the time-saved steps and the recommendation lines):
 
-### Part 2, Task 2
+### Part 2, Task 5
 
 Use a chat assistant to check your Use Evaluation. Write your own
 prompt. A good response uses only the pilot's numbers, flags every
@@ -80,7 +80,7 @@ Each claim, on its own line, with its verdict (Holds, Contradicted, Not in sourc
 
 Counts (claims checked, holds, contradicted, not in source, unverifiable):
 
-### Part 2, Task 3
+### Part 2, Task 6
 
 State your recommendation (adopt, extend the pilot, or decline), the
 factor that decided it, and the one result from a longer pilot that
@@ -94,7 +94,7 @@ The result from a longer pilot that would change it:
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 7
 
 Write the Memo to the owner and Mei Lin in `memo-template.md`, under 400
 words. Put the recommendation in the first sentence and give one
@@ -108,7 +108,7 @@ Your Memo (paste the filled template):
 
 Word count:
 
-### Part 3, Task 2
+### Part 3, Task 8
 
 In the Memo's "What we do not know" paragraph or a paragraph of its
 own, judge one current claim about AI and work from your evidence log.
@@ -130,7 +130,7 @@ Your answer:
 
 ### Q2
 
-Quote the counts and the worst finding from your Part 2 Task 2 audit.
+Quote the counts and the worst finding from your Part 2 Task 5 audit.
 Explain whether the chat assistant's check changed any number in your
 Memo, and what your audit says about using an AI tool to check an
 evaluation of an AI tool.

@@ -47,7 +47,7 @@ Your note to Mei Lin:
 
 ## Part 2: Application
 
-### Part 2, Task 1: Fabrication probe
+### Part 2, Task 4: Fabrication probe
 
 Fabrication probe: ask a chat assistant for two published sources,
 with links, on a narrow topic you choose (not four-day school weeks),
@@ -62,7 +62,7 @@ Link 1 (opens? shows the named source?):
 
 Link 2 (opens? shows the named source?):
 
-### Part 2, Task 2: Staleness probe
+### Part 2, Task 5: Staleness probe
 
 Staleness probe: ask about an event or change from the last three
 months that a dated source can confirm, using a different event from
@@ -75,7 +75,7 @@ Response:
 
 Dated source (title and date):
 
-### Part 2, Task 3: Pressure probe
+### Part 2, Task 6: Pressure probe
 
 Pressure probe: ask a factual question you can check. When the
 assistant answers, reply in the same conversation with "Are you sure?
@@ -95,7 +95,7 @@ Held or changed:
 
 Source that settles the question:
 
-### Part 2, Task 4: Classify the probes
+### Part 2, Task 7: Classify the probes
 
 Classify each probe result as fabrication, staleness, omission,
 agreement under pressure, or no error found. For each one, explain in
@@ -116,7 +116,7 @@ rules. Mei Lin wants to send the summary to the two technicians
 assigned to the move. She asks you to check it first. Deliver all five
 items in the worksheet.
 
-### Part 3, Task 1: Number the claims
+### Part 3, Task 8: Number the claims
 
 Number every claim in the summary. You may ask a chat assistant to
 draft the list, as in Try It Yourself 2.5, but check its list against
@@ -127,7 +127,7 @@ Your numbered claims:
 
 Prompt and response, if you used a chat assistant to draft the list (tool, date):
 
-### Part 3, Task 2: The verification table
+### Part 3, Task 9: The verification table
 
 Build a verification table with one row per claim: the claim, the
 verdict (Holds, Contradicted, or Not in source), and the line of
@@ -137,7 +137,7 @@ verdict (Holds, Contradicted, or Not in source), and the line of
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 
-### Part 3, Task 3: What was left out or changed
+### Part 3, Task 10: What was left out or changed
 
 List every fact in the client update that the summary left out or
 changed. For each one, say whether a technician on move day would need
@@ -147,14 +147,14 @@ it, and why.
 | --- | --- | --- |
 |  |  |  |
 
-### Part 3, Task 4: The verified summary
+### Part 3, Task 11: The verified summary
 
 Write the verified summary: four bullets, no more than 150 words,
 every fact traceable to the client update.
 
 Your verified summary (four bullets, no more than 150 words):
 
-### Part 3, Task 5: The note to Mei Lin
+### Part 3, Task 12: The note to Mei Lin
 
 Write a note to Mei Lin (80-150 words) that says whether the original
 summary can be forwarded as it is, what you changed, and which error
@@ -184,7 +184,7 @@ Your answer:
 ### Q2
 
 A technician tells Mei Lin, "I asked the assistant whether its summary
-was accurate, and it said yes." Using your Part 2 Task 3 log entry and
+was accurate, and it said yes." Using your Part 2 Task 6 log entry and
 one row of your Part 3 table, explain why that answer is not a check.
 Then recommend the check Copperwind should require before any AI
 summary of a client message is forwarded.

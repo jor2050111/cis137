@@ -520,21 +520,21 @@ Work in `skills-lab-8a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objective 8.2)
 
-1. Read the data policy pages of two tools from your course roster. Fill one `data-policy-reading-sheet.md` for each, with the page title, URL, and date for every field. Write "Not stated" where the pages are silent.
-2. In a fresh conversation, ask a chat assistant to fill the same six fields for one of those tools from what it knows, with no pages pasted in. Paste the prompt and the response with the tool and the date. Mark each field Holds, Contradicted, or Not in source against your reading sheet.
-3. Apply the touchpoints to the brief in two short paragraphs. For situation A, say what a patient's name in a ticket means under HIPAA, citing HHS's page with its date. For situation B, say what Copperwind can and cannot claim to own in the flyer image, citing the Copyright Office's Part 2 with its date.
+4. Read the data policy pages of two tools from your course roster. Fill one `data-policy-reading-sheet.md` for each, with the page title, URL, and date for every field. Write "Not stated" where the pages are silent.
+5. In a fresh conversation, ask a chat assistant to fill the same six fields for one of those tools from what it knows, with no pages pasted in. Paste the prompt and the response with the tool and the date. Mark each field Holds, Contradicted, or Not in source against your reading sheet.
+6. Apply the touchpoints to the brief in two short paragraphs. For situation A, say what a patient's name in a ticket means under HIPAA, citing HHS's page with its date. For situation B, say what Copperwind can and cannot claim to own in the flyer image, citing the Copyright Office's Part 2 with its date.
 
 ### Part 3: Extension (Aligns with Objectives 8.2 and 8.3)
 
-1. Draft the Copperwind AI Use Policy in `ai-use-policy-template.md`, with all seven sections in order. Settle situations A, B, and C by name, and label every rule [law], [policy], [guidance], or [ethics]. You may ask a chat assistant for a first draft. If you do, paste the prompt and the response, and mark every line you kept, changed, or cut. Name no law you have not read yourself.
-2. Test the policy cold. In a fresh conversation, paste your policy and ask the chat assistant to answer situations A, B, and C as a new Deskside technician who has only the policy. Paste the prompt and the response. Mark each answer MATCHES or DIFFERS from what you meant, then fix one gap the test found and quote the changed line.
-3. Write a note to the operations manager (100 to 150 words). Say what the policy settles, what it leaves open (including where the applicant-summary question belongs), and when it should be reviewed and why.
+7. Draft the Copperwind AI Use Policy in `ai-use-policy-template.md`, with all seven sections in order. Settle situations A, B, and C by name, and label every rule [law], [policy], [guidance], or [ethics]. You may ask a chat assistant for a first draft. If you do, paste the prompt and the response, and mark every line you kept, changed, or cut. Name no law you have not read yourself.
+8. Test the policy cold. In a fresh conversation, paste your policy and ask the chat assistant to answer situations A, B, and C as a new Deskside technician who has only the policy. Paste the prompt and the response. Mark each answer MATCHES or DIFFERS from what you meant, then fix one gap the test found and quote the changed line.
+9. Write a note to the operations manager (100 to 150 words). Say what the policy settles, what it leaves open (including where the applicant-summary question belongs), and when it should be reviewed and why.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Quote one row from your Part 2 Task 2 marks where the chat assistant's account of a vendor's policy did not hold against your reading sheet. If every row held, quote the row you were least sure of. Explain what your Approved tools section would have said if you had trusted the chat assistant, and quote the line your own reading put there instead.
+1. Quote one row from your Part 2 Task 5 marks where the chat assistant's account of a vendor's policy did not hold against your reading sheet. If every row held, quote the row you were least sure of. Explain what your Approved tools section would have said if you had trusted the chat assistant, and quote the line your own reading put there instead.
 2. Quote one rule from your policy with its kind label. Using its row in your `rules-sorting-sheet.md` and the primary document it rests on (with its date), argue that the label is right. Then say what in your policy would have to change if that document changed, the way the EU AI Act's dates changed in July 2026.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-8a-lastname.md`. Keep every answer under its task heading, with your filled sheets and your policy pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.

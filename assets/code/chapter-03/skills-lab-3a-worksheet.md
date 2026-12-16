@@ -69,7 +69,7 @@ Your statement on the caveat (quote the line):
 
 ## Part 2: Application
 
-### Part 2, Task 1: The AI draft, marked
+### Part 2, Task 5: The AI draft, marked
 
 Write a prompt that asks a chat assistant to draft the newsletter
 item. Supply only facts from the brief, the three sources, and the
@@ -86,7 +86,7 @@ Response:
 
 Your claim marks (each claim, then its source, CHANGED FROM SOURCE, or NOT SOURCED):
 
-### Part 2, Task 2: Your final item
+### Part 2, Task 6: Your final item
 
 Revise the draft yourself into the final item, 150 to 200 words with a
 headline. Fix every CHANGED FROM SOURCE claim, and remove or source
@@ -106,7 +106,7 @@ Final word count:
 
 Your two sentences on the biggest change:
 
-### Part 2, Task 3: The image, checked
+### Part 2, Task 7: The image, checked
 
 Write an image prompt for the item and generate one image in an image
 generator from your roster. Paste the image prompt with the tool and
@@ -124,7 +124,7 @@ Your alt text:
 
 ## Part 3: Extension
 
-### Part 3, Task 1: The disclosure line
+### Part 3, Task 8: The disclosure line
 
 Write the disclosure line for the bottom of the item, in two or three
 sentences. Say what the AI tools did, what you did, and what you
@@ -132,7 +132,7 @@ checked, and add nothing else.
 
 Your disclosure line:
 
-### Part 3, Task 2: The privacy check, reconciled
+### Part 3, Task 9: The privacy check, reconciled
 
 Reconcile your Part 1 Task 1 privacy plan with every prompt you sent
 in this lab. In two columns, list what went into a tool and what
@@ -148,7 +148,7 @@ kept it out.
 
 Differences from your Part 1 Task 1 plan, and why:
 
-### Part 3, Task 3: The cover note
+### Part 3, Task 10: The cover note
 
 Write a cover note to Priya (100 to 150 words). List what the packet
 contains, and state the decision you made about Ruth's story in Part 1
@@ -172,7 +172,7 @@ Your answer:
 
 Send the Section 3.3 AI-or-person prompt with your final newsletter
 item as the passage, and paste the prompt and the response in this
-answer. Using your Part 2 Task 1 marks and your revision notes,
+answer. Using your Part 2 Task 5 marks and your revision notes,
 explain why the tool's verdict is or is not evidence, and what
 evidence your disclosure rests on instead.
 

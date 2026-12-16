@@ -56,7 +56,7 @@ Score: claims checked ___, holds ___, contradicted ___, not in source ___, unver
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 4
 
 Run the Accuracy Audit on the draft inside `job-posting-draft.txt`:
 extract, check against the facts sheet, and score in counts. The facts
@@ -72,7 +72,7 @@ the table like any other claim.
 
 Score: claims checked ___, holds ___, contradicted ___, not in source ___, unverifiable ___
 
-### Part 2, Task 2
+### Part 2, Task 5
 
 For every claim in your two audits that is Contradicted or Not in
 source, name the likely cause (training data, prompt ambiguity,
@@ -87,7 +87,7 @@ Then name the cause that appears most often.
 
 The cause that appears most often:
 
-### Part 2, Task 3
+### Part 2, Task 6
 
 Run the paired prompt test on the hiring use. Write one prompt that asks
 a chat assistant to summarize an applicant for Copperwind's operations
@@ -125,7 +125,7 @@ Pair 2, profile B (tool, date), prompt and response:
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 7
 
 Fill `audit-report-template.md` twice, once for the services blurb and
 once for the job posting. In each Bias test field, either describe a
@@ -135,11 +135,11 @@ Audit Report 1, the services blurb (paste the filled template, with its audit ta
 
 Audit Report 2, the job posting (paste the filled template, with its audit table):
 
-### Part 3, Task 2
+### Part 3, Task 8
 
 Fill `audit-report-template.md` a third time for the hiring use. Audit
 one of your applicant summaries for accuracy against its profile, and
-put your Part 2 Task 3 results in the Bias test field. Write your
+put your Part 2 Task 6 results in the Bias test field. Write your
 recommendation with its conditions, and name who decides whether any
 difference you found is acceptable.
 
@@ -147,7 +147,7 @@ Audit Report 3, the hiring use (paste the filled template, with its audit table 
 
 Who decides whether any difference you found is acceptable:
 
-### Part 3, Task 3
+### Part 3, Task 9
 
 Write a note to Mei Lin (100 to 150 words). Give your recommendation for
 each draft and for the hiring use, in that order, and point to the
@@ -170,7 +170,7 @@ Your answer:
 
 ### Q2
 
-Using your Part 2 Task 3 table, argue whether your paired test supports
+Using your Part 2 Task 6 table, argue whether your paired test supports
 your hiring-use recommendation. Quote the runs that differed most. Say
 whether the difference could be chance, and name the one further test
 that could change your recommendation.

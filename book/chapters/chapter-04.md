@@ -501,23 +501,23 @@ Work in `skills-lab-4a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objectives 4.2 and 4.3)
 
-1. Fill three rows of `prompt-type-picker.md` for three different Deskside jobs drawn from the tickets. At least one job must need something other than a reply, such as a checklist for the technician, an explanation of an error, or practice for a call with an upset client. For each row, give the type you chose, the runner-up type, and one line on why the chosen type wins.
-2. Pick one of the three jobs. Send it once as your chosen type and once as the runner-up, each in a fresh conversation, with the same facts in both. If neither type is a question, send the job a third time as a question. Paste every prompt and response. State which response a technician could use as it came back, and quote the line that shows it.
-3. Read your Part 1 Task 3 response against its prompt. Build a five-row table with one row per part: what the part asked, what the response did, and whether it held or missed.
-4. Open a fresh conversation with standing instructions for the Deskside team: who the answers are for, the tone, the length or shape, and one rule every answer must follow. Then ask two Deskside questions drawn from the tickets, in the same conversation. Paste all three turns, and record whether each rule held on both answers.
+4. Fill three rows of `prompt-type-picker.md` for three different Deskside jobs drawn from the tickets. At least one job must need something other than a reply, such as a checklist for the technician, an explanation of an error, or practice for a call with an upset client. For each row, give the type you chose, the runner-up type, and one line on why the chosen type wins.
+5. Pick one of the three jobs. Send it once as your chosen type and once as the runner-up, each in a fresh conversation, with the same facts in both. If neither type is a question, send the job a third time as a question. Paste every prompt and response. State which response a technician could use as it came back, and quote the line that shows it.
+6. Read your Part 1 Task 3 response against its prompt. Build a five-row table with one row per part: what the part asked, what the response did, and whether it held or missed.
+7. Open a fresh conversation with standing instructions for the Deskside team: who the answers are for, the tone, the length or shape, and one rule every answer must follow. Then ask two Deskside questions drawn from the tickets, in the same conversation. Paste all three turns, and record whether each rule held on both answers.
 
 ### Part 3: Extension (Aligns with Objectives 4.1 and 4.3)
 
-1. Build library v1: three to five prompt cards in the `prompt-card-template.md` format, covering at least three of the six ticket types in `deskside-ticket-samples.txt`. Every card labels its five parts and uses slots in place of private details. At least one card is few-shot, with two examples you wrote yourself. Leave Strategies used blank, because Chapter 5 fills it.
-2. Run each card once in a fresh conversation, using its Example input. Paste each prompt and response, and fill the card's Last run field. Score each response against the card's "Good output looks like" criteria, marking each criterion met, partly met, or not met.
-3. Write a note to Mei Lin (100 to 150 words). Name the card the Deskside team should try first and why, citing its run. Then name the one check a technician must make before sending any reply that came from the library.
+8. Build library v1: three to five prompt cards in the `prompt-card-template.md` format, covering at least three of the six ticket types in `deskside-ticket-samples.txt`. Every card labels its five parts and uses slots in place of private details. At least one card is few-shot, with two examples you wrote yourself. Leave Strategies used blank, because Chapter 5 fills it.
+9. Run each card once in a fresh conversation, using its Example input. Paste each prompt and response, and fill the card's Last run field. Score each response against the card's "Good output looks like" criteria, marking each criterion met, partly met, or not met.
+10. Write a note to Mei Lin (100 to 150 words). Name the card the Deskside team should try first and why, citing its run. Then name the one check a technician must make before sending any reply that came from the library.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Find the card whose run missed a "Good output looks like" criterion, or came closest to missing one. Quote the criterion and the response line from your log. Name the part of the prompt that should have prevented the miss, and write the one change you would make to the card.
-2. A technician tells Mei Lin, "I don't need cards. I just ask the assistant questions." Using your Part 2 Task 2 log entries, explain when a question is the right type and what it cost on your job. Then explain what a card gives a colleague that a chat history does not.
+2. A technician tells Mei Lin, "I don't need cards. I just ask the assistant questions." Using your Part 2 Task 5 log entries, explain when a question is the right type and what it cost on your job. Then explain what a card gives a colleague that a chat history does not.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-4a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 

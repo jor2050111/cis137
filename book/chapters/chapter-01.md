@@ -470,23 +470,23 @@ Work in `skills-lab-1a-worksheet.md`, which has a space for every task below.
 
 ### Part 2: Application (Aligns with Objectives 1.2 and 1.3)
 
-1. Pick four milestones from the Section 1.2 table, at least one from each era. For each one give the milestone, the era you place it in, one tool you can use today that descends from it, and one sentence on the connection. Then defend one borderline case (Deep Blue or Watson) in two sentences.
-2. List five or more apps on your phone or computer that carry at least one AI feature. For each one, name the feature, the kind of tool it belongs to (Section 1.3), and the type of AI you believe powers it.
-3. Paste the prompt you sent in Try It Yourself 1.4 and the full response you received, with the tool and the date. Then write two sentences on whether the response agreed with the chapter's definitions and what, if anything, it added.
+4. Pick four milestones from the Section 1.2 table, at least one from each era. For each one give the milestone, the era you place it in, one tool you can use today that descends from it, and one sentence on the connection. Then defend one borderline case (Deep Blue or Watson) in two sentences.
+5. List five or more apps on your phone or computer that carry at least one AI feature. For each one, name the feature, the kind of tool it belongs to (Section 1.3), and the type of AI you believe powers it.
+6. Paste the prompt you sent in Try It Yourself 1.4 and the full response you received, with the tool and the date. Then write two sentences on whether the response agreed with the chapter's definitions and what, if anything, it added.
 
 ### Part 3: Extension (Aligns with Objectives 1.1, 1.2, and 1.3)
 
 Mei Lin's brief in `copperwind-ai-inventory.txt` asks you for three things. Deliver all three in the worksheet.
 
-1. Sort items A through H by type: rule-based system, machine learning, generative AI, or not AI. One line of reasoning each, using only what the brief says about how each system works.
-2. Recommend the two items on the list, or two new uses, that make the best first pilot, and explain why in plain language a technician would accept (about 100-150 words). Name one risk you see on the list that the pilot should settle before it starts.
-3. Write your own prompt that supplies only facts from the brief and asks for a four-sentence note from Mei Lin to all staff. Include at least two facts from the brief that the Try It Yourself 1.5 prompt did not use. Send it to a chat assistant, then paste the prompt and the response with the tool and the date. Mark every sentence of the response IN MY PROMPT or ADDED BY THE TOOL.
+7. Sort items A through H by type: rule-based system, machine learning, generative AI, or not AI. One line of reasoning each, using only what the brief says about how each system works.
+8. Recommend the two items on the list, or two new uses, that make the best first pilot, and explain why in plain language a technician would accept (about 100-150 words). Name one risk you see on the list that the pilot should settle before it starts.
+9. Write your own prompt that supplies only facts from the brief and asks for a four-sentence note from Mei Lin to all staff. Include at least two facts from the brief that the Try It Yourself 1.5 prompt did not use. Send it to a chat assistant, then paste the prompt and the response with the tool and the date. Mark every sentence of the response IN MY PROMPT or ADDED BY THE TOOL.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Two technicians use item G in Mei Lin's inventory on their own accounts to draft client emails, and nobody reviewed it. Using the chapter's rule about what never goes into an AI tool, explain what Copperwind needs to find out about item G before the pilot starts. Cite the line in the brief that makes it a risk, and say which type of AI it is. Then quote one sentence and its mark (IN MY PROMPT or ADDED BY THE TOOL) from your Part 3 Task 3 log, and say what it shows about drafts nobody reviews.
+1. Two technicians use item G in Mei Lin's inventory on their own accounts to draft client emails, and nobody reviewed it. Using the chapter's rule about what never goes into an AI tool, explain what Copperwind needs to find out about item G before the pilot starts. Cite the line in the brief that makes it a risk, and say which type of AI it is. Then quote one sentence and its mark (IN MY PROMPT or ADDED BY THE TOOL) from your Part 3 Task 9 log, and say what it shows about drafts nobody reviews.
 2. Compare your Part 1 classification of system 5 (your phone keyboard's next-word suggestions) with your Part 3 classification of item D (autocomplete in Copperwind's ticket replies). Did you give them the same type? Justify your answer, and describe one thing you could observe about either system that would settle the question.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-1a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.

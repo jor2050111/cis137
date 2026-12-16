@@ -564,26 +564,26 @@ Work in `skills-lab-5a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objectives 5.1 and 5.2)
 
-1. For Weak Prompts 2 and 3, run each as written, paste it, and score it. Diagnose each one with the Prompt Strategy Checklist, marking every one of the nine strategies Used, Missing, or Not needed. Name the missing strategy behind the worst failure, and say why in one sentence.
-2. Repair Weak Prompts 2 and 3 one change at a time. After each change, send the prompt fresh, paste the prompt and the response, score it, and fill a repair-sheet block. Stop when a run passes all five checks or after three changes, and say which happened.
-3. List every claim in your final backup-service email. Mark each one against the facts in the file as Holds, Contradicted, or Not in source (Chapter 2's verdicts). Fix any claim that is not Holds by hand, and say what you changed.
+4. For Weak Prompts 2 and 3, run each as written, paste it, and score it. Diagnose each one with the Prompt Strategy Checklist, marking every one of the nine strategies Used, Missing, or Not needed. Name the missing strategy behind the worst failure, and say why in one sentence.
+5. Repair Weak Prompts 2 and 3 one change at a time. After each change, send the prompt fresh, paste the prompt and the response, score it, and fill a repair-sheet block. Stop when a run passes all five checks or after three changes, and say which happened.
+6. List every claim in your final backup-service email. Mark each one against the facts in the file as Holds, Contradicted, or Not in source (Chapter 2's verdicts). Fix any claim that is not Holds by hand, and say what you changed.
 
 ### Part 3: Extension (Aligns with Objectives 5.2 and 5.3)
 
 Mei Lin wants library v2 and the evidence behind it. Deliver all three tasks in the worksheet.
 
-1. Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled.
-2. Choose one starter card and one strategy it lacks. Run the card as written and then with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
-3. Write a note to Mei Lin (120 to 180 words). Name the strategy that paid off most across your repairs, and give the evidence: the scores before and after, and one quoted line from each run. Then name one card in your library the Deskside team should not use yet, and say what would make it ready.
+7. Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled.
+8. Choose one starter card and one strategy it lacks. Run the card as written and then with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
+9. Write a note to Mei Lin (120 to 180 words). Name the strategy that paid off most across your repairs, and give the evidence: the scores before and after, and one quoted line from each run. Then name one card in your library the Deskside team should not use yet, and say what would make it ready.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Find the single change in your repair-sheet blocks that raised a score the most. Quote the before and after lines from your log that show the gain, and attribute it to the strategy. Then name one other cause from Chapter 2 that could explain a change between two runs, and describe the run that would rule it out.
-2. Find the claim in your Part 2 Task 3 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
+2. Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-5a-lastname.md`, with your library v2 pasted into Part 3 Task 1. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Save a separate copy of library v2 for your own use.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-5a-lastname.md`, with your library v2 pasted into Part 3 Task 7. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Save a separate copy of library v2 for your own use.
 
 ### Rubric: Skills Lab 5A
 

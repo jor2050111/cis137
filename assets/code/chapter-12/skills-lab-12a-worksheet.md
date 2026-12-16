@@ -64,7 +64,7 @@ Card 2:
 
 ## Part 2: Application
 
-### Part 2, Task 1
+### Part 2, Task 5
 
 Write and run at least two Work Orders from
 `toolkit-lastname/work-order-template.md`. For the Copperwind option,
@@ -98,7 +98,7 @@ Scores against the acceptance criteria, run by run, with counts:
 |  |  |  |  |
 |  |  |  |  |
 
-### Part 2, Task 2
+### Part 2, Task 6
 
 Check each Work Order's best result with the checklist its acceptance
 criteria name. For any output that states facts, run the Accuracy Audit
@@ -112,7 +112,7 @@ Your Audit Reports (paste each, with its audit table):
 
 Your Refinement Logs, if a run failed (paste each):
 
-### Part 2, Task 3
+### Part 2, Task 7
 
 Fill `toolkit-lastname/selection-decision-template.md` for each job,
 with a Decision of adopt, extend the pilot, decline, or no AI here. For
@@ -126,7 +126,7 @@ For the Copperwind option, Job E decided without any tool, and your reasons:
 
 For your own project, the part of the job that stays with a person, and why:
 
-### Part 2, Task 4
+### Part 2, Task 8
 
 Fill `toolkit-lastname/verification-trail-readme-template.md` for your
 project: every piece, where it lives, and what a person checked.
@@ -136,7 +136,7 @@ Your filled Verification Trail README (paste it):
 
 ## Part 3: Extension
 
-### Part 3, Task 1
+### Part 3, Task 9
 
 Fill `toolkit-lastname/presentation-outline-template.md` for your
 stakeholder (Mei Lin, for the Copperwind option), with every evidence
@@ -147,7 +147,7 @@ Your filled Presentation outline (paste it):
 
 The presentation (format, date given, and where your instructor can find it):
 
-### Part 3, Task 2
+### Part 3, Task 10
 
 Test one claim from your presentation against your log, the way Fix It
 12.1 did. Quote the claim and the log lines behind it, mark it Holds or
@@ -161,7 +161,7 @@ Holds or not, and why:
 
 The claim rewritten from the counts (if it failed):
 
-### Part 3, Task 3
+### Part 3, Task 11
 
 Write a reflection of at most 200 words from your log. Name two things
 AI did well and two it got wrong, each with its log entry, one thing
@@ -172,7 +172,7 @@ Your reflection (at most 200 words):
 
 Word count:
 
-### Part 3, Task 4
+### Part 3, Task 12
 
 Write your Ethics Statement in
 `toolkit-lastname/ethics-statement-template.md`, all five sections,
@@ -180,7 +180,7 @@ naming the file or log entry behind each claim.
 
 Your Ethics Statement (paste all five sections):
 
-### Part 3, Task 5
+### Part 3, Task 13
 
 Assemble your Toolkit in `toolkit-lastname`. Save your best Work Order
 prompt as a prompt card from `prompt-card-template.md`, and add it to
@@ -196,7 +196,7 @@ Your filled Toolkit README (paste it):
 
 ### Q1
 
-Quote the presentation claim you tested in Part 3 Task 2 and the prompt
+Quote the presentation claim you tested in Part 3 Task 10 and the prompt
 log entries behind it. Explain whether it held, and how the result
 changed The limits in your outline.
 

@@ -44,7 +44,7 @@ general AI.
 
 ## Part 2: Application
 
-### Part 2, Task 1: Milestones to today
+### Part 2, Task 4: Milestones to today
 
 Pick four milestones from the Section 1.2 table, at least one from
 each era. For each one give the milestone, the era you place it in,
@@ -52,13 +52,13 @@ one tool you can use today that descends from it, and one sentence on
 the connection. Then defend one borderline case (Deep Blue or Watson)
 in two sentences.
 
-### Part 2, Task 2: Your own inventory
+### Part 2, Task 5: Your own inventory
 
 List five or more apps on your phone or computer that carry at least
 one AI feature. For each one, name the feature, the kind of tool it
 belongs to (Section 1.3), and the type of AI you believe powers it.
 
-### Part 2, Task 3: A first conversation, documented
+### Part 2, Task 6: A first conversation, documented
 
 Paste the prompt you sent in Try It Yourself 1.4 and the full response
 you received. Then write two sentences on whether the response agreed
@@ -72,14 +72,14 @@ Your two sentences:
 
 ## Part 3: Extension
 
-### Part 3, Task 1: Copperwind's inventory, sorted
+### Part 3, Task 7: Copperwind's inventory, sorted
 
 Sort items A through H in `copperwind-ai-inventory.txt` by type
 (rule-based system, machine learning, generative AI, or not AI), with
 one line of reasoning each. Use only what the brief says about how
 each system works.
 
-### Part 3, Task 2: The pilot recommendation
+### Part 3, Task 8: The pilot recommendation
 
 Recommend the two items on the list, or two new uses, that make the
 best first pilot. Explain why in plain language a technician would
@@ -88,7 +88,7 @@ accept (about 100-150 words).
 Risk to settle first (name one risk you see on the list that the pilot
 should settle before it starts):
 
-### Part 3, Task 3: The staff note, checked
+### Part 3, Task 9: The staff note, checked
 
 Write your own prompt that supplies only facts from the brief and asks
 for a four-sentence note from Mei Lin to all staff. Include at least
@@ -112,7 +112,7 @@ chapter's rule about what never goes into an AI tool, explain what
 Copperwind needs to find out about item G before the pilot starts.
 Cite the line in the brief that makes it a risk, and say which type of
 AI it is. Then quote one sentence and its mark (IN MY PROMPT or ADDED
-BY THE TOOL) from your Part 3 Task 3 log, and say what it shows about
+BY THE TOOL) from your Part 3 Task 9 log, and say what it shows about
 drafts nobody reviews.
 
 ### Q2

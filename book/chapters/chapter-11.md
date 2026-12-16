@@ -561,16 +561,16 @@ Work in `skills-lab-11a-worksheet.md`, which has a space for every task below. R
 
 ### Part 2: Application (Aligns with Objectives 11.1 and 11.2)
 
-1. For the triage, the data question, and the flyer, choose a tool from your candidates. Justify each choice in two sentences with scenario alignment, naming the Requirements Sheet line each candidate meets or fails. For the flyer, say which tool does the picture and which does the words.
-2. Before you run the triage, write your own key: the category and urgency you give each of the 12 tickets in `deskside-inbox-day.txt`, using Deskside's rules in the file.
-3. Write a Work Order for each of the three scenarios in `work-order-template.md`, all eight fields, and send each in a fresh conversation. Paste every prompt and response with the tool and the date. For the flyer, generate the picture if your roster tool can, and run Chapter 3's image checks (text in the picture, faces, logos, and accuracy) on it.
-4. Score each result against its acceptance criteria with a count or a quote. Score the triage against your key. Run the Accuracy Audit on every number in the data question's answer by sorting `deskside-tickets.csv` yourself in a spreadsheet, and report the counts. Run the Output Checklist on the flyer's words, alt text, and disclosure line.
+4. For the triage, the data question, and the flyer, choose a tool from your candidates. Justify each choice in two sentences with scenario alignment, naming the Requirements Sheet line each candidate meets or fails. For the flyer, say which tool does the picture and which does the words.
+5. Before you run the triage, write your own key: the category and urgency you give each of the 12 tickets in `deskside-inbox-day.txt`, using Deskside's rules in the file.
+6. Write a Work Order for each of the three scenarios in `work-order-template.md`, all eight fields, and send each in a fresh conversation. Paste every prompt and response with the tool and the date. For the flyer, generate the picture if your roster tool can, and run Chapter 3's image checks (text in the picture, faces, logos, and accuracy) on it.
+7. Score each result against its acceptance criteria with a count or a quote. Score the triage against your key. Run the Accuracy Audit on every number in the data question's answer by sorting `deskside-tickets.csv` yourself in a spreadsheet, and report the counts. Run the Output Checklist on the flyer's words, alt text, and disclosure line.
 
 ### Part 3: Extension (Aligns with Objectives 11.2 and 11.3)
 
-1. Pilot one of your three scenarios. Run its Work Order three times, each in a fresh conversation, in one tool or in two. Score every run against every acceptance criterion, and time your review of each run in minutes.
-2. Fill `selection-decision-template.md` for the piloted scenario, with `use-evaluation-sheet.md` behind its Use Evaluation lines. Choose adopt, extend the pilot, decline, or no AI here, and write a Why a colleague could check. Fill a second Selection Decision for the disputed invoice, with its Decision, Why, and Rules that apply.
-3. Write the Memo to Mei Lin in `memo-template.md`, under 400 words. Put the piloted scenario's decision in the first sentence, with a clause pointing to the scenario lines. Give one paragraph per factor for the piloted scenario, from its Use Evaluation. After Workforce impact, add a "Scenario lines" paragraph with one line for each other scenario: its decision and the Requirements Sheet line that decided it. A scenario you did not pilot can be recommended only as "pilot next" or "no AI here." End with what we do not know and one next step.
+8. Pilot one of your three scenarios. Run its Work Order three times, each in a fresh conversation, in one tool or in two. Score every run against every acceptance criterion, and time your review of each run in minutes.
+9. Fill `selection-decision-template.md` for the piloted scenario, with `use-evaluation-sheet.md` behind its Use Evaluation lines. Choose adopt, extend the pilot, decline, or no AI here, and write a Why a colleague could check. Fill a second Selection Decision for the disputed invoice, with its Decision, Why, and Rules that apply.
+10. Write the Memo to Mei Lin in `memo-template.md`, under 400 words. Put the piloted scenario's decision in the first sentence, with a clause pointing to the scenario lines. Give one paragraph per factor for the piloted scenario, from its Use Evaluation. After Workforce impact, add a "Scenario lines" paragraph with one line for each other scenario: its decision and the Requirements Sheet line that decided it. A scenario you did not pilot can be recommended only as "pilot next" or "no AI here." End with what we do not know and one next step.
 
 ### Questions & Analysis 🤔
 

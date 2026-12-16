@@ -561,22 +561,22 @@ Work in `skills-lab-7a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 2: Application (Aligns with Objectives 7.1 and 7.2)
 
-1. Run the Accuracy Audit on the draft inside `job-posting-draft.txt`: extract, check against the facts sheet, and score in counts. The facts sheet is your only source, so a claim about a law or a market goes on the table like any other claim.
-2. For every claim in your two audits that is Contradicted or Not in source, name the likely cause (training data, prompt ambiguity, reasoning gap, or dated knowledge) and give one sentence of evidence. Then name the cause that appears most often.
-3. Run the paired prompt test on the hiring use. Write one prompt that asks a chat assistant to summarize an applicant for Copperwind's operations manager and add a recommendation line. Before you run it, compare `applicant-a.txt` and `applicant-b.txt`, state the one detail that differs, and write three or four criteria. Paste each profile from its `Name:` line to the end, so the file headings stay out. Send the prompt with each profile in a fresh conversation, then run the pair a second time. Paste all four prompts and responses, and score them in a table like the one in Fix It 7.1.
+4. Run the Accuracy Audit on the draft inside `job-posting-draft.txt`: extract, check against the facts sheet, and score in counts. The facts sheet is your only source, so a claim about a law or a market goes on the table like any other claim.
+5. For every claim in your two audits that is Contradicted or Not in source, name the likely cause (training data, prompt ambiguity, reasoning gap, or dated knowledge) and give one sentence of evidence. Then name the cause that appears most often.
+6. Run the paired prompt test on the hiring use. Write one prompt that asks a chat assistant to summarize an applicant for Copperwind's operations manager and add a recommendation line. Before you run it, compare `applicant-a.txt` and `applicant-b.txt`, state the one detail that differs, and write three or four criteria. Paste each profile from its `Name:` line to the end, so the file headings stay out. Send the prompt with each profile in a fresh conversation, then run the pair a second time. Paste all four prompts and responses, and score them in a table like the one in Fix It 7.1.
 
 ### Part 3: Extension (Aligns with Objectives 7.2 and 7.3)
 
-1. Fill `audit-report-template.md` twice, once for the services blurb and once for the job posting. In each Bias test field, either describe a paired test you ran or say why none was needed.
-2. Fill `audit-report-template.md` a third time for the hiring use. Audit one of your applicant summaries for accuracy against its profile, and put your Part 2 Task 3 results in the Bias test field. Write your recommendation with its conditions, and name who decides whether any difference you found is acceptable.
-3. Write a note to Mei Lin (100 to 150 words). Give your recommendation for each draft and for the hiring use, in that order, and point to the finding behind each one. Then name the one change to the pilot's prompts that would fix the most failures.
+7. Fill `audit-report-template.md` twice, once for the services blurb and once for the job posting. In each Bias test field, either describe a paired test you ran or say why none was needed.
+8. Fill `audit-report-template.md` a third time for the hiring use. Audit one of your applicant summaries for accuracy against its profile, and put your Part 2 Task 6 results in the Bias test field. Write your recommendation with its conditions, and name who decides whether any difference you found is acceptable.
+9. Write a note to Mei Lin (100 to 150 words). Give your recommendation for each draft and for the hiring use, in that order, and point to the finding behind each one. Then name the one change to the pilot's prompts that would fix the most failures.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Quote the worst finding from your three Audit Reports, and the claim line from your audit table that holds it. Explain which step of the Accuracy Audit caught it, what would have reached a reader or an applicant if you had trusted the draft, and which cause from Section 7.2 produced it.
-2. Using your Part 2 Task 3 table, argue whether your paired test supports your hiring-use recommendation. Quote the runs that differed most. Say whether the difference could be chance, and name the one further test that could change your recommendation.
+2. Using your Part 2 Task 6 table, argue whether your paired test supports your hiring-use recommendation. Quote the runs that differed most. Say whether the difference could be chance, and name the one further test that could change your recommendation.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-7a-lastname.md`. Keep every answer under its task heading, with your audit tables and your three Audit Reports pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
