@@ -174,7 +174,7 @@ Write an email to our residential clients about the switch to our winter waterin
 Facts: On November 1, we switch every client's irrigation timer to the winter schedule. Your crew will make the change at your regular monthly visit, so you do not need to do anything. Plants that went in during the last 60 days stay on the summer schedule until your crew lead checks them. Questions go to the office at 480-555-0163.
 [Step 4: set the tone and who signs, the version 2 change]
 Keep it friendly. Sign it "The Office Team" and leave no blanks or placeholders to fill in.
-[Step 5: forbid what version 2 added, the version 3 change]
+[Step 5: forbid the added reasons, the version 3 change]
 Use only the facts above, and do not add reasons, benefits, or watering advice of your own.
 ```
 
@@ -342,7 +342,7 @@ A prompt card records its last run with the tool, the model, and the date, becau
 
 ### A Fair Comparison
 
-A comparison is fair only when the prompt is the one thing that stays the same. Follow five rules:
+A comparison is fair only when the tool is the one thing that changes. Follow five rules:
 
 * **Same prompt,** word for word. Rewording it "to suit" a tool means you are testing two prompts.
 * **Same input,** pasted the same way.

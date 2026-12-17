@@ -6,6 +6,8 @@ Set these up once, before Chapter 1. You need the course data pack, two AI tools
 
 Every Skills Lab uses provided files: a worksheet, a scenario brief, and templates. They all come in one zip file, the **course data pack**.
 
+Some instructors post a shorter version of a lab in their course site. If yours does, turn that one in, and use the lab in this book as extra practice.
+
 1. Download [cis137-data-pack.zip](https://jor2050111.github.io/data-packs/cis137-data-pack.zip).
 2. Extract it with the steps for your device in the table below. You get one folder named `cis137`, with `assets/code/chapter-01/` through `chapter-12/` inside.
 3. Move the `cis137` folder somewhere you can find again, such as your documents folder or your school cloud drive. Do not work inside the zip file. Some systems will let you open a file there and then lose your changes.

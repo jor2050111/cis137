@@ -145,7 +145,7 @@ Sample response (captured from a chat assistant, October 2026). Your output may 
 Thu 6pm | Seed Library Swap | Community room | Free, bring seeds in labeled envelopes
 ```
 
-Chapter 4 labels examples as Format, because they show the shape of the answer. Two samples did what a paragraph of style rules would struggle to do. The tool copied the order, the short day and time, the bars, and the plain ending, and it dropped the extra promise. Two or three samples are usually enough. Make them differ in the details you want the model to vary, and match in the shape you want it to keep.
+Chapter 4 labels examples as Format, because they show the shape of the answer. Two samples carried the whole style without one written rule. The tool copied the order, the short day and time, the bars, and the plain ending, and it dropped the extra promise. Two or three samples are usually enough. Make them differ in the details you want the model to vary, and match in the shape you want it to keep.
 
 ### Try It Yourself 5.1: Count What It Invents 🛠️
 
