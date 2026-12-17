@@ -42,7 +42,7 @@ pages and the late edits, and ran every check.
 * The theme's contrast fix in `shared/stylesheets/brand.css`. The other
   books get it at their next sync
 
-**Waiting for Mr. Vega:** eight decisions with ready wording in
+**Waiting for Mr. Vega:** eleven decisions with ready wording in
 co-professor, `01-teaching/11-cis137-ai-fundamentals/cis137-open-decisions.md`.
 The first two (how AI helped make the book, and the license line on sample
 responses) touch this repo. Chapters 10 to 12 still wait for his read.
