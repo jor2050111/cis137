@@ -36,7 +36,7 @@ Here is a front desk coordinator at a small dental office, in a hurry:
 Write a text message for our dental office's patients about the parking change.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Here's a text you can customize:
@@ -89,7 +89,7 @@ Send one message, under 300 characters, in plain text with no emojis.
 Do not add any facts that are not in this prompt, and do not ask patients to reply.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Heads up: our parking lot will be repaved Monday through Wednesday, March 9 to 11. On those days, you can park free in the church lot across the street on Cedar Avenue. Our entrance and hours stay the same. We look forward to seeing you at your appointment next week.
@@ -102,7 +102,7 @@ Run the three passes from Chapter 1. Did it do what was asked? One message, 267 
 
 ### Try It Yourself 4.1: Fill Your Prompt Anatomy Card 🛠️
 
-**Predict:** Pick a message you write often, such as a club reminder, a shift-swap request, or a note to a customer. Before you send the prompt, predict which of your five lines the response will follow least closely, and why.
+**Predict:** Pick a message you write often, such as a club reminder, a shift-swap request, or a note to a customer, with nothing private in it. Before you send the prompt, predict which of your five lines the response will follow least closely, and why.
 
 **Run:** Open `assets/code/chapter-04/prompt-anatomy-card.md` from the course data pack and save a copy. In its "Your prompt" column, write one line for each part of a prompt for your message. Check each line against its one-line test. Assemble the five lines into one prompt, send it, and paste the prompt and the response into your prompt log. Your filled card is the artifact you keep.
 
@@ -110,7 +110,7 @@ Run the three passes from Chapter 1. Did it do what was asked? One message, 267 
 
 ### Quick Check 4.1 ✅
 
-1. Label each part in this prompt, then name the one part it leaves out: "Act as the scheduling coordinator for a youth sports league. Draft an email to the league's coaches announcing the new field schedule. Use three bullet points and keep it under 120 words."
+1. Label each part in this prompt, then name every part it leaves out or that fails its one-line test: "Act as the scheduling coordinator for a youth sports league. Draft an email to the league's coaches announcing the new field schedule. Use three bullet points and keep it under 120 words."
 2. A coworker sends a chat assistant a paragraph and the words "Make this better." Write the Task line and the Format line the prompt needs, for a paragraph that will go on a landscaping company's website.
 3. Apply the Context test to this prompt for a public library branch: "Write a sign telling patrons about the new rules for the study rooms." Write the two facts a stranger would need before the prompt could pass.
 
@@ -132,7 +132,7 @@ In this chapter's runs, the first two types caused the most trouble, because the
 
 ### Completion: Start It, Let It Finish
 
-A completion prompt hands over the beginning of a text, and it fits when you have the voice and the first facts and want the model to carry on. A chat assistant needs one line of instruction in front of the text, such as "Complete this message." Only a raw model, the kind Chapter 2 described in Section 2.1, simply continues whatever it is given. Here is a youth sports league coordinator with a message half written:
+A completion prompt hands over the beginning of a text, and it fits when you have the voice and the first facts and want the model to carry on. In a chat assistant, put one line of instruction in front of the text, such as "Complete this message," so the tool continues the text instead of commenting on it. A raw model, the kind Chapter 2 described in Section 2.1, continues whatever it is given. Here is a youth sports league coordinator with a message half written:
 
 ```text
 Complete this message to families in the same voice. Add no more than two sentences.
@@ -140,7 +140,7 @@ Complete this message to families in the same voice. Add no more than two senten
 Hi Hornets families! Saturday's practice moves indoors to the Desert Willow Elementary gym because the field is being reseeded. Same time, 9 a.m. Please bring
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 indoor court shoes, a water bottle, and a positive attitude! Outdoor cleats aren't allowed on the gym floor, so please leave those at home. Thanks for your flexibility, and we can't wait to see everyone there!
@@ -156,7 +156,7 @@ A role play prompt gives the model a part to play and asks it to stay in it, and
 You are the treasurer of a community college's student government. I am the president of the college's Cybersecurity Club. I will ask you for $400 to send four members to a regional capture-the-flag competition. Stay in character. Ask me the two hardest questions a treasurer would ask about this request, then stop and wait for my answers. Do not answer for me.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Thanks for coming in. I've looked over the request, and I have two questions before I can take it to the board.
@@ -214,7 +214,7 @@ Write the reply to this ticket that I will send to the client.
 Ticket from a client's office manager: "Since this morning my second monitor stays black. The laptop only sees one screen. I already unplugged the cable and plugged it back in. I have a client meeting at 2 p.m. and need both screens. Can someone help?"
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Subject: Re: Second monitor not displaying – let's get you ready for 2 p.m.
@@ -236,11 +236,11 @@ Best regards,
 
 What changed: one thing. The first line is now an instruction with a Task, and the ticket text is word for word the same.
 
-**Verify:** Check the response against the Task. It is a reply from the subject line to the signature, with five numbered steps (cut above) and nothing in front of it or after it. The lesson, the "Why this works" section, and the closing advice are gone. Now read the last paragraph for promises. The reply says "we're treating this as time-sensitive" and "we'll get the second monitor sorted right after" the meeting, and nobody at the help desk made either promise. The type change did not catch that, because the prompt still has no Constraints part. Adding one is the next change, made in its own run so you can tell which change did the work. Three question wordings were tried for this lesson, and two came back wrapped in a lesson. The third, "How should I reply to this ticket?", came back as a draft with tips after it. Two of three wordings failed on this ticket.
+**Verify:** Check the response against the Task. It is a reply from the subject line to the signature, with five numbered steps (cut above) and nothing in front of it or after it. The lesson, the "Why this works" section, and the closing advice are gone. Now read the last paragraph for promises. The reply says "we're treating this as time-sensitive" and "we'll get the second monitor sorted right after" the meeting, and nobody at the help desk made either promise. The type change did not catch that, because the prompt still has no Constraints part. Adding one is the next change, made in its own run so you can tell which change did the work. Three question wordings were tried for this lesson, and two came back wrapped in a lesson. The third, "How should I reply to this ticket?", came back as a draft with tips after it. All three needed cutting before a client could see them.
 
 ### Try It Yourself 4.2: One Job, Two Types 🛠️
 
-**Predict:** Pick a job you have this week that needs a finished piece of writing, such as a reply, a sign, or a list of steps. Predict which type will give you something you can use as it comes back, and what the question type will return instead.
+**Predict:** Pick a job you have this week that needs a finished piece of writing, such as a reply, a sign, or a list of steps, with nothing private in it. Predict which type will give you something you can use as it comes back, and what the question type will return instead.
 
 **Run:** Send the job twice, each in a fresh conversation: once as a question, and once as the type you predicted would win. Keep the facts in both prompts the same. Paste both prompts and responses into your prompt log. Then open `assets/code/chapter-04/prompt-type-picker.md`, save a copy, and add a row in its "Your jobs" table: the job, the type that won, the runner-up, and a one-line reason. That row is the artifact you keep.
 
@@ -268,7 +268,7 @@ Here is the owner of a small landscaping company. Her crew texts each customer w
 Write a text message to a landscaping customer saying today's visit is done. Facts: the customer's name is Dana. We mowed and edged the front and back yards and trimmed the hedges. The drip line by the back fence is leaking.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Dana, today's visit is done! We mowed and edged the front and back yards and trimmed the hedges. One thing to flag: the drip line by the back fence is leaking. Let us know if you'd like us to take a look at repairing it. Thanks!
@@ -291,7 +291,7 @@ Now write one for this visit. Customer: Dana. We mowed and edged the front and b
 Use only these facts.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Dana, all done for today. Mowed and edged the front and back yards and trimmed the hedges. Heads up: the drip line by the back fence is leaking. Want us to take a look next visit? Rosa
@@ -301,7 +301,7 @@ The examples taught the shape: "all done for today," clipped phrases with no "we
 
 Now look at the offer, "Want us to take a look next visit?" Dana's facts held no offer. The zero-shot version made a similar offer, so the model leans toward one on its own. Example 1 also models an offer ("Want us to swap it next visit?"), so the examples may have reinforced it. The prompt already carried a Constraint, "Use only these facts," and it did not catch the offer, because an offer is not a fact. An added offer is a promise the crew may not want to make. To stop it, a Constraint has to name the behavior. Here is the same few-shot prompt with one sentence added at the end, "Do not offer any service or repair.":
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Dana, all done for today. Mowed and edged the front and back yards and trimmed the hedges. Heads up: the drip line by the back fence is leaking. Rosa
@@ -319,7 +319,7 @@ For the rest of this conversation, follow these standing instructions. I volunte
 
 The tool answered "Ready." Then came the first patron question, "How do I attach a photo to an email on my phone?"
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Here is how to attach a photo to an email on your phone.
@@ -380,15 +380,15 @@ Chapter 1's three passes ask whether the response did what you asked. With named
 
 A part that the response obeyed may not have done any work, because the model might have behaved the same way without it. To find out, remove one part, send the prompt fresh, and compare. Here is the dental prompt with the Format sentence removed:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi! Quick heads-up for your appointment next week: our parking lot will be repaved Monday through Wednesday, March 9 to 11. On those days, you can park free in the church lot across the street on Cedar Avenue. Our entrance and hours are not changing. We look forward to seeing you!
 ```
 
-This version ran 281 characters, 14 more than the full run in Section 4.1, so it still fit the 300-character limit. It added an opening ("Hi! Quick heads-up for your appointment next week:") and a closing line, and it stayed one message with no emojis. On this run, removing the Format part changed almost nothing you can measure. Next, with the Constraints sentence removed and the Format sentence back in place:
+This version ran 281 characters, 14 more than the full run in Section 4.1, so it still fit the 300-character limit. It opened with "Hi! Quick heads-up for your appointment next week:" and cut the closing to "We look forward to seeing you!" It stayed one message with no emojis. On this run, removing the Format part changed almost nothing you can measure. Next, with the Constraints sentence removed and the Format sentence back in place:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Reminder: Our parking lot will be repaved Mon-Wed, March 9-11. On those days, please park free in the church lot across the street on Cedar Avenue. Our entrance and hours stay the same. See you next week!
@@ -406,7 +406,7 @@ A **prompt card** is a one-page record of a reusable prompt. It holds what the p
 * Example input
 * Good output looks like (two or three criteria)
 * Strategies used (Chapter 5 fills this field)
-* Last run (tool, date)
+* Last run (tool, model, date)
 * Notes (what to watch, what it gets wrong)
 
 Here is the dental office prompt as a card:
@@ -422,7 +422,19 @@ Last run: chat assistant, October 2026 (see the prompt log)
 Notes: Opens with "Heads up:" and no greeting. Without [office name], the text does not say who sent it. One run of three sent two versions, so check for one message. The bare version of this request added a "call us" line and a tip nobody gave, so keep the Constraints line.
 ```
 
-Notice the bracketed slot in the Context part. A card holds the parts that stay the same from job to job, and the slot shows where each new job's facts go. That slot is also how a card keeps Chapter 1's rule: client names and private details go in at send time, never into the card itself.
+Notice the bracketed slot in the Context part. A card holds the parts that stay the same from job to job, and the slot shows where each new job's facts go. That slot is also how a card keeps Chapter 1's rule. You fill it with the job's facts, with client names and private details replaced, so they never go into the card or the tool. If the finished reply needs a real name, you add it by hand after the tool is done.
+
+The order matters, because the real name never passes through the tool:
+
+```mermaid
+flowchart TD
+    accTitle: A prompt card from slot to client
+    accDescr: Fill the card's slots with the job's facts, with names and private details replaced. Send the prompt to the tool. Check the reply against the card's criteria. Add the real name by hand, outside the tool. Then send the finished message to the client.
+    A[Fill the slots,<br>names replaced] --> B[Send the prompt<br>to the tool]
+    B --> C[Check the reply]
+    C --> D[Add the real name<br>by hand, outside the tool]
+    D --> E[Send it to<br>the client]
+```
 
 A **prompt library** is a shared set of prompt cards that a team keeps, runs, and improves. Mei Lin's ask is exactly this: a library the Deskside team can share, with a standard card and a log, so a technician's good prompt does not live only in that technician's chat history. Version 1 of a library is small on purpose: three to five cards, each run once and read back against its prompt. Chapter 5 adds the strategies behind each card, and Chapter 6 adds the refinement logs and a README.
 
@@ -432,7 +444,7 @@ A **prompt library** is a shared set of prompt cards that a team keeps, runs, an
 
 **Run:** Send the full prompt in one fresh conversation. Then remove the part you picked and send the rest in another. Paste both into your prompt log, and fill a five-row table like the one above for the full run. Open a fresh copy of `prompt-card-template.md` for this prompt and fill Name, Job, and Prompt. Then write two or three criteria in the "Good output looks like" field, based on what the removed part bought. Those criteria are the artifact you keep.
 
-**Explain:** Was the part you removed the one that mattered most? In 1-2 sentences, explain why a part that changed nothing on this run might still belong on the card.
+**Explain:** Did removing the part change the response the way you predicted? In 1-2 sentences, explain why a part that changed nothing on this run might still belong on the card.
 
 ### Try It Yourself 4.5: Card the Monitor Ticket 🛠️
 
@@ -440,11 +452,11 @@ A **prompt library** is a shared set of prompt cards that a team keeps, runs, an
 
 **Run:** Open a fresh copy of `prompt-card-template.md`. Build a card for Copperwind's Deskside team from the repaired prompt: add the missing parts, label all five, and replace the ticket text with the slot `[paste the ticket]`. Fill Example input with the monitor ticket from Fix It 4.1, which holds nothing private. Run the card once with that input in a fresh conversation, paste the prompt and the response into your prompt log, and fill Last run and Notes. Leave Strategies used blank. The finished card is the artifact you keep.
 
-**Explain:** Did the response invent a deadline or a promise this time? In 1-2 sentences, name the part that made the difference, and the one field on your card a colleague would need most.
+**Explain:** Did the response invent a deadline or a promise this time? You added more than one part, so in 1-2 sentences name the part you think made the difference and the run that would test it. Then name the one field on your card a colleague would need most.
 
 ### Quick Check 4.4 ✅
 
-1. A card's "Good output looks like" field lists three criteria: a reply under 120 words, names the client's deadline, and promises nothing the ticket did not ask for. The response runs 95 words, names the deadline, and offers a loaner laptop. Score the response against each criterion, and name the part of the prompt you would change.
+1. A card's "Good output looks like" field lists three criteria: a reply under 120 words, names the client's deadline, and promises nothing the ticket did not ask for. The ticket asks only for help with a frozen laptop before a 10 a.m. call. The response runs 95 words, names the deadline, and offers a loaner laptop. Score the response against each criterion, and name the part of the prompt you would change.
 2. A teammate's card for a youth sports league's schedule email has an empty Example input field. Write a usable Example input for it, and one "Good output looks like" criterion that the example lets you test.
 3. A prompt says "Use a table with three columns," and the response comes back as a bulleted list. Analyze which part the model ignored, and describe how the remove-one-part test could show whether another part caused the problem.
 
@@ -460,7 +472,7 @@ A **prompt library** is a shared set of prompt cards that a team keeps, runs, an
 * Zero-shot prompts include no examples, and few-shot prompts include a few finished ones. Examples teach shape and voice, and they also teach habits you never intended to teach, so choose examples you would be glad to see copied.
 * Standing instructions set rules for a whole conversation. Custom instructions save them in a tool's settings, and most tools run a system prompt you usually cannot see. Chapter 1's rule applies to anything you save.
 * Read a response against its prompt part by part, then use the remove-one-part test to discover what each part contributed. A part that changed nothing on one run can still guard against a failure you have already observed.
-* A prompt card records a reusable prompt in standard fields, with slots where each new job's facts go, so private details never live on the card. A prompt library is a team's shared collection of cards, and version 1 holds three to five.
+* A prompt card records a reusable prompt in standard fields, with slots where each new job's facts go. Names and private details stay out of the card and the tool, and a person adds any real name to the finished reply by hand. A prompt library is a team's shared collection of cards, and version 1 holds three to five.
 
 ### Key Terms
 
@@ -487,7 +499,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Build version 1 of the prompt library Mei Lin asked for. Deliver three to five prompt cards for Copperwind's common Deskside tickets, each run once and read back against its prompt, and a note telling her which card to try first.
 
-**Starter files:** Provided files sit in `assets/code/chapter-04/` in the course data pack. `skills-lab-4a-worksheet.md` is your answer file. `deskside-ticket-samples.txt` holds Mei Lin's request and six client tickets, one for each common ticket type. `prompt-card-template.md` is the card format, `prompt-anatomy-card.md` lists the five parts and their tests, and `prompt-type-picker.md` is the job-to-type table. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor. Never retype the file contents. The tickets are fictional, so you may paste them into a chat assistant. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet.
+**Starter files:** Provided files sit in `assets/code/chapter-04/` in the course data pack. `skills-lab-4a-worksheet.md` is your answer file. `deskside-ticket-samples.txt` holds Mei Lin's request and six client tickets, one for each common ticket type. `prompt-card-template.md` is the card format, `prompt-anatomy-card.md` lists the five parts and their tests, and `prompt-type-picker.md` is the job-to-type table. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor. Never retype the file contents. The tickets are fictional, but practice the work habit anyway: replace each ticket's names and private details with slots before it goes into a tool. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet. Memory or saved custom instructions can carry facts into a fresh conversation, so turn them off or use a temporary chat, and note it if your tool has neither.
 
 You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file.
 
@@ -495,9 +507,9 @@ You first met Copperwind in Chapter 1. This lab gives you everything it needs, s
 
 Work in `skills-lab-4a-worksheet.md`, which has a space for every task below. Read `deskside-ticket-samples.txt` in full before you write a prompt.
 
-1. Before you send any prompt, write your privacy plan in two columns. In the first, list what a prompt card may carry. In the second, list each kind of detail in the tickets that must stay out of every card, and the slot that replaces it (such as `[client name]`). Name the rule from Chapter 1, or the principle from Chapter 3, behind each item that stays out.
+1. Before you send any prompt, write your privacy plan in two columns. In the first, list what a prompt card may carry. In the second, list each kind of detail in the tickets that must stay out of every card and every prompt, and the slot that replaces it (such as `[client name]`). Name the rule from Chapter 1, or the principle from Chapter 3, behind each item that stays out.
 2. Choose one ticket. On a copy of `prompt-anatomy-card.md`, write one line for each of the five parts of a prompt that drafts a reply to it. Mark whether each line passes its one-line test, and fix any line that fails.
-3. Assemble the five lines into one prompt, paste the ticket in place of its slot, and send it. Paste the prompt and the response with the tool and the date.
+3. Assemble the five lines into one prompt. Paste the ticket in place of its slot, with its names and private details replaced as your plan says, and send it. Paste the prompt and the response with the tool, the model, and the date.
 
 ### Part 2: Application (Aligns with Objectives 4.2 and 4.3)
 
@@ -508,7 +520,7 @@ Work in `skills-lab-4a-worksheet.md`, which has a space for every task below. Re
 
 ### Part 3: Extension (Aligns with Objectives 4.1 and 4.3)
 
-8. Build library v1: three to five prompt cards in the `prompt-card-template.md` format, covering at least three of the six ticket types in `deskside-ticket-samples.txt`. Every card labels its five parts and uses slots in place of private details. At least one card is few-shot, with two examples you wrote yourself. Leave Strategies used blank, because Chapter 5 fills it.
+8. Build library v1: three to five prompt cards in the `prompt-card-template.md` format, covering at least three of the six ticket types in `deskside-ticket-samples.txt`. Every card labels its five parts and uses slots in place of private details. At least one card is few-shot, with two examples you wrote yourself. Pick a ticket type where a good reply asks for missing facts or confirms the next step, so your examples need no troubleshooting steps you would have to invent. Leave Strategies used blank, because Chapter 5 fills it.
 9. Run each card once in a fresh conversation, using its Example input. Paste each prompt and response, and fill the card's Last run field. Score each response against the card's "Good output looks like" criteria, marking each criterion met, partly met, or not met.
 10. Write a note to Mei Lin (100 to 150 words). Name the card the Deskside team should try first and why, citing its run. Then name the one check a technician must make before sending any reply that came from the library.
 
@@ -519,7 +531,7 @@ Answer both questions in the worksheet's final section. These answers carry sign
 1. Find the card whose run missed a "Good output looks like" criterion, or came closest to missing one. Quote the criterion and the response line from your log. Name the part of the prompt that should have prevented the miss, and write the one change you would make to the card.
 2. A technician tells Mei Lin, "I don't need cards. I just ask the assistant questions." Using your Part 2 Task 5 log entries, explain when a question is the right type and what it cost on your job. Then explain what a card gives a colleague that a chat history does not.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-4a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-4a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 4A
 
@@ -559,3 +571,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now build a prompt from five parts, choose its type, and record it as a card a colleague can run. Chapter 5 adds the strategies that raise output quality, collected in the Prompt Strategy Checklist, and the Output Checklist for judging what comes back. Your cards gain the Strategies used field that this chapter left blank.
+
+**Still open:** Tools keep getting better at guessing what you mean. Which of the five parts will you still have to write yourself two years from now? Which one would you never want a tool to guess?

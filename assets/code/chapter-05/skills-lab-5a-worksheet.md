@@ -2,9 +2,10 @@
 
 Rename this file `skills-lab-5a-lastname.md` and type your answers
 under each task. Keep the headings. Wherever a task asks for a prompt
-or a response, paste it exactly as it appeared, with the tool you used
-and the date. Send each run in a fresh conversation. Add more
-repair-sheet blocks wherever you make more runs.
+or a response, paste it exactly as it appeared, with the tool you used, the model,
+and the date. Send each run in a fresh conversation. Turn off memory
+or use a temporary chat, and note it if your tool has neither. Add more repair-sheet blocks wherever you make more
+runs.
 
 ## Part 1: Foundation
 
@@ -22,9 +23,9 @@ Your one-sentence reason:
 
 ### Part 1, Task 2: Weak Prompt 1, run and scored
 
-Send Weak Prompt 1 exactly as written. Paste the prompt and the response with the tool and the date. Score the response with the Output Checklist: Yes, Partly, or No on each check, with the line you quoted to decide it.
+Send Weak Prompt 1 exactly as written. Paste the prompt and the response with the tool, the model, and the date. Score the response with the Output Checklist: Yes, Partly, or No on each check, with the line you quoted to decide it.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -44,7 +45,7 @@ Choose the one strategy from the Prompt Strategy Checklist that would fix the re
 
 The strategy you chose, and the failure it targets:
 
-Repaired prompt (tool, date):
+Repaired prompt (tool, model, date):
 
 Response:
 
@@ -67,7 +68,7 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
@@ -79,7 +80,7 @@ For Weak Prompts 2 and 3, run each as written, paste it, and score it. Diagnose 
 
 Weak Prompt 2
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -111,7 +112,7 @@ The missing strategy behind the worst failure, and why (one sentence):
 
 Weak Prompt 3
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -147,7 +148,7 @@ Repair Weak Prompts 2 and 3 one change at a time. After each change, send the pr
 
 Weak Prompt 2, change 1
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -170,13 +171,13 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
 Weak Prompt 2, change 2 (if needed)
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -199,13 +200,13 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
 Weak Prompt 2, change 3 (if needed)
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -228,7 +229,7 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
@@ -236,7 +237,7 @@ Weak Prompt 2: passed all five checks, or stopped after three changes?
 
 Weak Prompt 3, change 1
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -259,13 +260,13 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
 Weak Prompt 3, change 2 (if needed)
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -288,13 +289,13 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
 Weak Prompt 3, change 3 (if needed)
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -317,7 +318,7 @@ Repair-sheet block:
 * Checklist diagnosis (the missing strategy, and the line that shows the failure):
 * The one change (the strategy added, and the exact words added):
 * Repaired prompt (full text):
-* Tool and date:
+* Tool, model, and date:
 * Output Checklist score of the repaired prompt's response (checks passed, out of 5, with the check that changed):
 * Result (what improved, what did not, and whether you keep the change):
 
@@ -325,9 +326,9 @@ Weak Prompt 3: passed all five checks, or stopped after three changes?
 
 ### Part 2, Task 6: The backup-service email, claim by claim
 
-List every claim in your final backup-service email. Mark each one against the facts in the file as Holds, Contradicted, or Not in source (Chapter 2's verdicts). Fix any claim that is not Holds by hand, and say what you changed.
+List every claim in your final backup-service email. Mark each one against the file: Holds (it says the same), Contradicted (it says otherwise), or Not in source (it is silent, but a record could settle it). A claim no record could settle, such as how a reader will feel, is Unverifiable. Fix any claim that is not Holds by hand, and say what you changed.
 
-| Claim (quoted from the email) | Holds, Contradicted, or Not in source | The fact in the file it was checked against |
+| Claim (quoted from the email) | Holds, Contradicted, Not in source, or Unverifiable | The fact in the file it was checked against |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
@@ -343,7 +344,7 @@ What you changed, and why:
 
 ### Part 3, Task 7: Library v2
 
-Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled.
+Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled. You may add your Try It Yourself 5.5 card too.
 
 Starter Card 1 (or your own card), with Strategies used filled:
 
@@ -353,7 +354,7 @@ Starter Card 1 (or your own card), with Strategies used filled:
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 Starter Card 2 (or your own card), with Strategies used filled:
@@ -364,7 +365,7 @@ Starter Card 2 (or your own card), with Strategies used filled:
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 Starter Card 3 (or your own card), with Strategies used filled:
@@ -375,7 +376,7 @@ Starter Card 3 (or your own card), with Strategies used filled:
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 New card: the services page
@@ -386,7 +387,7 @@ New card: the services page
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 New card: the backup-service email
@@ -397,7 +398,7 @@ New card: the backup-service email
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 New card: the Deskside section
@@ -408,18 +409,20 @@ New card: the Deskside section
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
+
+Optional card: your Try It Yourself 5.5 card (shared mailbox reply), if you made one:
 
 ### Part 3, Task 8: One starter card, one strategy added
 
-Choose one starter card and one strategy it lacks. Run the card as written and then with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
+Choose one starter card and one strategy it lacks. Replace any name in its example input first. Then run the card as written and again with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
 
 The card and the strategy you added:
 
 Run 1, the card as written
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -435,7 +438,7 @@ Output Checklist score (Yes, Partly, or No, with the line that decided it):
 
 Run 2, the card with one strategy added
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -467,6 +470,6 @@ Your answer:
 
 ### Q2
 
-Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
+Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why. If every claim held, quote the claim that was hardest to trace and explain what made it hard.
 
 Your answer:

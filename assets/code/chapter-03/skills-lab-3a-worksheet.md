@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-3a-lastname.md` and type your answers
 under each task. Keep the headings. Wherever a task asks for a prompt
-or a response, paste it exactly as it appeared, with the tool you used
+or a response, paste it exactly as it appeared, with the tool you used, the model,
 and the date.
 
 ## Part 1: Foundation
@@ -31,16 +31,16 @@ Write a prompt that asks a chat assistant for at least five leads on
 Priya's topic, with no statistics. Each lead names the kind of
 organization likely to publish reliable information and what to search
 for on its site. Send the prompt, then paste the prompt and the
-response with the tool and the date.
+response with the tool, the model, and the date.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
 ### Part 1, Task 3: Leads checked
 
-Check at least three of the leads against primary sources. For each
-one, record the lead, the page you opened (title, publisher, and URL),
+Check at least three of the leads against primary sources, including
+every lead you plan to use in the item. For each one, record the lead, the page you opened (title, publisher, and URL),
 and the page's date. Then mark whether the lead held, partly held, or
 did not hold, with one line on what you found.
 
@@ -61,7 +61,7 @@ whether the caveat survived, quoting the line that shows it.
 
 Your caveat and why you chose it (one sentence):
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -78,9 +78,14 @@ brief's length, audience, and both facts Priya insists on. Send it,
 then paste the prompt and the response. Mark every claim in the
 response with where it came from (the brief, Source A, B, or C, or a
 lead you checked). Mark it CHANGED FROM SOURCE if it bends what the
-source said, or NOT SOURCED.
+source said, or NOT SOURCED. The brief and Sources A-C are fictional.
+They can back event details and what attendees reported. A general
+claim about how these scams work or what to do needs a published
+source you opened, so mark it NOT SOURCED until you find one. Priya's
+standing advice counts as sourced to the brief, because the item
+quotes it as Copperwind's advice.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -108,17 +113,32 @@ Your two sentences on the biggest change:
 
 ### Part 2, Task 7: The image, checked
 
-Write an image prompt for the item and generate one image in an image
-generator from your roster. Paste the image prompt with the tool and
-the date. Describe the image in two or three sentences, list what you
-checked (text in the image, faces, logos, and accuracy to the item),
-and write the alt text.
+Write an image prompt for the item. Then take one of two routes. Both
+run the same checks and earn the same points. Fill in the slots for
+the route you took.
 
-Image prompt (tool, date):
+Image route: generate one image from your prompt in an image generator
+from your roster. Paste the image prompt with the tool, the model, and the date.
+Describe the image in two or three sentences, list what you checked
+(text in the image, faces, logos, and accuracy to the item), and write
+the alt text. Submit the image file with this worksheet.
 
-Your description of the image:
+Text route: use this route if you cannot see images or have no image
+tool open to you. It needs no tool. Run the same four checks on the
+draft image described in `draft-image-description.txt`, quoting the
+line behind each problem you find. List what you would ask the
+volunteer to change, and write the alt text the corrected image should
+carry.
 
-What you checked (text in the image, faces, logos, accuracy to the item):
+Route you took (image or text):
+
+Your image prompt (and, on the image route, the tool, the model, and the date):
+
+Image route only. Your description of the image:
+
+What you checked (text in the image, faces, logos, accuracy to the item), quoting the line of the description on the text route:
+
+Text route only. What you would ask the volunteer to change:
 
 Your alt text:
 
@@ -135,7 +155,8 @@ Your disclosure line:
 ### Part 3, Task 9: The privacy check, reconciled
 
 Reconcile your Part 1 Task 1 privacy plan with every prompt you sent
-in this lab. In two columns, list what went into a tool and what
+in this lab, including the prompt for Questions & Analysis item 2. In
+two columns, list what went into a tool and what
 stayed out. Mark any difference from your plan and explain it, and for
 each item that stayed out, name the principle from Section 3.4 that
 kept it out.
@@ -164,7 +185,8 @@ Your cover note to Priya:
 Find the lead in your Part 1 Task 3 table that came closest to
 failing. Quote the lead from your log and what you found when you
 checked it. Explain what would have reached Priya's readers if you had
-trusted it, and which step of your check caught it.
+trusted it, and which step of your check caught it or would have caught
+it.
 
 Your answer:
 
@@ -172,11 +194,12 @@ Your answer:
 
 Send the Section 3.3 AI-or-person prompt with your final newsletter
 item as the passage, and paste the prompt and the response in this
-answer. Using your Part 2 Task 5 marks and your revision notes,
+answer. If your privacy plan keeps Ruth's story out of every prompt,
+remove it from the passage first and say so. Using your Part 2 Task 5 marks and your revision notes,
 explain why the tool's verdict is or is not evidence, and what
 evidence your disclosure rests on instead.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 

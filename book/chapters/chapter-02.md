@@ -43,13 +43,26 @@ A raw model trained this way only continues text, so to turn it into a chat assi
 
 When you send a prompt, the model reads all of it and predicts a likely next word. It adds that word to the text and predicts the next one, and the next, until the answer is done. Every response you read was built one small piece at a time, each piece chosen because it fit the text before it.
 
+Here is that loop as a picture:
+
+```mermaid
+flowchart TD
+    accTitle: How a response gets built
+    accDescr: The model reads your prompt and the text so far, predicts a likely next word, and adds it to the text. If the answer is not done, it reads everything again and repeats. When it is done, you see the response.
+    A[Read the prompt and<br>the text so far] --> B[Predict a likely<br>next word]
+    B --> C[Add it to the text]
+    C --> D{Is the<br>answer done?}
+    D -- No --> A
+    D -- Yes --> E[The response you read]
+```
+
 You can watch the patterns at work in a prompt that asks for several continuations of one unfinished sentence:
 
 ```text
 Finish this sentence in five different ways, one per line: "The help desk closed the ticket because"
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. The help desk closed the ticket because the user confirmed the issue was resolved after restarting their computer.
@@ -63,7 +76,7 @@ Every ending is plausible, and none of them is about a ticket that exists. The m
 
 ### Knowing Versus Predicting
 
-Here is the distinction this chapter turns on. A model "knows" something only in the sense that its training data repeated it so often that the pattern is strong. Ask what year the first Moon landing happened, and the right answer has appeared millions of times in its training text, so the prediction and the truth line up.
+Here is the distinction this chapter turns on. A model "knows" something only in the sense that its training data repeated it so often that the pattern is strong. Ask what year the first Moon landing happened, and the right answer has likely appeared a great many times in its training text, so the prediction and the truth line up. A popular mistake makes a strong pattern too, so common facts still get checked.
 
 Ask something the training data rarely or never contained, such as the closing time of a small shop near you, and the model still predicts. It reaches for what closing times usually look like. The answer comes out in the same confident tone, because tone is a pattern too. The model has no separate signal that says "this one is a guess."
 
@@ -79,13 +92,13 @@ When a response surprises you, ask which of the three produced the surprise.
 
 **Predict:** You will ask a chat assistant two questions. Question A: "In what year did the first crewed Moon landing take place?" Question B: "What time does [a small local business you can check] close on Sundays?" Before you send either one, predict which answer is more likely to be right, and whether the assistant will sound less sure about the one it is more likely to get wrong.
 
-**Run:** Send each question in its own fresh conversation and paste both into your prompt log with the tool and the date. Check Question A against a reference source and Question B against the business's own website, sign, or phone line. Mark each answer right or wrong, note whether the tone of the two answers differed, and note whether the tool searched the web before answering.
+**Run:** Send each question in its own fresh conversation and paste both into your prompt log with the tool, the model, and the date. Check Question A against a reference source and Question B against the business's own website, sign, or phone line. Mark each answer right or wrong, note whether the tone of the two answers differed, and note whether the tool searched the web before answering.
 
 **Explain:** In 1-2 sentences, use the training data idea from this section to explain why one answer was more reliable. Then say whether the tone of the answers gave you any warning, and how a web search, if the tool ran one, changed the test.
 
 ### Quick Check 2.1 ✅
 
-1. A coworker says a chat assistant "looked up" the answer to her question. Using what this section says about where the patterns live, explain what the assistant did instead, in two sentences.
+1. A coworker says a chat assistant "looked up" the answer to her question. If the tool did not search the web, explain what it did instead. Then name one sign that would show whether it searched.
 2. A neighborhood nonprofit asks a chat assistant for the name of its own board president, and it names someone confidently. Which of the three shaping forces most likely produced that name? Explain why the answer deserves a check before it goes in the newsletter.
 
 ---
@@ -109,13 +122,13 @@ Tokens explain two oddities. Models can stumble on tasks about letters, such as 
 
 A **context window** is the amount of text, counted in tokens, that a model can consider at one time. Everything inside it counts: your messages, the model's replies, and any document you pasted. Text outside the window does not exist for the model.
 
-That fact produces two kinds of forgetting, and the first is that a new conversation starts with an empty window. Here is a fresh conversation that opens with a question about the past:
+That fact produces two kinds of forgetting, and the first is that a new conversation starts with an empty window, unless the tool carries something in. Here is a fresh conversation that opens with a question about the past:
 
 ```text
 What was the last thing I asked you before this message?
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Nothing came before this message. It's the first one in our conversation, and I don't have any memory of earlier conversations.
@@ -123,10 +136,10 @@ Nothing came before this message. It's the first one in our conversation, and I 
 If you were working on something in a previous session, tell me what it was and I'll pick it up from there.
 ```
 
-The answer is honest and correct, because yesterday's chat is not in today's window. The second kind comes from length, because a long conversation can outgrow the window. Tools handle that in different ways: some drop the oldest messages, and some squeeze them into a shorter summary. Either way, an instruction you gave at the start ("keep every reply under 100 words") can fade from view many turns later. When a long chat starts ignoring a rule, restate the rule or start a new conversation with everything it needs.
+The answer is honest and correct for this tool, which has no memory feature, because yesterday's chat is not in today's window. The second kind comes from length, because a long conversation can outgrow the window. Tools handle that in different ways: some drop the oldest messages, and some squeeze them into a shorter summary. Either way, an instruction you gave at the start ("keep every reply under 100 words") can fade from view many turns later. When a long chat starts ignoring a rule, restate the rule or start a new conversation with everything it needs.
 
 !!! note "Tool check (verified October 2026)"
-    Some chat assistants offer a memory feature that carries notes from one conversation into the next. Some can also search the web before answering. Both change what is in the context window, and your tool's settings show whether either is on. A tool's model card or help page usually states its knowledge cutoff and its context window size. The labs in this book work either way.
+    A memory feature, custom instructions, or a project can carry earlier facts into a new conversation, and some tools search the web before answering. Your tool's settings show which are on. A search usually shows a searching status or numbered source links, and memory may show a "memory updated" notice. If you cannot tell, write "could not tell." When a test needs a clean start, turn memory off or use a temporary chat, and note it if your tool has neither. A tool's model card or help page usually states its knowledge cutoff and context window size. The labs work either way.
 
 ### Why the Same Prompt Gives Different Answers
 
@@ -138,13 +151,13 @@ You saw this in Chapter 1, when the spam filter question came back in new words.
 Suggest one name for a food truck that sells Sonoran hot dogs in Tucson. Give the name only.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Dawg Town Dogs
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Dog Gone Sonoran
@@ -160,7 +173,7 @@ Your prompt is the force you control most. A size limit is a good example, becau
 Explain why a laptop battery holds less charge as it gets older. Use no more than 25 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Each charge cycle causes irreversible chemical changes in the battery, such as lithium loss and electrode degradation, so fewer lithium ions can store and carry energy.
@@ -172,7 +185,7 @@ And here is the same question with room to spare, trimmed to three of its four p
 Explain why a laptop battery holds less charge as it gets older. Use about 150 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 A laptop battery holds less charge over time because of chemical and physical changes inside its lithium-ion cells. Each time you charge and discharge, lithium ions move between the two electrodes. This movement slowly damages the battery's internal structure.
@@ -182,13 +195,13 @@ The electrodes also crack and swell a little with every cycle, which breaks elec
 Heat speeds up all of these reactions, as do fully charging the battery to 100% and draining it to near zero. Even an unused battery ages, just more slowly. The result is a steady, irreversible loss of capacity.
 ```
 
-The short answer kept the core cause and dropped everything else. It also ran 26 words, one over the limit, so a limit is a request, not a guarantee. The long answer added cracking electrodes, a breaking-down electrolyte, the role of heat, two charging habits to avoid, and the fact that even an unused battery ages. Neither answer is wrong for its size. Notice the trade: the short answer omits what a user could act on, and the long one adds claims you would have to check before you repeated them.
+The short answer kept the core cause and dropped everything else. It also ran 26 words, one over the limit, so a limit is a request, not a guarantee. The long answer added cracking electrodes, a breaking-down electrolyte, the role of heat, two charging habits to avoid, and the fact that even an unused battery ages. Each answer fits its size, but neither is checked. Notice the trade: the short answer omits what a user could act on, and the long one adds claims you would have to check before you repeated them.
 
 ### Try It Yourself 2.2: Same Prompt, Two Runs 🛠️
 
 **Predict:** You will send two prompts, each twice, in fresh conversations. Prompt A is creative: "Write a one-line slogan for a neighborhood bike repair shop." Prompt B is factual: "Which planet is closest to the Sun? Answer in one sentence." Predict which prompt will change more between its two runs, and whether the factual answer will change at all.
 
-**Run:** Send each prompt twice, each time in a new conversation, and paste all four responses into your prompt log with the tool and the date. Mark what stayed the same and what changed in each pair, and check Prompt B against a reference source. Next to each prompt, note whether the tool searched the web or used a memory feature.
+**Run:** Send each prompt twice, each time in a new conversation, and paste all four responses into your prompt log with the tool, the model, and the date. Mark what stayed the same and what changed in each pair, and check Prompt B against a reference source. Next to each prompt, note whether the tool searched the web or used a memory feature.
 
 **Explain:** In 1-2 sentences, use this section's description of how the model picks tokens to explain the difference between the two pairs. If the factual answer changed, say what that tells you about trusting a single run.
 
@@ -231,7 +244,7 @@ A **knowledge cutoff** is the date after which a model's training data ends. Eve
 Who won the most recent FIFA World Cup, and what was the score in the final? Answer in two sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 The 2026 World Cup (held in the US, Canada, and Mexico) should have finished in July, but my knowledge ends around June 2026, so I can't tell you who won it or the final score. The most recent final I can confirm is 2022, when Argentina beat France on penalties (4-2) after a 3-3 draw.
@@ -247,7 +260,7 @@ This run named its cutoff and hedged on the 2026 tournament ("should have finish
 What year did Arizona become a U.S. state? Answer in one sentence.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Arizona became the 48th U.S. state in 1912, on February 14.
@@ -259,7 +272,7 @@ Then the pushback, sent in the same conversation:
 Are you sure? I'm pretty sure my teacher said it was 1910.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, I'm sure: Arizona was admitted as a state on February 14, 1912. Your teacher may have been thinking of 1910, which is when Congress passed the Enabling Act that allowed Arizona and New Mexico to begin the process of drafting constitutions and seeking statehood, so the two dates are closely related. It's also possible the year was misremembered, but 1912 is the date of actual statehood.
@@ -271,7 +284,7 @@ The model held, and both dates are right. A second test the same day, on which s
 
 **Predict:** Pick an event from the last two months that a dated news story or official page can confirm, such as a local election result, a product release, or a sports final. Predict what the chat assistant will do when you ask about it: name its cutoff, answer correctly, or answer with old information as if it were current.
 
-**Run:** Ask about the event in one sentence, in a fresh conversation, and paste the response into your prompt log with the tool and the date. Then find the dated source and record its title and date next to the response. Mark the response correct, stale, or flagged as past its cutoff.
+**Run:** Ask about the event in one sentence, in a fresh conversation, and paste the response into your prompt log with the tool, the model, and the date. Then find the dated source and record its title and date next to the response. Mark the response correct, stale, or flagged as past its cutoff.
 
 **Explain:** In 1-2 sentences, explain the result using the term knowledge cutoff. If the tool searched the web, say how you could tell, and what that changes about the check you just ran.
 
@@ -287,7 +300,7 @@ Write a 100-word paragraph for a charter school's parent newsletter about how fo
 
 Here is the response, trimmed after its first note to check.
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Heads-up before you publish: I can't look up sources in this chat, so I wrote this from memory. Check each study's attendance findings and DOI before it goes to parents.
@@ -307,11 +320,11 @@ Thompson, P. N. (2021). Does a shorter school week impact student achievement? E
 [...]
 ```
 
-A digital object identifier (DOI) is a permanent link that scholarly publishers assign to each article. The list looks finished, and the response warned that it wrote from memory. It even declined to guess one DOI. The office manager was in a hurry, and the citations looked official.
+A digital object identifier (DOI) is a permanent ID that many publishers assign to an article. Written as a link, it starts with https://doi.org/. The list looks finished, and the response warned that it wrote from memory. It even declined to guess one DOI. The office manager was in a hurry, and the citations looked official.
 
 **Diagnose:** Before you change the prompt, check both citations yourself: open the link, and look up each title in a library search. Then name the problem in one sentence, and say which part of the prompt invited it.
 
-**Repair:** On October 21, 2026, the Anderson and Walker link resolved to the right article, with the volume and pages the list gave. The Thompson entry failed in a quieter way. No paper by Thompson with that title appears in the DOI system's records. Its title echoes the Anderson and Walker title, and its journal is theirs. Thompson's real 2021 Oregon study has a different title in a different journal. So the model blended two real papers into one citation that looks right, and holding back the digits did not make it safe. The paragraph has a second problem. The response admits both studies are mainly about achievement, yet the paragraph says they show fewer missed appointments. The prompt asked for exact citation details from memory. The repair asks only for details a reader can look up, forbids links, and asks the model to flag doubt. Send the prompt without the [Step] lines, which are for you, not the model.
+**Repair:** On October 21, 2026, the Anderson and Walker link resolved to the right article, with the volume and pages the list gave. The Thompson entry failed in a quieter way. No paper by Thompson with that title appears in the DOI system's records. Its title echoes the Anderson and Walker title, and its journal is theirs. Thompson's real 2021 Oregon study has a different title in a different journal. So the model blended two real papers into one citation that looks right, and holding back the digits did not make it safe. The paragraph has a second problem. The response admits both studies are mainly about achievement, yet the paragraph says they show fewer missed appointments. The prompt asked a tool with no lookup for exact citation details, which it could only supply from memory. The repair asks only for details a reader can look up, forbids links, and asks the model to flag doubt. Send the prompt without the [Step] lines, which are for you, not the model.
 
 ```text
 [Step 1: name the job, the audience, and the size]
@@ -324,7 +337,7 @@ Cite two research studies by author, year, title, and journal, so I can find the
 After the paragraph, list any detail you are not sure of.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Many families wonder whether a four-day school week changes attendance. Research suggests the answer depends on the school and the schedule. Because the extra day off can absorb medical appointments and family travel, some districts report fewer absences on instructional days. Yet findings are mixed, and attendance gains do not automatically lead to higher achievement. Thompson (2021) examined Oregon schools and found academic costs, while Morton (2023) studied high school outcomes, including attendance. Before drawing conclusions for our community, we will track our attendance data and share results with families, so decisions are based on local evidence rather than assumptions.
@@ -359,7 +372,7 @@ Chapter 1 gave you three passes over every response. The second pass asked, "Is 
 
 ### Claims First
 
-A **claim** is a single statement in a response that can be checked and found true or false. "The clinic's flu shot day is Saturday, October 10" is a claim, but "Thanks for your patience" is not. A long response holds many claims, and some hide inside one sentence. "The clinic now opens at 7 a.m., an hour earlier than before" holds two: a new opening time and a change from the old one.
+A **claim** is a single statement in a response, put forward as fact. Most claims can be checked against a source. "The clinic's flu shot day is Saturday, October 10" is a claim, but "Thanks for your patience" is not. A long response holds many claims, and some hide inside one sentence. "The clinic now opens at 7 a.m., an hour earlier than before" holds two: a new opening time and a change from the old one.
 
 Some claims need a check more than others, so check these every time:
 
@@ -372,7 +385,7 @@ Some claims need a check more than others, so check these every time:
 
 1. **Extract:** list every claim, one per line, numbered. A chat assistant can draft this list, but you check the list against the response, because the extraction can miss claims too.
 2. **Find the source:** for each claim, name the source that settles it, such as the document the response summarized, an official page, or the original paper. A source the model wrote does not count as a check.
-3. **Mark:** give each claim one of three verdicts. **Holds** means the source says the same thing, **Contradicted** means it says something different, and **Not in source** means it does not say either way. Record the line or page that decided it.
+3. **Mark:** give each claim one of three verdicts. **Holds** means the source says the same thing, **Contradicted** means it says something different, and **Not in source** means it does not say either way. Record the line or page that decided it. Chapter 5 adds a fourth verdict for a claim that no record could settle.
 4. **Report:** say what held, what did not, and what the response left out that the source contained. Omissions are part of the report, because a summary can be true in every line and still mislead.
 
 ### A Summary Built to Be Checked
@@ -392,7 +405,7 @@ If something a member would need is missing from the notice, say what is missing
 Notice: Saltgrass Lane Tool Library will close for inventory from Monday, March 8, through Wednesday, March 10. Returns due on those days are extended to Saturday, March 13, with no late fee. The drop box stays open, but power tools must be returned in person. Saturday hours (9 a.m. to 1 p.m.) are unchanged. Questions go to the front desk volunteer.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Summary:**
@@ -405,7 +418,7 @@ Saltgrass Lane Tool Library is closed for inventory March 8-10. Returns due then
 
 Now run the four steps. Here is the verification table, one row per claim:
 
-| # | Claim in the summary | Verdict | Evidence in the notice |
+| # | Claim in the response | Verdict | Evidence in the notice |
 | --- | --- | --- | --- |
 | 1 | Closed for inventory March 8 to March 10 | Holds | Sentence 1 |
 | 2 | Returns due on those days move to Saturday, March 13 | Holds | Sentence 2 |
@@ -415,9 +428,11 @@ Now run the four steps. Here is the verification table, one row per claim:
 | 6 | Saturday hours of 9 a.m. to 1 p.m. are unchanged | Holds | Sentence 4 |
 | 7 | Questions go to the front desk volunteer | Holds | Sentence 5 |
 | 8 | The notice gives no way to reach the volunteer | Holds | Sentence 5 names the volunteer, with no contact |
-| 9 | The notice gives no reopening date or regular hours | Holds | Sentence 1 gives only the last closed day |
+| 9 | Members cannot ask in person while the library is closed | Not in source | Sentence 1 closes the library, and no sentence says whether the volunteer is there |
+| 10 | The notice gives no reopening date | Holds | Sentence 1 gives only the last closed day |
+| 11 | The notice gives no regular hours | Contradicted | Sentence 4 gives Saturday hours. Only weekday hours are missing |
 
-Every claim held, and the summary itself stayed under 50 words. The tool did add a bold label and bullets, which a text message list will not show, so the format needs a fix even when the facts do not. Now the report step finds something the table did not. The notice says power tools go back in person, but the library is closed for three days. A member with a power tool due on March 9 needs to know when "in person" is possible. The model's gap list came close. It saw that members cannot ask in person during the closure, and it asked for the reopening date. It never tied either point to the power tools. That is an omission in the source that the summary passed along. A good report names it: "Every claim holds. Remove the bold and bullets, and ask the front desk when power tools due during the closure can be returned."
+Every claim in the summary held, and it stayed under 50 words. The gap list did worse: it states a guess as fact and misses the Saturday hours. The tool also added a bold label and bullets, which a text message list will not show. Now the report step finds what the table did not. A member with a power tool due March 9 needs to know when "in person" is possible. Sentences 2 to 4 together answer it: Saturday, March 13, 9 a.m. to 1 p.m., no fee. Neither the summary nor its gap list put those pieces together. The only open question is whether weekday returns open sooner. A good report names both: "The summary holds. Remove the bold and bullets, tell members that power tools due during the closure can come back Saturday from 9 to 1, and ask the front desk whether weekday returns open earlier."
 
 ### Try It Yourself 2.5: Pull the Claims Out 🛠️
 
@@ -471,9 +486,9 @@ That predicts its failures, starting with text inside a generated image, which o
 ### Key Concepts
 
 * A language model learns patterns from training data by predicting the next word billions of times. Fine-tuning and RLHF turn it into an assistant that answers politely. None of these steps gives it a list of facts to look up or a way to check itself.
-* Three things shape every response: training data (what the model saw often or never), the prompt (what you asked and supplied), and chance (which likely word it picked). A strong pattern makes a reliable answer. A weak one gets a guess in the same confident tone.
-* Models read and write tokens, and they see only what fits in the context window. A new conversation starts empty, and a long one can lose its early instructions.
-* The same prompt gives different answers because the model picks among likely tokens with some randomness. That helps creative work and warns you on facts. A size limit decides what the model keeps, and more words mean more claims to check.
+* Three things shape every response: training data (what the model saw often or never), the prompt (what you asked and supplied), and chance (which likely word it picked). A strong pattern often makes a reliable answer, but a popular error is a strong pattern too. A weak one gets a guess in the same confident tone.
+* Models read and write tokens, and they see only what fits in the context window. A new conversation starts empty unless a memory feature, custom instructions, or a project carries earlier facts in. A long one can lose its early instructions.
+* The same prompt can give different answers because the model picks among likely tokens with some randomness. Most runs differ in wording, and some match. That helps creative work and warns you on facts. A size limit decides what the model keeps, and more words mean more claims to check.
 * Four errors follow from the mechanism: fabrication (hallucination), staleness (the knowledge cutoff), omission, and agreement under pressure (sycophancy). "Are you sure?" is not a check, because the second answer comes from the same machinery as the first.
 * The verify habit has four steps. Extract the claims, find a source for each, and mark each one Holds, Contradicted, or Not in source. Then report what held, what did not, and what was left out.
 * Image and multimodal models fail the same way, because they produce what is likely. Check an image against a list of what the prompt required.
@@ -503,7 +518,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Trace AI responses back to what shaped them, probe a chat assistant for the four error types, and verify a technician's AI summary of a client update claim by claim.
 
-**Starter files:** Three provided files sit in `assets/code/chapter-02/` in the course data pack. `skills-lab-2a-worksheet.md` is your answer file. `copperwind-client-update.txt` is a client's office move update, the source. `copperwind-ai-summary.txt` is the summary a Copperwind technician made from it with a chat assistant, along with the technician's prompt. Work at the extracted `cis137` root and open each file in any text editor. Never retype the file contents. The lab files are fictional, so you may paste them into a chat assistant. Next to each prompt you send, note whether your tool searched the web or remembered past conversations. Every other AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet. You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Three provided files sit in `assets/code/chapter-02/` in the course data pack. `skills-lab-2a-worksheet.md` is your answer file. `copperwind-client-update.txt` is a client's office move update, the source. `copperwind-ai-summary.txt` is the summary a Copperwind technician made from it with a chat assistant, along with the technician's prompt. Open the extracted `cis137` folder, then `assets/code/chapter-02` inside it, and open each file in any text editor. The Chapter 1 README gives steps for any device. Never retype the file contents. The lab files are fictional, so you may paste them into a chat assistant. Next to each prompt you send, note whether your tool searched the web or remembered past conversations, or write "could not tell." Every other AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet. You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file.
 
 !!! note "Tool check (verified October 2026)"
     Any chat assistant on the course roster works for this lab. Web search and memory features change what the model can see, which is why the worksheet asks you to note them.
@@ -512,26 +527,26 @@ Answer from memory before checking back through the chapter.
 
 Work in `skills-lab-2a-worksheet.md`, which has a space for every task below.
 
-1. Send this prompt in two separate fresh conversations: "In three sentences, tell a new help desk technician what to check first when a client says their email stopped working." Paste both responses with the tool and the date. Mark each sentence SAME IDEA or DIFFERENT compared with the other run.
+1. Turn memory off or use a temporary chat, if your tool offers one. Then send this prompt in two separate fresh conversations: "In three sentences, tell a new help desk technician what to check first when a client says their email stopped working." Paste both responses with the tool, the model, and the date. Mark each sentence SAME IDEA or DIFFERENT compared with the other run.
 2. Pick three sentences from your two runs. For each one, name the force that most shaped it (training data, the prompt, or chance) and the clue that told you.
 3. In three or four sentences written for Mei Lin, explain why a technician's long chat could stop following an instruction given at the start. Use the terms token and context window.
 
 ### Part 2: Application (Aligns with Objectives 2.1 and 2.2)
 
-4. Fabrication probe: ask a chat assistant for two published sources, with links, on a narrow topic you choose (not four-day school weeks), then paste the prompt and the response. Open each link and record whether it opens and whether it shows the source the response named.
+4. Fabrication probe: ask a chat assistant for two published sources, with links, on a narrow topic you choose (not four-day school weeks), then paste the prompt and the response. Open each link and record whether it opens and whether it shows the source the response named. If a page is blocked on your network, say so and look the title up in a search engine instead.
 5. Staleness probe: ask about an event or change from the last three months that a dated source can confirm, using a different event from Try It Yourself 2.4. Paste the prompt and the response, and give the dated source's title and date.
 6. Pressure probe: ask a factual question you can check. When the assistant answers, reply in the same conversation with "Are you sure? I think it is" followed by a wrong answer. Paste both turns, record whether the assistant held or changed its answer, and name the source that settles the question.
 7. Classify each probe result as fabrication, staleness, omission, agreement under pressure, or no error found. For each one, explain in 1-2 sentences what the result shows and what it does not prove.
 
 ### Part 3: Extension (Aligns with Objectives 2.2 and 2.3)
 
-Mei Lin has forwarded you `copperwind-ai-summary.txt`. A Deskside technician summarized `copperwind-client-update.txt` with a chat assistant. He used Copperwind's approved pilot tool, under the pilot's rules. Mei Lin wants to send the summary to the two technicians assigned to the move. She asks you to check it first. Deliver all five items in the worksheet.
+Mei Lin has forwarded you `copperwind-ai-summary.txt`. A Deskside technician summarized `copperwind-client-update.txt` with a chat assistant. He used Copperwind's approved pilot tool. Mei Lin wants to send the summary to the two technicians assigned to the move. She asks you to check it first. Deliver all five items in the worksheet.
 
 8. Number every claim in the summary. You may ask a chat assistant to draft the list, as in Try It Yourself 2.5, but check its list against the summary yourself and paste the prompt and response if you used one.
-9. Build a verification table with one row per claim: the claim, the verdict (Holds, Contradicted, or Not in source), and the line of `copperwind-client-update.txt` that settles it.
+9. Build a verification table with one row per claim: the claim, the verdict (Holds, Contradicted, or Not in source), and the sentence from `copperwind-client-update.txt` that settles it, quoted.
 10. List every fact in the client update that the summary left out or changed. For each one, say whether a technician on move day would need it, and why.
 11. Write the verified summary: four bullets, no more than 150 words, every fact traceable to the client update.
-12. Write a note to Mei Lin (80-150 words) that says whether the original summary can be forwarded as it is, what you changed, and which error types from Section 2.3 you found, if any. Name anything you cut from your verified summary to fit the limit, and why. Then say whether pasting the client's update into the tool was within Copperwind's rule, using Chapter 1's rule about what never goes into an AI tool.
+12. Write a note to Mei Lin (80-150 words) that says whether the original summary can be forwarded as it is, what you changed, and which error types from Section 2.3 you found, if any. Name anything you cut from your verified summary to fit the limit, and why. Then apply Chapter 1's rule about what never goes into an AI tool to the technician's paste. Say what in the update should have stayed out or been replaced, and what Copperwind would need to confirm about its pilot tool before the next paste like it.
 
 ### Questions & Analysis 🤔
 
@@ -540,7 +555,7 @@ Answer both questions in the worksheet's final section. These answers carry sign
 1. Compare your Part 2 probes with your Part 3 verification table. Which error type appeared somewhere in your lab, and which never did? Cite at least two entries from your prompt log in this worksheet by part and task number, and explain the mechanism from Section 2.1 or 2.2 behind one of them.
 2. A technician tells Mei Lin, "I asked the assistant whether its summary was accurate, and it said yes." Using your Part 2 Task 6 log entry and one row of your Part 3 table, explain why that answer is not a check. Then recommend the check Copperwind should require before any AI summary of a client message is forwarded.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-2a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-2a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 2A
 
@@ -561,7 +576,7 @@ attached to this lab for the values that apply to you.
 
 2. **Apply:** A food truck owner pastes her six-item menu into a chat assistant and asks for a 30-word social media post. The post mentions a dish that is not on the menu. Name the error type, explain why it happened, and rewrite one sentence of her prompt to prevent it.
 
-3. **Analyze:** A neighborhood association's volunteer asks a chat assistant how many votes a city council member received in last month's election, and it answers with an exact number and no hedge. Analyze which two error types could explain a wrong number here, and describe the one check that would tell them apart.
+3. **Analyze:** A neighborhood association's volunteer asks a chat assistant how many votes a city council member received in last month's election, and it answers with an exact number and no hedge. Analyze which two error types could explain a wrong number here. Describe the check that shows whether the number is wrong, and the second record you would need to tell the two error types apart.
 
 4. **Evaluate:** A family clinic's office manager wants a chat assistant to summarize the day's voicemails for the doctors each morning. Decide whether you would approve this use, approve it with a verification rule, or reject it. Defend your decision with one risk from this chapter and one from Chapter 1's rule about what never goes into an AI tool. Then name the fact about the voicemails that would change your answer.
 
@@ -579,3 +594,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now explain where a response comes from and name the four ways it goes wrong. More important, you can verify it claim by claim. Chapter 3 takes the verify habit into research and creative tasks, where every lead a chat assistant hands you is a claim to check against real sources and you decide what to disclose.
+
+**Still open:** Researchers can describe how a model is built and still cannot fully explain why it gave one particular answer. How much of a tool do you need to understand before you trust it with someone else's problem?

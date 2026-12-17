@@ -29,7 +29,7 @@ Write each line as a test with a pass or a count.
 | Accuracy on your task (Accuracy Audit counts) |  |
 | Cost (tier and price on the date checked) |  |
 | Privacy and data policy (what it keeps, whether it trains on your input) |  |
-| Accessibility (works with a screen reader and a keyboard, on the devices your people use) |  |
+| Accessibility (works with a screen reader, heard or read on screen, and with a keyboard or other input, on the devices your people use) |  |
 | Integration (fits where the work happens: the office suite, the ticket system, the browser) |  |
 
 ## The matrix

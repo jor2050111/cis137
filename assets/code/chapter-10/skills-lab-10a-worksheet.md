@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-10a-lastname.md` and type your answers under
 each task. Keep the headings. Wherever a task asks for a prompt or a
-response, paste it exactly as it appeared, with the tool you used and
+response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The lab files are fictional, so you may paste them into a chat
 assistant once your privacy plan allows it.
 
@@ -20,7 +20,7 @@ Before you send any prompt, write your privacy plan in two columns: what from th
 
 ### Part 1, Task 2
 
-Choose at least two tools from your roster. For each one, fill the Name, Type, What it is for, Tier and cost, Data policy, and Access fields of `tool-survey-card-template.md`. Read each vendor fact from the vendor's own page, and write its title, URL, and today's date.
+Choose at least two tools from your roster. For each one, fill the Name, Type, What it is for, Tier and cost, Data policy, and Access fields of `tool-survey-card-template.md`. Read each vendor fact from the vendor's own page, and write its title, URL, and today's date. If a second tool is not open to you, follow "If a Tool Is Not Open to You" on the book's Getting Started page.
 
 Card for tool 1 (paste the filled fields):
 
@@ -42,7 +42,7 @@ Task 3 matrix, top part:
 
 ### Part 2, Task 4
 
-Write one prompt per task. You may reuse the chapter's prompts for Tasks 1 and 3, and you must write Task 2's prompt yourself. Paste each prompt into its matrix's fair test record. Send it word for word to every tool, each in a fresh conversation, on the same day. Paste every prompt and response into your log with the tool and the date.
+Write one prompt per task. You may reuse the chapter's prompts for Tasks 1 and 3, and you must write Task 2's prompt yourself. Paste each prompt into its matrix's fair test record. Send it word for word to every tool, each in a fresh conversation (memory off, or a temporary chat), on the same day. Paste every prompt and response into the worksheet, your log for this lab, with the tool, the model, and the date.
 
 Task 1 prompt (paste it once, as every tool received it):
 
@@ -50,7 +50,7 @@ Task 2 prompt:
 
 Task 3 prompt:
 
-Every response, with the tool, the date, and the run number (Task 1, then Task 2, then Task 3):
+Every response, with the tool, the model, the date, and the run number (Task 1, then Task 2, then Task 3):
 
 ### Part 2, Task 5
 
@@ -73,9 +73,9 @@ Second runs (which tools, which tasks, and why):
 
 ### Part 2, Task 6
 
-Fill the cost, privacy and data policy, accessibility, and integration cells for every tool. For accessibility, run the keyboard-only test and the screen reader test from Try It Yourself 10.4. For integration, name where Deskside's work happens and whether the tool reaches it.
+Fill the cost, privacy and data policy, accessibility, and integration cells for every tool. For accessibility, run the keyboard-only test and the screen reader test from Try It Yourself 10.4, listening or reading along on screen. For integration, name where Deskside's work happens and whether the tool reaches it.
 
-| Tool | Cost (with date and page) | Privacy and data policy (with date and page) | Accessibility (keyboard-only test, screen reader test) | Integration |
+| Tool | Cost (with date and page) | Privacy and data policy (with date and page) | Accessibility (keyboard-only test, screen reader test: what it announced, heard or read on screen) | Integration |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 |  |  |  |  |  |
@@ -102,7 +102,7 @@ Your Tool Survey (paste `tool-survey-starter.md` with its review date and every 
 
 ### Part 3, Task 9
 
-Add one card for a tool your own IT project uses or could use. Then write one line naming the tool you will use next week for that project and the criterion that decided it.
+Add one card for a tool your own IT project uses or could use. Then write one line naming the tool you will use next week for that project and the criterion that decided it. With no project to share, use Copperwind's new-hire laptop checklist (`new-hire-laptop-notes.txt`) instead.
 
 The card for your own IT project's tool:
 
@@ -126,6 +126,6 @@ Your answer:
 
 ### Q2
 
-Quote one cell your matrix filled from reading instead of running (cost, privacy, accessibility, or integration), with the vendor page line and date from your log. Argue how your note to Mei Lin would change if that line changed next month.
+Quote one cell your matrix filled from reading instead of running (cost, privacy, accessibility, or integration), with the vendor page line or your own test note behind it, and its date. Argue how your note to Mei Lin would change if that line changed next month.
 
 Your answer:

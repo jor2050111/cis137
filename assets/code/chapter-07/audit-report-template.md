@@ -8,7 +8,7 @@ Worst finding when it is the worst.
 
 | Field | Entry |
 | --- | --- |
-| Output audited (what it is, which tool, date) |  |
+| Output audited (what it is, which tool and model, date) |  |
 | Source checked against (name, and its date or version) |  |
 | Counts (claims checked, holds, contradicted, not in source, unverifiable) |  |
 | Worst finding (quoted exactly, with its verdict) |  |

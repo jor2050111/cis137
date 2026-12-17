@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-12a-lastname.md` and type your answers
 under each task. Keep the headings. Wherever a task asks for a prompt or
-a response, paste it exactly as it appeared, with the tool you used and
+a response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The Copperwind files are fictional, so you may paste them into
 a chat assistant once your privacy plan allows it. Files from your own
 project follow the privacy rule in `capstone-brief-own-project.txt`.
@@ -45,16 +45,28 @@ for each item that stays out.
 
 ### Part 1, Task 3
 
-Fill `toolkit-lastname/requirements-sheet-template.md` for your project,
-naming no tool. Write each must-pass criterion so a person can check it
-with a count or a yes or no.
+Fill `toolkit-lastname/requirements-sheet-template.md`, naming no tool,
+with each must-pass criterion checkable with a count or a yes or no.
+For the Copperwind option, fill one sheet per job you run or decide,
+Job E included. For your own project, one sheet covers the project's
+job.
 
-Your filled Requirements Sheet (paste all seven fields):
+Your filled Requirements Sheets (paste all seven fields of each, one
+sheet per job for the Copperwind option):
+
+Sheet 1:
+
+Sheet 2:
+
+Sheet 3 (Copperwind option: Job E):
 
 ### Part 1, Task 4
 
 Fill `toolkit-lastname/tool-survey-card-template.md` for each tool you
 will consider, at least two, with every line that can change dated.
+Write Last tested as "not yet" until your runs. If a second tool is not
+open to you, follow "If a Tool Is Not Open to You" on the book's
+Getting Started page.
 
 Your Tool Survey cards (paste one card per tool, at least two):
 
@@ -69,14 +81,15 @@ Card 2:
 Write and run at least two Work Orders from
 `toolkit-lastname/work-order-template.md`. For the Copperwind option,
 choose two of Jobs A-D in the brief. Run each Work Order in a fresh
-conversation at least twice, and score each run against its acceptance
-criteria with counts.
+conversation (memory off, or a temporary chat) at least twice, and
+score each run against its acceptance criteria with counts. Then
+update the Last tested line of each card you ran.
 
 Work Order 1 (paste the filled template):
 
-Run 1 (tool, date), prompt and response pasted exactly:
+Run 1 (tool, model, date), prompt and response pasted exactly:
 
-Run 2 (tool, date), prompt and response pasted exactly:
+Run 2 (tool, model, date), prompt and response pasted exactly:
 
 Scores against the acceptance criteria, run by run, with counts:
 
@@ -87,9 +100,9 @@ Scores against the acceptance criteria, run by run, with counts:
 
 Work Order 2 (paste the filled template):
 
-Run 1 (tool, date), prompt and response pasted exactly:
+Run 1 (tool, model, date), prompt and response pasted exactly:
 
-Run 2 (tool, date), prompt and response pasted exactly:
+Run 2 (tool, model, date), prompt and response pasted exactly:
 
 Scores against the acceptance criteria, run by run, with counts:
 
@@ -97,6 +110,8 @@ Scores against the acceptance criteria, run by run, with counts:
 | --- | --- | --- | --- |
 |  |  |  |  |
 |  |  |  |  |
+
+The Last tested line of each card you ran, updated:
 
 ### Part 2, Task 6
 
@@ -128,9 +143,16 @@ For your own project, the part of the job that stays with a person, and why:
 
 ### Part 2, Task 8
 
-Fill `toolkit-lastname/verification-trail-readme-template.md` for your
-project: every piece, where it lives, and what a person checked.
-Complete "How to retrace one result" and "What nobody checked."
+Finish the deliverable your stakeholder receives. For the Copperwind
+option, that is the written recommendation with the five parts Mei
+Lin's brief lists, the pilot plan included. For your own project, it is
+the runbook, plan, or checklist after your edits and checks. Then fill
+`toolkit-lastname/verification-trail-readme-template.md`: every piece,
+the final deliverable included, where it lives, and what a person
+checked. Complete "How to retrace one result" and "What nobody
+checked."
+
+Your final deliverable (paste it whole):
 
 Your filled Verification Trail README (paste it):
 
@@ -140,18 +162,16 @@ Your filled Verification Trail README (paste it):
 
 Fill `toolkit-lastname/presentation-outline-template.md` for your
 stakeholder (Mei Lin, for the Copperwind option), with every evidence
-line naming its Verification Trail file and log entry. Give the
-presentation in the format your instructor sets.
+line naming its Verification Trail file and log entry.
 
 Your filled Presentation outline (paste it):
 
-The presentation (format, date given, and where your instructor can find it):
-
 ### Part 3, Task 10
 
-Test one claim from your presentation against your log, the way Fix It
-12.1 did. Quote the claim and the log lines behind it, mark it Holds or
-not, and rewrite it from the counts if it fails.
+Before you present, test one claim from your outline against your log,
+the way Fix It 12.1 did. Quote the claim and the log lines behind it,
+and mark it Holds or not. If it fails, rewrite it from the counts and
+correct the outline.
 
 The claim, quoted:
 
@@ -159,14 +179,15 @@ The log lines behind it, quoted (with their log entries):
 
 Holds or not, and why:
 
-The claim rewritten from the counts (if it failed):
+The claim rewritten from the counts, and the change to your outline (if it failed):
 
 ### Part 3, Task 11
 
-Write a reflection of at most 200 words from your log. Name two things
-AI did well and two it got wrong, each with its log entry, one thing
-that changed for the people who do the work, and what you would do
-differently.
+Write a reflection yourself, of at most 200 words, from your log. Name
+two things AI did well and two it got wrong, each with its log entry.
+If your log holds fewer than two misses, name each one and a limit you
+did not test. Add one thing that changed for the people who do the
+work, and what you would do differently.
 
 Your reflection (at most 200 words):
 
@@ -174,11 +195,15 @@ Word count:
 
 ### Part 3, Task 12
 
-Write your Ethics Statement in
+Write your Ethics Statement yourself in
 `toolkit-lastname/ethics-statement-template.md`, all five sections,
-naming the file or log entry behind each claim.
+naming the file or log entry behind each claim. Then give the
+presentation in the format your instructor sets, from the corrected
+outline, with the final deliverable and the Ethics Statement in hand.
 
 Your Ethics Statement (paste all five sections):
+
+The presentation (format, date given, and where your instructor can find it):
 
 ### Part 3, Task 13
 
@@ -196,7 +221,7 @@ Your filled Toolkit README (paste it):
 
 ### Q1
 
-Quote the presentation claim you tested in Part 3 Task 10 and the prompt
+Quote the outline claim you tested in Part 3 Task 10 and the prompt
 log entries behind it. Explain whether it held, and how the result
 changed The limits in your outline.
 
@@ -205,7 +230,8 @@ Your answer:
 ### Q2
 
 Quote the Decision line you are least sure of from your Selection
-Decisions, and the run counts behind it from your log. Judge whether
+Decisions, and the run counts behind it from your log. For a job you
+kept out of every tool, quote the logged reason instead. Judge whether
 that decision should stand, and name the Ethics Statement section that
 bears on it most.
 

@@ -820,3 +820,35 @@ Hi, thanks for checking! Our after-care sheet doesn't say anything about feeding
 ```
 
 Observation: Same prompt as Prompt 27 minus the sentence 'If the sheet does not answer her question, say so and ask her to call the clinic at 602-555-0117.' The run still said the sheet was silent on feeding, but it invented a process: 'we'd like a veterinary team member to confirm that for you, and we'll have someone call you back shortly'. The chapter reports this in one sentence and does not show the response.
+
+## Prompt 29 (Packet: prompt-library-v1-starter.md, Card 1 (password reset reply), sample output, re-captured 2026-12-16; replaces Prompt 18 in the packet)
+
+**Tool:** Claude (Anthropic), Sonnet (the `tools/capture_sample.sh` default), same clean harness as above. **Captured:** 2026-12-16 by the Part II fix session. Why: the independent review of 2026-12-09 found that the v1 and v2 starters gave opposite password-reset procedures. The card now uses the v2 starter's procedure (call back at the number on file, then a temporary password), and its example input drops the requester's name (ruling of 2026-12-16 that names never go into a tool). Prompt 18 stays above as history and is shown nowhere.
+
+```text
+[Role] You are a Deskside support technician at Copperwind IT Services, a managed IT services company in Phoenix.
+[Task] Write a reply to the client ticket below about a password reset.
+[Context] Before any password reset, Copperwind verifies identity by calling the person back at the phone number we have on file. Then we send a temporary password that must be changed at the first sign-in. Ticket: I'm locked out of my email after too many tries. Can you reset my password and send me the new one? - front desk at a client law office
+[Format] A short email reply, under 100 words, with a greeting and a sign-off from the Deskside team.
+[Constraints] Never ask for a password or include one in the reply.
+```
+
+Response:
+
+```text
+Subject: Re: Locked out of email
+
+Hello,
+
+Sorry about the lockout. We can reset this for you. First, we'll call you back at the phone number we have on file to verify your identity. Please keep your phone nearby.
+
+Once you're verified, we'll send a temporary password, which you'll be asked to change the first time you sign in.
+
+For your security, please don't send us your password by email or in the ticket.
+
+Thank you,
+The Deskside Team
+Copperwind IT Services
+```
+
+Observation: 82 words (wc -w) including a subject line the Format part did not ask for. It says Deskside will call back at the number on file before the reset, then send a temporary password to be changed at first sign-in, which matches the Context. It asks for no password and includes none. It adds "Please keep your phone nearby," a harmless addition, and promises no time. The card's Notes record the subject line and the added line.

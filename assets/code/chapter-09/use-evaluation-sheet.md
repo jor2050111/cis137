@@ -8,7 +8,7 @@ counts (31 of 40), not percentages.
 ## The use
 
 * Use evaluated (what the AI would do, for whom):
-* Pilot it is scored from (dates, how many items):
+* Pilot it is scored from (how long it ran, its dates if the report gives them, how many items):
 * Who decides (who approves spending, who signs the policy):
 
 ## The five factors
@@ -23,6 +23,18 @@ missing, and a rating: Favors adoption, Mixed, or Against.
 | Error cost | What one mistake costs when it reaches the person it was meant for (not how often it happens) |  |  |  |  |
 | Risk | What could go wrong beyond one error, which kind of rule it touches (law, policy, guidance, or ethics), and the control that keeps it in check |  |  |  |  |
 | Workforce impact | What changes for the people who do the work now: tasks, workload, skills, and who answers for an error |  |  |  |  |
+
+### Lines instead of a table
+
+If a table is hard to edit with your screen reader or text editor,
+copy this block once per factor and fill it in instead. You may use
+either layout.
+
+* Factor:
+* Your number (show each step in minutes or counts):
+* Source of the number:
+* Missing:
+* Rating:
 
 ## Time saved, step by step
 

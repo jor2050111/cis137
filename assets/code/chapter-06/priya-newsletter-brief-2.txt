@@ -49,11 +49,13 @@ Two facts I insist on
 One caveat that must survive
 ----------------------------
 
-When you turn on two-step sign-in, the account gives you a few backup
-codes. Write them down and keep them somewhere safe at home. If you
-lose your phone and you do not have those codes, getting back into
-your account can be slow and hard. Every version of this item must
-say so, even if something else has to be cut to fit.
+When you turn on two-step sign-in, also make backup codes. Most email
+services let you create them in the account's security settings. Some
+give you a set of codes and some give you one. Write them down or print
+them, and keep them somewhere safe at home. If you lose your phone and
+you do not have a backup code, getting back into your account can be
+slow and hard. Every version of this item must say so, even if
+something else has to be cut to fit.
 
 One thing that went wrong last time
 -----------------------------------

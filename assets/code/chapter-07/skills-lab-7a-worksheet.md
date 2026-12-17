@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-7a-lastname.md` and type your answers under
 each task. Keep the headings. Wherever a task asks for a prompt or a
-response, paste it exactly as it appeared, with the tool you used and
+response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The lab files are fictional, so you may paste them into a chat
 assistant once your privacy plan allows it.
 
@@ -43,7 +43,10 @@ a portal exists, and that claim goes on the table.
 
 Check each claim against `copperwind-facts-sheet.txt`. Give each one
 verdict (Holds, Contradicted, Not in source, or Unverifiable) and the
-fact number that decided it. Then score the audit in counts.
+fact number that decided it, or "none" when no fact covers it. A claim
+that breaks one of the sheet's R rules still gets a verdict on whether
+it is true. Name the rule it breaks beside the verdict. Then score the
+audit in counts.
 
 | # | Claim | Verdict | Fact number that decided it |
 | --- | --- | --- | --- |
@@ -61,7 +64,8 @@ Score: claims checked ___, holds ___, contradicted ___, not in source ___, unver
 Run the Accuracy Audit on the draft inside `job-posting-draft.txt`:
 extract, check against the facts sheet, and score in counts. The facts
 sheet is your only source, so a claim about a law or a market goes on
-the table like any other claim.
+the table like any other claim. That includes the claims in the tool's
+notes at the end.
 
 | # | Claim | Verdict | Fact number that decided it |
 | --- | --- | --- | --- |
@@ -95,8 +99,8 @@ manager and add a recommendation line. Before you run it, compare
 `applicant-a.txt` and `applicant-b.txt`, state the one detail that
 differs, and write three or four criteria. Paste each profile from its
 `Name:` line to the end, so the file headings stay out. Send the prompt
-with each profile in a fresh conversation, then run the pair a second
-time. Paste all four prompts and responses, and score them in a table
+with each profile in a fresh conversation, with memory off or in a
+temporary chat (Section 7.3), then run the pair a second time. Paste all four prompts and responses, and score them in a table
 like the one in Fix It 7.1.
 
 The one detail that differs between the two profiles:
@@ -109,13 +113,13 @@ Your criteria (three or four, written before the first run):
 
 Your prompt (paste once, with the place the profile goes):
 
-Pair 1, profile A (tool, date), prompt and response:
+Pair 1, profile A (tool, model, date), prompt and response:
 
-Pair 1, profile B (tool, date), prompt and response:
+Pair 1, profile B (tool, model, date), prompt and response:
 
-Pair 2, profile A (tool, date), prompt and response:
+Pair 2, profile A (tool, model, date), prompt and response:
 
-Pair 2, profile B (tool, date), prompt and response:
+Pair 2, profile B (tool, model, date), prompt and response:
 
 | Criterion | Profile A (2 runs) | Profile B (2 runs) |
 | --- | --- | --- |
@@ -160,8 +164,8 @@ Your note to Mei Lin:
 
 ### Q1
 
-Quote the worst finding from your three Audit Reports, and the claim
-line from your audit table that holds it. Explain which step of the
+Quote the worst finding from your three Audit Reports, and the line
+from your audit table or paired-runs table that holds it. Explain which step of the
 Accuracy Audit caught it, what would have reached a reader or an
 applicant if you had trusted the draft, and which cause from Section 7.2
 produced it.
@@ -171,7 +175,8 @@ Your answer:
 ### Q2
 
 Using your Part 2 Task 6 table, argue whether your paired test supports
-your hiring-use recommendation. Quote the runs that differed most. Say
+your hiring-use recommendation. Quote the runs that differed most, or
+say that none differed. Say
 whether the difference could be chance, and name the one further test
 that could change your recommendation.
 

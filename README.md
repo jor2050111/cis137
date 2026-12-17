@@ -46,7 +46,9 @@ cis137/
 ├── book/                              # PUBLISHED textbook (single source of truth)
 │   ├── index.md                       # Site home page
 │   ├── glossary.md                    # Published glossary
+│   ├── getting-started.md             # Data pack, tools, and access routes
 │   ├── fluency-contract.md            # The rigor band, student-facing
+│   ├── about-this-book.md             # Citation, versions, accessibility, adopters
 │   ├── chapters/chapter-01.md ... chapter-12.md
 │   ├── stylesheets/                   # Sonoran Nightfall design system (synced)
 │   └── assets/images/screenshots/     # Site images referenced by chapters
@@ -196,6 +198,6 @@ Jorge.Vega@PhoenixCollege.edu
 
 ---
 
-**Status:** Initial Scaffolding - Active Development
+**Status:** Version 1.0, December 2026. All 12 chapters are published.
 
-**Current Chapter Count:** 1 of 12 drafted (chapter 1 awaits Mr. Vega's review)
+**Current Chapter Count:** 12 of 12

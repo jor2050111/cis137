@@ -8,6 +8,6 @@ AI tool you use or might use. Date every fact that a vendor can change.
 * **What it is for:** (the jobs you would give it, in your words)
 * **Tier and cost:** (the plan, its price, and the date you checked)
 * **Data policy:** (two lines: what it keeps, and whether it trains on your input. Add the date and the page title and URL where you read it)
-* **Access:** (how you sign in, and any age rule or district rule that applies)
+* **Access:** (how you sign in, and any age, school, or employer rule that applies)
 * **Last tested:** (the task, the date, and the matrix score, in counts)
 * **Notes:** (what to watch, what it gets wrong, the type of AI behind its main feature, and when to test it again)

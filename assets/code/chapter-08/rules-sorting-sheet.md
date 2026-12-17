@@ -24,6 +24,19 @@ The four kinds of rules, in order:
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
+## Lines instead of a table
+
+If a table is hard to edit with your screen reader or text editor,
+copy this block once per rule and fill it in instead. You may use
+either layout.
+
+* Case:
+* The rule (quote it or name it):
+* Kind of rule:
+* Source and date (title, URL or file, date you read it):
+* Who made it, and what happens if it is broken:
+* What the AI Use Policy must say because of it:
+
 ## Cases this sheet could not settle
 
 List any case where you could not find a rule of any kind, and say

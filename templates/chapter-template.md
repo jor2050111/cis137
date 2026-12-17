@@ -252,6 +252,8 @@ push the total past 5.]
 
 [2-3 sentences previewing the next chapter. In the final chapter, title this section "Course Conclusion: Where You Go from Here" (no icon) and close the course instead of previewing. Show how this chapter's concepts lead naturally into the next topic. Build anticipation for the next skill.]
 
+**Still open:** [One question the field has not settled, tied to this chapter. No answer key.]
+
 ---
 
 <!-- TEMPLATE NOTES (Delete before publishing):

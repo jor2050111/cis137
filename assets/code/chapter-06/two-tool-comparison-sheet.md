@@ -33,6 +33,6 @@ a criterion.
 
 ## What goes on the card
 
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes line for a teammate who uses the other tool:
 * Run again before you trust the result? (yes or no, and why):

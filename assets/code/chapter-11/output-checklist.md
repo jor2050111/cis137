@@ -6,7 +6,7 @@ decided the mark. Score every run of a prompt with the same five
 checks, so two runs get the same test.
 
 * Prompt (name or log number):
-* Tool and date:
+* Tool, model, and date:
 
 | # | Check | What it asks | Yes, Partly, or No | The line that decided it |
 | --- | --- | --- | --- | --- |

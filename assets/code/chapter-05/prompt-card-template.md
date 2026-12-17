@@ -6,5 +6,5 @@
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):

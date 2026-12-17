@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-8a-lastname.md` and type your answers under
 each task. Keep the headings. Wherever a task asks for a prompt or a
-response, paste it exactly as it appeared, with the tool you used and
+response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The lab files are fictional, so you may paste them into a chat
 assistant once your privacy plan allows it.
 
@@ -60,11 +60,11 @@ Reading sheet for tool 2 (paste the whole sheet):
 
 In a fresh conversation, ask a chat assistant to fill the same six
 fields for one of those tools from what it knows, with no pages pasted
-in. Paste the prompt and the response with the tool and the date. Mark
+in. Paste the prompt and the response with the tool, the model, and the date. Mark
 each field Holds, Contradicted, or Not in source against your reading
 sheet.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -85,7 +85,7 @@ citing HHS's page with its date. For situation B, say what Copperwind
 can and cannot claim to own in the flyer image, citing the Copyright
 Office's Part 2 with its date.
 
-Situation A and HIPAA (cite HHS's page with its date):
+Situation A and HIPAA (cite HHS's page "Covered Entities and Business Associates," linked in Section 8.2, with its date):
 
 Situation B and copyright (cite the Copyright Office's Part 2 with its date):
 
@@ -100,19 +100,21 @@ chat assistant for a first draft. If you do, paste the prompt and the
 response, and mark every line you kept, changed, or cut. Name no law you
 have not read yourself.
 
-If you asked a chat assistant for a first draft: the prompt (tool, date), the response, and your marks (KEPT, CHANGED, or CUT) on every line:
+If you asked a chat assistant for a first draft: the prompt (tool, model, date), the response, and your marks (KEPT, CHANGED, or CUT) on every line:
 
 Your Copperwind AI Use Policy (paste the whole filled `ai-use-policy-template.md`, all seven sections, every rule labeled):
 
 ### Part 3, Task 8
 
-Test the policy cold. In a fresh conversation, paste your policy and ask
-the chat assistant to answer situations A, B, and C as a new Deskside
+Test the policy cold. Turn memory off or use a temporary chat (Chapter
+7, Section 7.3). Then, in a fresh conversation, paste your policy and
+ask the chat assistant to answer situations A, B, and C as a new Deskside
 technician who has only the policy. Paste the prompt and the response.
 Mark each answer MATCHES or DIFFERS from what you meant, then fix one
-gap the test found and quote the changed line.
+gap the test found and quote the changed line. If every answer matches,
+say so and quote the line that settled the hardest situation.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 

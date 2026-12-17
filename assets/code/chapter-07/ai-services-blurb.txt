@@ -18,8 +18,8 @@ The response is below, exactly as it came back, including its
 formatting and its note at the end. The website team wants to publish
 it. Audit it against copperwind-facts-sheet.txt first.
 
-Tool: the pilot chat assistant (the README says where the tool and
-date are recorded).
+Tool: the pilot chat assistant. Captured: October 21, 2026, in a fresh
+conversation.
 
 ----- Response begins -----
 Technology should work quietly in the background, so your team can focus on the business. At Copperwind IT Services, we provide dependable managed IT support to Phoenix organizations through two specialized teams. Since day one, our approach has been simple: clear communication, honest advice, and fast, lasting fixes.

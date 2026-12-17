@@ -17,7 +17,7 @@ This chapter builds the vocabulary. You will sort AI into three types by where i
 By the end of this chapter, you will be able to:
 
 * **1.1 (Analyze):** Differentiate rule-based systems, machine learning, and generative AI by where each one's behavior comes from and what each can and cannot do (Section 1.1)
-* **1.2 (Analyze):** Organize the milestones of AI into three eras by where each system's behavior came from, and use the pattern of the AI winters to judge a current claim about AI (Section 1.2)
+* **1.2 (Analyze):** Organize the milestones of AI into three eras by where each system's behavior came from and what it was built to do, and use the pattern of the AI winters to judge a current claim about AI (Section 1.2)
 * **1.3 (Apply):** Set up an account on a generative AI tool, hold a first conversation that follows the course's safety rule, and record the exchange in a prompt log (Sections 1.3-1.4)
 
 ### This chapter aligns with the following Course Learning Outcomes
@@ -47,7 +47,7 @@ Here is the payroll question put to a chat assistant:
 Payroll software pays time-and-a-half for every hour over 40 in a week. Is that artificial intelligence? Answer in three sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Generally no. Overtime pay is a fixed, hand-written rule (if hours > 40, pay 1.5 × rate for the extra hours), so the software only does exactly what a programmer explicitly told it to do. AI usually implies a system that learns from data or handles ambiguity and judgment, which this deterministic calculation doesn't involve, though some definitions of "AI" are broad enough that older rule-based systems could loosely qualify.
@@ -73,13 +73,13 @@ Here is a question a practitioner would ask a chat assistant, and the answer it 
 Is a spam filter artificial intelligence? Answer in three sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, a spam filter is a form of artificial intelligence, specifically a narrow application of machine learning. It learns patterns from examples of spam and legitimate email, such as suspicious words, sender behavior, and link characteristics, and then uses those patterns to classify new messages. While it isn't "intelligent" in a human-like or general sense, it fits the standard definition of AI because it performs a task that normally requires human judgment by learning from data.
 ```
 
-Notice what the assistant did. It said yes, then named the type: a narrow application of machine learning. Its last sentence separates two ideas this section also keeps apart. A filter can fit the definition of AI without being intelligent in a general sense. Put it beside the payroll answer, and the two draw one line from both sides: a fixed rule is not AI, and a filter that learns from data is. The table below puts the three types side by side so you can make that distinction yourself.
+Notice what the assistant did. It said yes, then named the type: a narrow application of machine learning. Its last sentence separates two ideas this section also keeps apart. A filter can fit the definition of AI without being intelligent in a general sense. Put it beside the payroll answer, and the two draw one line from both sides: an overtime rule that replaces no judgment is not AI, and a filter that learns from data is. A filter built from hand-written rules sits between them, and the judgment test decides it. The table below puts the three types side by side so you can make that distinction yourself.
 
 | Question | Rule-based system | Machine learning | Generative AI |
 | --- | --- | --- | --- |
@@ -87,6 +87,17 @@ Notice what the assistant did. It said yes, then named the type: a narrow applic
 | What it is good at | Predictable, explainable decisions | Recognizing patterns in cases no one wrote a rule for | Drafting, summarizing, translating, and making images on request |
 | What breaks it | A case the rule writer did not foresee | Data that is thin, skewed, or wrong | Questions about facts it never saw or cannot look up |
 | How you check it | Read the rule that fired | Test it on cases with known answers | Verify every claim in the output |
+
+The same table, as three questions you can ask about any system:
+
+```mermaid
+flowchart TD
+    accTitle: Which type of AI is it?
+    accDescr: Ask whether a person wrote the rules. If yes, ask whether the rules stand in for a judgment. Yes is a rule-based system, no is not AI. If the behavior was learned from examples, ask whether it makes new content. Yes is generative AI, no is machine learning.
+    A{Did a person write<br>the rules it follows?}
+    A -- Yes --> B["Do the rules stand in<br>for a person's judgment?<br><br><b>Yes:</b> rule-based system<br><b>No:</b> not AI"]
+    A -- "No, it learned<br>from examples" --> C["Does it make<br>new content?<br><br><b>No:</b> machine learning<br><b>Yes:</b> generative AI"]
+```
 
 The same job can be built three ways. Compare how each type would handle a spam filter, and watch where the human work moves:
 
@@ -103,7 +114,7 @@ GENERATIVE AI     the assistant may catch it from the language, or may be fooled
 
 [Step 3: decide how you will check the decision]
 RULE-BASED        read the rule that fired
-MACHINE LEARNING  look at the score and the examples the message resembled
+MACHINE LEARNING  look at the score, and test the filter on messages with known answers
 GENERATIVE AI     read the explanation, then verify every claim in it
 ```
 
@@ -142,7 +153,7 @@ Before you look back at the table, predict which type each one is, or whether it
 
 ## 1.2 Milestones: Three Eras of AI
 
-The field is about 75 years old, and it has promised more than it delivered more than once. You can read its history as three eras, each defined by where behavior came from. Knowing the eras does two things for you. It explains why the tools on your phone work the way they do. And it gives you a pattern for judging today's claims, because twice a breakthrough brought a wave of promises and then a correction.
+The field is about 75 years old, and it has promised more than it delivered more than once. You can read its history as three eras, each defined by where behavior came from and what the systems were built to do. Knowing the eras does two things for you. It explains why the tools on your phone work the way they do. And it gives you a pattern for judging today's claims, because twice a breakthrough brought a wave of promises and then a correction.
 
 | Year | Milestone |
 | ---- | --------- |
@@ -167,7 +178,7 @@ The **rules era** ran from the 1950s into the 1990s. Behavior was written by han
 
 The **learning era** took over in the 2000s and accelerated in 2012, when a deep network won the ImageNet contest by a margin nobody expected. The ingredients had been piling up for a decade. The web supplied the data, graphics chips supplied the speed, and new network designs made use of both. Speech-to-text, recommendations, and fraud alerts all come from this era.
 
-The **generating era** began in 2017 with the transformer, a network design that could track relationships across long stretches of text. Scaled up, transformers became the large language models behind chat assistants. The era reached the public in November 2022.
+The **generating era** began in 2017 with the transformer, a network design that could track relationships across long stretches of text. Generating was not new. The 2014 image networks in the table already did it. The transformer is what made it work at the scale of today's tools. Scaled up, transformers became the large language models behind chat assistants. The era reached the public in November 2022.
 
 The eras overlap, and no era retires the one before it. Rule-based systems still run payroll, traffic lights, and ticket routers. Machine learning still sorts your mail. Each new era added a type of AI to the toolbox.
 
@@ -207,18 +218,18 @@ The generating era put AI into a chat window, and the window is now everywhere. 
 
 Many tools now cross these lines. A **multimodal** tool handles more than one kind of input or output, such as text and images and audio in one conversation. Most chat assistants are multimodal today, which is why the five kinds blur in practice while the jobs stay distinct.
 
-!!! note "Tool check (verified October 2026)"
+!!! note "Tool check (verified December 2026)"
     Your course syllabus names the tools you create accounts on, drawn from the course roster. This book never requires one specific product. Every exercise that says "a chat assistant" works in any chat assistant on the roster, and every lab that needs an image or a cited source says which kind of tool to use. If a menu in your tool does not match a step in this book, look for the same action under a nearby label.
 
 ### What "Free" Means
 
 Most tools offer a **free tier**, a version you can use at no cost with limits: a cap on messages per day, a smaller or slower model, fewer features. Paid tiers lift those limits. This course needs only free tiers. Every lab is written to fit inside them.
 
-"Free" can also mean something less obvious. As of October 2026, many vendors' policies allow your conversations to be used to train future models unless you turn that setting off, and some allow people at the vendor to review conversations. Chapter 8 teaches you to read a tool's policy itself and find the settings. Until then, one rule covers you.
+"Free" can also mean something less obvious. As of December 2026, many vendors' policies allow your conversations to be used to train future models unless you turn that setting off, and some allow people at the vendor to review conversations. Chapter 8 teaches you to read a tool's policy itself and find the settings. Until then, one rule covers you.
 
 ### The One Rule Before You Type
 
-Never enter these into an AI tool: a password, a student ID, or a Social Security number. Never enter personal information about you or anyone else (address, health, finances, phone number). Never enter a classmate's work or an employer's confidential data. Treat every prompt as a note you are posting on a public bulletin board.
+Never enter these into an AI tool: a password, a student ID, or a Social Security number. Never enter a real person's name, or personal information about you or anyone else (address, health, finances, phone number). Never enter a classmate's work or an employer's confidential data. Treat every prompt as a note you are posting on a public bulletin board.
 
 !!! warning "The one rule"
     If you would not post it on a public bulletin board, do not type it into an AI tool.
@@ -251,9 +262,10 @@ Time to use one. This section walks through creating an account, sending a first
 2. Choose the sign-up option, and use the email address your syllabus tells you to use. If you are under 18, use the tool your syllabus names for students under 18.
 3. If the sign-up asks for your age, answer truthfully. Vendors set age rules, and the course roster respects them.
 4. Verify your email. If the tool offers to use your conversations for training, decline for now.
-5. Find the free-tier limit in the tool's help pages and write it down in your prompt log, so you are not surprised when you hit it during a lab.
+5. Find the free-tier limit in the tool's help pages and write it down in your prompt log, so you are not surprised when you hit it during a lab. If the page gives no number, write that down instead.
+6. If no tool on the roster is open to you yet, read [If a Tool Is Not Open to You](../getting-started.md#if-a-tool-is-not-open-to-you) before your first lab.
 
-!!! note "Tool check (verified October 2026)"
+!!! note "Tool check (verified December 2026)"
     Menu names change. If a step above does not match what you see, look for the same action under a nearby label, and ask in the course discussion if it is not there.
 
 ### The Prompt and the Response
@@ -272,7 +284,7 @@ Then ask me one question to check whether I understood.
 !!! note "Tool check (verified October 2026)"
     Every sample response in this book was captured from the textbook author's test setup, a command-line chat assistant with no tools. It could not search the web, remember past conversations, or open files. Results that depend on app features such as web search or memory will differ in a consumer app.
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 A chat assistant is a computer program that you talk to using everyday language, typing or speaking much as you would with a person. It is usually powered by a large language model, which is an AI system trained on huge amounts of text to learn patterns in how language works. When you send a message, it predicts and builds a helpful reply one piece at a time, based on your words and the conversation so far. It can answer questions, explain ideas, and help with writing, but it can also make mistakes, so its answers should be checked.
@@ -284,7 +296,7 @@ Now read the response the way a practitioner reads it, in three passes:
 
 1. **Did it do what I asked?** Count the sentences: four. Look for the question: there it is. The prompt's size and shape were honored.
 2. **Is each claim true?** Check the four sentences against Section 1.1. A program you talk to, powered by a large language model trained on huge amounts of text, which predicts a reply one piece at a time: all consistent with what you read. The fourth sentence is the one to remember.
-3. **What did it add that I did not ask for?** The warning in sentence four. You never asked whether the assistant could be wrong. It volunteered that its answers should be checked, and that happens to be true. Generated text often adds things, and not all of them will be true. Chapter 2 is about that sentence and what to do with it.
+3. **What did it add that I did not ask for?** The words "typing or speaking" in sentence one, a bold label on the question, and the warning in sentence four. The first two are small. The warning matters: you never asked whether the assistant could be wrong, and it volunteered that its answers should be checked. That happens to be true. Generated text often adds things, and not all of them will be true. Chapter 2 is about that sentence and what to do with it.
 
 Those three passes take under a minute, and you will run them on every response for the rest of this book. They are the beginning of the skill Maricopa Community Colleges lists first among this course's competencies: evaluating AI-generated responses for accuracy.
 
@@ -296,20 +308,21 @@ Here is the spam filter question from Section 1.1, sent again to a chat assistan
 Is a spam filter artificial intelligence? Answer in three sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, a spam filter is a form of artificial intelligence, because it automatically makes decisions that would otherwise require human judgment, such as deciding whether an email is junk. Modern spam filters typically use machine learning, like Naive Bayes classifiers or neural networks, to learn from examples of spam and legitimate messages and improve over time. Simpler filters that only follow fixed rules (such as blocking specific keywords) are less clearly "AI," but they are still often grouped under the broader umbrella of AI applications.
 ```
 
-Same verdict, different words, and a third sentence the first run never offered. Run the three passes. Did it do what was asked? Three sentences, yes. Is each claim true? Check "improve over time" against Section 1.1. A model improves when it is retrained on more data, so the claim holds only if someone does that work. What did it add? A technique name you have not met (Naive Bayes) and a point about fixed-rule filters, the same line the judgment test draws. It also dropped the first run's point about narrow AI. Two runs of one prompt will never match word for word. That is why every sample in this book is labeled as a sample, and why your prompt log records what you got, not what the book got.
+Same verdict, different words, and a third sentence the first run never offered. Run the three passes. Did it do what was asked? Three sentences, yes. Is each claim true? Check "improve over time" against Section 1.1. A model improves when it is retrained on more data, so the claim holds only if someone does that work. What did it add? A technique name you have not met (Naive Bayes) and a point about fixed-rule filters, the same line the judgment test draws. It also dropped the first run's point about narrow AI. Most runs of one prompt differ in wording, and some match word for word. Either result is real. That is why every sample in this book is labeled as a sample, and why your prompt log records what you got, not what the book got.
 
 ### Saving the Exchange: Your Prompt Log
 
-A **prompt log** is a plain text or Markdown file where you record each prompt you send, the tool you sent it to, the date, the response you received, and your notes on it. Keep one for this course from today. The format is simple:
+A **prompt log** is a plain text or Markdown file that records each prompt you send. Each entry holds the prompt, the tool, the model, the date, the response you received, and your notes. Many tools name the model near the top of the chat. If yours does not, write "model not shown." Keep one log for this course from today. The format is simple:
 
 ```text
-Prompt 1 (chat assistant, [date])
+Prompt 1 ([tool], [date])
+MODEL: [model name, or "model not shown"]
 PROMPT:
 I am a student in my first course about artificial intelligence. [...]
 RESPONSE:
@@ -325,7 +338,7 @@ Copy the prompt and the response exactly as they appeared. Do not fix the tool's
 
 **Predict:** You will ask the assistant which type of AI it is, using the three types from Section 1.1. Predict its answer, and predict whether it will name one type or more than one.
 
-**Run:** Send this prompt, then paste the prompt and the response into your prompt log with the tool and the date:
+**Run:** Send this prompt, then paste the prompt and the response into your prompt log with the tool, the model, and the date:
 
 ```text
 Which type of AI are you: a rule-based system, a machine learning model, or generative AI? Answer in two sentences.
@@ -371,7 +384,7 @@ Every date it shared with the Section 1.2 table matched. It was also useless for
 List five milestones in the history of artificial intelligence, one per line, with the year first. Write for a community college student who has never studied AI. Stop after five lines.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1950: Alan Turing proposed the "Turing Test," a way to judge whether a machine can think by seeing if it can hold a conversation that fools a human.
@@ -383,7 +396,7 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 
 State what changed: the prompt now says how many (five), for whom (a new student), and in what shape (one line each, year first, then stop).
 
-**Verify:** Count the lines: five. Check each year against the Section 1.2 table: all five match. Then notice what the repair cost you. The AI winters and the transformer paper are gone, because you asked for five milestones and the tool chose which five. A constraint trades coverage for usability, and you are the one who chooses the trade. Chapter 4 turns this repair into a method.
+**Verify:** Count the lines: five. Check each year and its event against the Section 1.2 table. All five years match, but one event is off: the table says the name came in the 1955 proposal, not at the 1956 workshop. Then notice what the repair cost you. The AI winters and the transformer paper are gone, because you asked for five milestones and the tool chose which five. A constraint trades coverage for usability, and you are the one who chooses the trade. Chapter 4 turns this repair into a method.
 
 ### Meet Copperwind
 
@@ -431,7 +444,7 @@ Mei Lin
 * No tool you can use today is general AI. A chat assistant covers many topics, but it cannot reliably plan on its own, check its own facts, or learn a job it was never trained for. Treat "general" in a product claim as a claim to test.
 * AI's history runs in three overlapping eras: rules (1950s-1990s), learning (2000s onward, accelerating in 2012), and generating (2017 onward, public in 2022). Twice the promises outran the results and funding collapsed in an AI winter. That pattern is a tool for reading today's claims.
 * The generating era put AI into five kinds of tools: chat assistants, image generators, research tools, AI inside everyday apps, and specialized tools. Free tiers are enough for this course. One rule governs every prompt: never enter anything you would not post in public.
-* Every response gets three passes: did it do what I asked, is each claim true, what did it add. Every exchange goes into a prompt log with the prompt, the tool, the date, the response, and your notes, copied exactly. Two runs of one prompt never match word for word, so the log records what you got.
+* Every response gets three passes: did it do what I asked, is each claim true, what did it add. Every exchange goes into a prompt log with the prompt, the tool, the model, the date, the response, and your notes, copied exactly. Most runs of one prompt differ in wording and some match, so the log records what you got.
 
 ### Key Terms
 
@@ -458,13 +471,13 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Classify the AI in your life and at Copperwind by type, connect today's tools to the milestones that produced them, and hold a first documented conversation that you then check.
 
-**Starter files:** Provided files in `assets/code/chapter-01/` from the course data pack: `skills-lab-1a-worksheet.md` (your answer file), `everyday-systems.txt` (12 systems to classify), and `copperwind-ai-inventory.txt` (Mei Lin's pilot brief and Copperwind's inventory of 8 systems). Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor. Never retype the file contents. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet.
+**Starter files:** Provided files in `assets/code/chapter-01/` from the course data pack: `skills-lab-1a-worksheet.md` (your answer file), `everyday-systems.txt` (12 systems to classify), and `copperwind-ai-inventory.txt` (Mei Lin's pilot brief and Copperwind's inventory of 8 systems). Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and open the extracted `cis137` folder, then `assets/code/chapter-01` inside it. Its README walks you through unzipping, editing, renaming, and saving on any device, phones and Chromebooks included. Never retype the file contents. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet.
 
 ### Part 1: Foundation (Aligns with Objective 1.1)
 
 Work in `skills-lab-1a-worksheet.md`, which has a space for every task below.
 
-1. Classify each of the 12 systems in `everyday-systems.txt` as a rule-based system, machine learning, generative AI, or not AI. Give one line of reasoning per system, naming the clue that decided it. Where a rule-based system could also be called not AI, apply the chapter's judgment test and say which way you went.
+1. Classify each of the 12 systems in `everyday-systems.txt` as a rule-based system, machine learning, generative AI, or not AI. Give one line of reasoning per system, naming the clue that decided it. For any system that follows rules a person wrote, apply the chapter's judgment test. Rules that stand in for a judgment make it a rule-based system. Rules that replace no judgment make it not AI. Say which way you went.
 2. Several systems can be argued two ways. Pick three. For each one, name both types it could be, state which you chose, and explain why in 2-3 sentences.
 3. Choose any one system and explain in two sentences why it is not general AI.
 
@@ -472,24 +485,24 @@ Work in `skills-lab-1a-worksheet.md`, which has a space for every task below.
 
 4. Pick four milestones from the Section 1.2 table, at least one from each era. For each one give the milestone, the era you place it in, one tool you can use today that descends from it, and one sentence on the connection. Then defend one borderline case (Deep Blue or Watson) in two sentences.
 5. List five or more apps on your phone or computer that carry at least one AI feature. For each one, name the feature, the kind of tool it belongs to (Section 1.3), and the type of AI you believe powers it.
-6. Paste the prompt you sent in Try It Yourself 1.4 and the full response you received, with the tool and the date. Then write two sentences on whether the response agreed with the chapter's definitions and what, if anything, it added.
+6. Paste the prompt you sent in Try It Yourself 1.4 and the full response you received, with the tool, the model, and the date. Then write two sentences on whether the response agreed with the chapter's definitions and what, if anything, it added.
 
 ### Part 3: Extension (Aligns with Objectives 1.1, 1.2, and 1.3)
 
 Mei Lin's brief in `copperwind-ai-inventory.txt` asks you for three things. Deliver all three in the worksheet.
 
-7. Sort items A through H by type: rule-based system, machine learning, generative AI, or not AI. One line of reasoning each, using only what the brief says about how each system works.
-8. Recommend the two items on the list, or two new uses, that make the best first pilot, and explain why in plain language a technician would accept (about 100-150 words). Name one risk you see on the list that the pilot should settle before it starts.
-9. Write your own prompt that supplies only facts from the brief and asks for a four-sentence note from Mei Lin to all staff. Include at least two facts from the brief that the Try It Yourself 1.5 prompt did not use. Send it to a chat assistant, then paste the prompt and the response with the tool and the date. Mark every sentence of the response IN MY PROMPT or ADDED BY THE TOOL.
+7. Sort items A through H by type: rule-based system, machine learning, generative AI, or not AI. One line of reasoning each, using only what the brief says about how each system works. Apply the judgment test to every item that follows written rules.
+8. Recommend the two items on the list, or two new uses, that make the best first pilot, and explain why in plain language a technician would accept (about 100-150 words). Name one risk you see on the list that the pilot should settle before it starts. Then judge the sales rep's claim at the end of the brief in two or three sentences, using the AI winter pattern from Section 1.2.
+9. Write your own prompt that supplies only facts from the brief and asks for a four-sentence note from Mei Lin to all staff. Include at least two facts from the brief that the Try It Yourself 1.5 prompt did not use. Send it to a chat assistant, then paste the prompt and the response with the tool, the model, and the date. Mark every sentence of the response IN MY PROMPT, ADDED BY THE TOOL, or MIXED (a sentence that holds both). For a MIXED sentence, quote the words the tool added.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Two technicians use item G in Mei Lin's inventory on their own accounts to draft client emails, and nobody reviewed it. Using the chapter's rule about what never goes into an AI tool, explain what Copperwind needs to find out about item G before the pilot starts. Cite the line in the brief that makes it a risk, and say which type of AI it is. Then quote one sentence and its mark (IN MY PROMPT or ADDED BY THE TOOL) from your Part 3 Task 9 log, and say what it shows about drafts nobody reviews.
-2. Compare your Part 1 classification of system 5 (your phone keyboard's next-word suggestions) with your Part 3 classification of item D (autocomplete in Copperwind's ticket replies). Did you give them the same type? Justify your answer, and describe one thing you could observe about either system that would settle the question.
+1. Two technicians use item G in Mei Lin's inventory on their own accounts to draft client emails, and nobody reviewed it. Using the chapter's rule about what never goes into an AI tool, explain what Copperwind needs to find out about item G before the pilot starts. Cite the line in the brief that makes it a risk, and say which type of AI it is. Then quote one sentence and its mark (IN MY PROMPT, ADDED BY THE TOOL, or MIXED) from your Part 3 Task 9 log, and say what it shows about drafts nobody reviews.
+2. Compare your Part 1 classification of system 5 (your phone keyboard's next-word suggestions) with your Part 3 classification of item D (autocomplete in Copperwind's ticket replies). Did you give them the same type? Justify your answer, and describe one thing you could observe about either system that would settle the question. Then quote the line from your Part 2 Task 6 log where the assistant placed itself among the three types, and say whether the same reasoning fits item D.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-1a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-1a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 1A
 
@@ -507,7 +520,7 @@ quick reference in later chapters.
 
 2. **Apply:** A small bakery wants one tool that answers customer questions about hours and allergens from a fixed list, and another that writes its weekly social media posts. For each job, name the type of AI you would choose and the kind of tool from Section 1.3, and give one reason for each choice.
 
-3. **Analyze:** Chat assistants are often called "general" because they answer questions on any topic. Using the chapter's definition of narrow AI, analyze why a chat assistant still counts as narrow, and name one thing a general intelligence could do that a chat assistant cannot.
+3. **Analyze:** A vendor calls its meeting assistant "general-purpose AI" because it transcribes calls, summarizes them, translates them, and drafts follow-up emails. Using the chapter's definition of narrow AI, analyze whether the label holds, and name one thing a general intelligence could do that this assistant cannot.
 
 4. **Evaluate:** A family clinic's front desk wants to try two AI uses. One is a chat assistant that answers patient questions about hours and parking. The other drafts appointment reminder texts from the day's schedule. Using the chapter's rule about what never goes into an AI tool, decide which use you would pilot first and which you would hold. Defend each decision with one benefit and one risk, and name the one fact that would change your answer.
 
@@ -516,7 +529,7 @@ quick reference in later chapters.
 ## Further Reading 📖
 
 * [Computing Machinery and Intelligence (Turing, 1950)](https://doi.org/10.1093/mind/LIX.236.433): The paper that asked whether machines can think and proposed the imitation game. Readable without any math. A free copy is at https://courses.cs.umbc.edu/471/papers/turing.pdf.
-* [A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence (1955)](https://doi.org/10.1609/aimag.v27i4.1904): The short proposal that named the field and listed the problems its founders expected to solve in one summer. This is the AI Magazine reprint of 2006.
+* [A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence (1955)](https://doi.org/10.1609/aimag.v27i4.1904): The short proposal that named the field and listed the problems its founders hoped to make real progress on in one summer. This is the AI Magazine reprint of 2006.
 * [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762): The transformer paper behind today's language models. Read the abstract, then notice how little of the design you need to use the tools well.
 * [Stanford AI Index](https://hai.stanford.edu/ai-index): An annual report of data on where AI research, business use, and policy stand. The place to check a claim about "the current state of AI."
 * [Elements of AI](https://www.elementsofai.com/): A free, plain-language course from the University of Helsinki on what AI is and how it learns. No math or programming required. For the day you want to open the box Section 1.1 closed.
@@ -526,3 +539,5 @@ quick reference in later chapters.
 ## Looking Ahead ⏩
 
 You can now tell the three types of AI apart, place today's tools in their era, and hold a conversation you have saved and checked. Chapter 2 opens the box this chapter closed: what a language model does with your words, why it forgets, and why it invents. The verify habit you started in Section 1.4 becomes a method you can defend.
+
+**Still open:** Experts do not agree on what would count as general AI, or on whether anyone would notice the day it arrived. What would convince you? Write your answer in your prompt log now, and read it again after Chapter 12.

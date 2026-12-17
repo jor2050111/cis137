@@ -258,7 +258,7 @@ fixed here and used verbatim in every chapter, packet, and worksheet.
 * **The prompt card**, the library's unit, fields in this order: Name;
   Job; Prompt (full text, the five parts labeled in brackets); Example
   input; Good output looks like (two or three criteria); Strategies
-  used (added in Chapter 5); Last run (tool, date); Notes. The file
+  used (added in Chapter 5); Last run (tool, model, date); Notes. The file
   `prompt-card-template.md` ships in every Part II packet.
 * **The Prompt Strategy Checklist** (Chapter 5), nine strategies in
   this order: specificity and context; examples (few-shot); output
@@ -378,7 +378,7 @@ could act on.
   Chapter 5's Output Checklist ("Contradicted", "Not in source") and
   Chapter 2's "Holds".
 * **The Audit Report** (Chapter 7 defines), fields in this order:
-  Output audited (what, which tool, date); Source checked against;
+  Output audited (what, which tool and model, date); Source checked against;
   Counts; Worst finding (quoted); Bias test (the paired prompts, the
   one detail varied, what changed); Recommendation (use as is, fix and
   use, or do not use); Auditor and date. File
@@ -547,8 +547,8 @@ its own, with no answers inside.
   Name; Type (general assistant, research tool, image or media tool,
   AI inside an office suite, specialized tool); What it is for; Tier
   and cost (with the date checked); Data policy (two lines, with the
-  date and where you read it); Access (how you sign in, any age or
-  district rule); Last tested (task, date, matrix score); Notes. A set
+  date and where you read it); Access (how you sign in, any age,
+  school, or employer rule); Last tested (task, date, matrix score); Notes. A set
   of cards is the Tool Survey, the Toolkit's index. File
   `tool-survey-card-template.md`.
 * **The Requirements Sheet** (Chapter 11 defines), fields in this

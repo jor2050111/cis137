@@ -31,16 +31,29 @@ By the end of this chapter, you will be able to:
 
 People say "the AI rules" about four different things, and mixing them up causes real mistakes. A manager who thinks a framework is a law spends money on the wrong problem. A technician who thinks a company policy is only advice ignores it. **Governance** is the system of rules, roles, and checks that decides how AI may be used and who answers for the result. Every governance question starts by asking which kind of rule you are looking at.
 
-The **four kinds of rules** are law, policy, guidance, and ethics. Law is binding, with penalties, and a legislature or a regulator makes it. Policy is an organization's own rules for its people. Guidance is a framework or standard an organization chooses to follow, such as the NIST AI RMF. Ethics is the set of principles behind the other three.
+The **four kinds of rules** are law, policy, guidance, and ethics. Law is binding, with penalties, and a legislature, a regulator, or a court makes it. Policy is an organization's own rules for its people. Guidance is a framework or standard an organization chooses to follow, such as the NIST AI RMF. Ethics is the set of principles behind the other three.
 
 | Kind | Who makes it | Who must follow it | What happens if it is broken | One example |
 | --- | --- | --- | --- | --- |
-| Law | A legislature or a regulator | Everyone it covers | Penalties, such as fines or court orders | The EU AI Act bans emotion-reading systems in workplaces and schools, with fines for banned practices of up to 35 million euros or 7 percent of worldwide yearly turnover (Article 99) |
+| Law | A legislature, a regulator, or a court | Everyone it covers | Penalties, such as fines or court orders | The EU AI Act bans emotion-reading systems in workplaces and schools, with fines for banned practices of up to 35 million euros or 7 percent of worldwide yearly turnover (Article 99) |
 | Policy | An organization | Its own people | Discipline, lost access, or a lost job | A credit union branch lets staff use one approved chat assistant, on a work account only |
 | Guidance | A standards body, an agency, or an international group | Whoever chooses to adopt it | Nothing by itself, unless a contract or a law points to it | The NIST AI RMF's four functions |
 | Ethics | People and professions, over time | Everyone, by conscience | Lost trust | Chapter 3's five principles: honesty, attribution, consent, privacy, and harm |
 
-The lines between them can move. Guidance becomes binding when a contract requires it. A law can also reward it. Colorado's 2024 AI act, for example, gave a defense to companies that followed a designated AI risk management framework and fixed the violations they found. (Source: the bill summary for SB24-205, Colorado General Assembly, read October 21, 2026.) That act is being rewritten, as you will see below. So ask two questions of any rule: what kind is it today, and what points to it?
+When you meet a new rule, start with who made it:
+
+```mermaid
+flowchart LR
+    accTitle: Sorting a rule by who made it
+    accDescr: A rule made by a legislature, a regulator, or a court is law. A rule an organization makes for its own people is policy. A framework or standard you choose to follow is guidance. A principle people hold behind the other three is ethics.
+    A{Who made<br>the rule?}
+    A -- "A legislature, a regulator, or a court" --> B[Law]
+    A -- "An organization, for its own people" --> C[Policy]
+    A -- "A body whose standard you choose to follow" --> D[Guidance]
+    A -- "People and professions, over time" --> E[Ethics]
+```
+
+The lines between them can move. Guidance becomes binding when a contract requires it. A law can also reward it. Colorado's 2024 AI act, for example, gave a defense to companies that followed a designated AI risk management framework and fixed the violations they found. (Source: the bill summary for SB24-205, Colorado General Assembly, read October 21, 2026.) That act has since been replaced, as you will see below. So ask two questions of any rule: what kind is it today, and what points to it?
 
 ### Try It Yourself 8.1: Sort the Rules 🛠️
 
@@ -82,7 +95,7 @@ For each use, name the risk tier and the article of the Act that puts it there.
 Say the date that tier's obligations apply, and mark any answer you are unsure of. One line per use.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. **Applicant ranking tool:** High-risk, under Art. 6(2) with Annex III point 4(a) (recruitment and candidate evaluation). The original date is 2 Aug 2026. **Unsure:** the EU's "Digital Omnibus" proposal would push Annex III high-risk obligations back to about 2 Dec 2027, and I can't confirm whether that was adopted, so check the current text.
@@ -119,7 +132,7 @@ The **NIST AI Risk Management Framework (NIST AI RMF)** is a voluntary framework
 | Measure | Analyze, assess, and track the risks you mapped, with numbers or careful judgment | Count how many AI-drafted replies needed a fix before sending |
 | Manage | Spend effort on the mapped and measured risks, and plan how to respond when something goes wrong | Decide who reviews a reply, and what happens after an error reaches a client |
 
-As of October 21, 2026, NIST's AI RMF page says the framework "is being revised as part of the White House AI Action Plan." The page also lists a Generative AI Profile (NIST-AI-600-1, released July 26, 2024). Version 1.0 is still the one to cite until NIST publishes a revision.
+The framework itself is changing. On December 9, 2026, NIST released a public draft of a successor, the Super Intelligence Risk Management Framework (SI RMF 2.0). It asked for comments before February 8, 2027 (NIST news release, read December 16, 2026). The framework's page now carries the new name. A draft is not final, so cite AI RMF 1.0 for now. Check the page for the draft's status before you do.
 
 The **OECD AI Principles** are the Organisation for Economic Co-operation and Development's principles for trustworthy AI. Countries adopted them in May 2019 and updated them in May 2024. As of October 21, 2026, the OECD lists 47 adherents. Five values-based principles head the list:
 
@@ -133,13 +146,13 @@ For a company, they are guidance. For the countries that adhere, they are a comm
 
 ### State Laws and Sector Rules in the United States
 
-This section reads one U.S. state law closely and points to two older federal laws for particular sectors. Colorado shows how fast a state law can move. Here is its record on the Colorado General Assembly's bill pages, read October 21, 2026:
+This section reads one U.S. state law closely and points to two older federal laws for particular sectors. Colorado shows how fast a state law can move. Here is its record on the Colorado General Assembly's bill pages, read October 21, 2026 and rechecked December 16, 2026:
 
 * **SB24-205,** approved May 17, 2024, set duties for developers and deployers of "high-risk" AI systems, starting February 1, 2026.
 * **SB25B-004,** approved August 28, 2025, moved those requirements to June 30, 2026.
-* **SB26-189,** signed May 14, 2026, repeals and reenacts those provisions effective January 1, 2027. The new text covers "automated decision-making technology" used in consequential decisions, such as employment, housing, and lending.
+* **SB26-189,** signed May 14, 2026, repeals and reenacts those provisions. Section 5 of the signed act says it "takes effect January 1, 2027." The new text covers "automated decision-making technology" used in consequential decisions, such as employment, housing, and lending.
 
-The 2024 act's duties were delayed once, then rewritten before they began. A policy that cited the 2024 act by section will cite rewritten text on January 1, 2027. The sector laws are older and steadier: FERPA for student records and HIPAA for health information. Section 8.2 takes them up, and Section 8.3 takes up copyright.
+The 2024 act's duties were delayed once, and their replacement was signed before they began. A policy that cited the 2024 act by section number now points at rewritten text. Read the bill page, and any rules the attorney general adopts under the new law, before you cite Colorado. The sector laws are older and steadier: FERPA for student records and HIPAA for health information. Section 8.2 takes them up, and Section 8.3 takes up copyright.
 
 ### Quick Check 8.1 ✅
 
@@ -176,7 +189,7 @@ If the excerpt does not answer a field, write "Not stated."
 Excerpt: When you use the free or personal plan, we store your prompts, the files you upload, and the responses we generate. We may use this content to improve our models unless you turn off "Help improve the service" in Settings. Conversations stay in your history until you delete them. When you delete a conversation, we remove it from your history right away and from our systems within 30 days, except conversations flagged for a safety review, which we keep for up to two years.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **1. What the vendor keeps**
@@ -199,10 +212,10 @@ The conversation is removed from your history immediately and from the vendor's 
 Not stated. The excerpt only describes the free or personal plan.
 ```
 
-Check each quote against the excerpt. Three of the four match word for word. The quote under field 2 changed the double quotation marks around the setting's name to single ones, a small edit, but a quote is supposed to be exact. The answers hold. The most useful line is the last one: "Not stated." The excerpt covers only the free plan, so you cannot tell from it whether a business account trains on your work. A policy writer who filled that field from memory would be guessing. Notice field 4, too. Deleting does not always delete. Flagged conversations stay for up to two years.
+Check each quote against the excerpt. Three of the four match word for word. The quote under field 2 changed the double quotation marks around the setting's name to single ones, a small edit, but a quote is supposed to be exact. The answers hold. The most useful line is the last one: "Not stated." The excerpt covers only the free or personal plan, so you cannot tell from it whether a business account trains on your work. A policy writer who filled that field from memory would be guessing. Notice field 4, too. Deleting does not always delete. Flagged conversations stay for up to two years.
 
-!!! note "Tool check (verified October 2026)"
-    Where the core roster tools' data controls lived on October 21 and 22, 2026, by each vendor's own pages. ChatGPT (OpenAI, "Data controls in ChatGPT" help page): open Settings, then Data controls, and turn off "Improve the model for everyone." Temporary chats are not used to train models and may be kept up to 30 days. OpenAI says it does not train on Business, Enterprise, or Edu workspace content by default. Gemini (Google, Gemini Apps Privacy Hub, notice last updated October 13, 2026): Gemini Apps Activity holds the Keep Activity setting and the auto-delete period, 18 months by default. Chats that human reviewers read are kept up to three years, even after you delete your activity. Work and school accounts may have different terms. Microsoft Copilot (Microsoft, "Microsoft Copilot for individuals: your activity history," read October 22, 2026): for the app updated on August 18, 2026, prompts, responses, and file contents "aren't used to train foundation models." The page "Copilot in Microsoft 365 apps for home: your data and privacy" says the same for the home apps. The older "Privacy FAQ for Microsoft Copilot" covers only the app before that update. Its 18-month storage line does not appear on the new pages, so treat retention for the new app as unverified. Work and school accounts follow separate terms. Menus change, so look for the same setting under a nearby label.
+!!! note "Tool check (verified December 2026)"
+    Where the core roster tools' data controls lived on December 16, 2026, by each vendor's own pages. ChatGPT (OpenAI, "Data controls in ChatGPT" help page): open Settings, then Data controls, and turn off "Improve the model for everyone." Temporary chats are not used to train models and may be kept up to 30 days. OpenAI says it does not train on Business, Enterprise, or Edu workspace content by default. Gemini (Google, Gemini Apps Privacy Hub, notice last updated November 16, 2026): Gemini History holds the History setting and the auto-delete period, 18 months by default. A separate "Chat content" setting controls whether your future chats train Google's models. With History off, Google still keeps your chats with your account for around two months. Chats that human reviewers read are kept up to three years, even after you delete them. Work and school accounts may have different terms. Microsoft Copilot (Microsoft, "Microsoft Copilot for individuals: your activity history," read October 22, 2026): for the app updated on August 18, 2026, prompts, responses, and file contents "aren't used to train foundation models." The page "Copilot in Microsoft 365 apps for home: your data and privacy" says the same for the home apps. The older "Privacy FAQ for Microsoft Copilot" covers only the app before that update. Its 18-month storage line does not appear on the new pages, so treat retention for the new app as unverified. Work and school accounts follow separate terms. Menus change, so look for the same setting under a nearby label.
 
 ### Try It Yourself 8.3: Read Your Own Tool's Policy 🛠️
 
@@ -222,7 +235,7 @@ Two federal sector laws come up whenever students or patients appear in a prompt
 I work part-time in a community college advising office. Can I paste a student's degree audit, with their name and grades, into a free chat assistant to summarize it for them? Does FERPA apply? Answer in under 120 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, FERPA applies. A degree audit with a student's name and grades is a protected education record, and you'd be handling it as a school official with a legitimate educational interest.
@@ -232,13 +245,13 @@ Pasting it into a free chat assistant is risky and generally not okay. Free tool
 
 The regulations back it. Under 34 CFR 99.30, a school needs written consent before it discloses personally identifiable information from education records, except under the conditions in 99.31. The condition the response names, a school official with a legitimate educational interest, is 99.31(a)(1). That same section lets an outside party count as a school official only if the school controls how it uses the records. A free chat assistant on a personal account meets none of that. The response's line that free tools "may retain or train on inputs" is a lead, not a fact about any one tool. Your reading sheet holds that fact.
 
-**HIPAA** is the Health Insurance Portability and Accountability Act, a federal law whose rules protect health information. They apply to certain health care providers, health plans, and clearinghouses (covered entities), and to the businesses that work for them (business associates). Here is an IT support question from a physical therapy office:
+**HIPAA** is the Health Insurance Portability and Accountability Act, a federal law whose rules protect people's health information. They apply to certain health care providers, health plans, and clearinghouses (covered entities). They also apply to business associates: people or companies that do work for a covered entity that involves its patients' health information. Here is an IT support question from a physical therapy office:
 
 ```text
 I do IT support for a small physical therapy office. A staff member wants to paste a patient's appointment note, with the patient's name and treatment, into a free chat assistant to write a friendlier reminder text. Under HIPAA, is that allowed? Answer in under 120 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Generally no, not with a free chat assistant.**
@@ -250,9 +263,9 @@ A patient's name combined with treatment information is protected health informa
 [...]
 ```
 
-Check it against HHS's page on covered entities and business associates (last reviewed August 21, 2024, read October 21, 2026). The contract point holds: a covered entity that engages a business associate "must have a written business associate contract or other arrangement." The safer option, a template with no identifiers, is Chapter 3's privacy check in action. One claim goes further than HHS does. The response says flatly that "A physical therapy office is a covered entity." HHS adds a condition. A provider is covered "only if they transmit any information in an electronic form in connection with a transaction for which HHS has adopted a standard." Whether this office does is its own fact to confirm, and HHS links a question-and-answer decision tool for exactly that.
+Check it against [Covered Entities and Business Associates](https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html), a page from the U.S. Department of Health and Human Services (HHS), last reviewed August 21, 2024, and read December 16, 2026. The contract point holds for a vendor that does that kind of work for the office: a covered entity that engages a business associate "must have a written business associate contract or other arrangement." The safer option, a template with no identifiers, is Chapter 3's privacy check in action. One claim goes further than HHS does. The response says flatly that "A physical therapy office is a covered entity." HHS adds a condition. A provider is covered "only if they transmit any information in an electronic form in connection with a transaction for which HHS has adopted a standard." Whether this office does is its own fact to confirm, and HHS links a question-and-answer decision tool for exactly that.
 
-Copperwind has medical and physical therapy offices among its clients, so this question will reach a Deskside technician. Whether Copperwind itself counts as a business associate depends on its contracts with those clients. That question belongs to the operations manager, not to a chat assistant.
+Copperwind has medical and physical therapy offices among its clients, so this question will reach a Deskside technician. Whether Copperwind itself counts as a business associate depends on what it does for those clients and whether that work involves their patients' health information. HHS defines a business associate by its functions and services. A signed agreement follows from that status. It does not create it. That question belongs to the operations manager, not to a chat assistant.
 
 ### Quick Check 8.2 ✅
 
@@ -274,11 +287,11 @@ The U.S. Copyright Office is issuing a report, Copyright and Artificial Intellig
 
 * **Part 1 (July 31, 2024)** covers digital replicas, meaning AI copies of a real person's voice or likeness.
 * **Part 2 (January 29, 2025)** covers whether AI output can be copyrighted. Its conclusions: copyright protects "the original expression in a work created by a human author," even when the work also has AI-made material. It does not extend to purely AI-generated material. Whether a person contributed enough is decided case by case. And "prompts alone" do not give a user enough control to be the author, "given current generally available technology."
-* **Part 3 (pre-publication version, May 9, 2025)** covers training AI on copyrighted works. It finds that several stages of building a model use copyrighted works in ways that touch the owners' rights. Whether that is excused as fair use depends on the case. The report says some uses are likely transformative, while some commercial uses that compete with the original works go "beyond established fair use boundaries." The Office says a final version will follow.
+* **Part 3 (pre-publication version, May 9, 2025)** covers training AI on copyrighted works. It finds that several stages of building a model use copyrighted works in ways that touch the owners' rights. Whether that is excused as fair use (a U.S. rule that allows some uses of copyrighted work without permission) depends on the case. The report says some uses are likely transformative, while some commercial uses that compete with the original works go "beyond established fair use boundaries." The Office says a final version will follow.
 
 The reports are guidance from the agency that registers copyrights. Courts decide individual cases, including the fair use questions Part 3 discusses.
 
-**A case to know.** In *Thaler v. Perlmutter*, decided March 18, 2025, the U.S. Court of Appeals for the D.C. Circuit upheld the Copyright Office's refusal to register an image that its owner said an AI system created on its own. The court held that the Copyright Act requires human authorship. The decision is posted on the Copyright Office's AI page.
+**A case to know.** In *Thaler v. Perlmutter*, decided March 18, 2025, the U.S. Court of Appeals for the D.C. Circuit upheld the Copyright Office's refusal to register an image that its owner said an AI system created on its own. The court held that the Copyright Act requires human authorship. The decision is posted on the Copyright Office's AI page. The Supreme Court declined to hear an appeal on March 2, 2026 (docket 25-449, read December 16, 2026).
 
 ### A Poster, Checked Against the Report
 
@@ -288,7 +301,7 @@ A community theater asks about its show poster:
 Our community theater made its show poster with an image generator. We typed a detailed prompt, picked one of four images, and added the show title and dates ourselves in a design app. Can we register a copyright in the poster in the United States, and who owns what? Answer in under 120 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, but only for part of it.
@@ -300,13 +313,13 @@ Yes, but only for part of it.
 **Ownership:** You'd own only your human-authored parts (likely the theater, if made as employees or volunteers who assign rights). Others can freely copy the bare image, though not your protected additions. Check the generator's terms too.
 ```
 
-Check it against Part 2. "Writing a prompt and picking one of four outputs generally isn't enough authorship" matches the report's conclusion on prompts. The response slips on one line: "Your title, dates, text, and the layout/arrangement you created are human-authored and registrable." The layout and arrangement are the theater's own expression. The title and dates are not. Copyright regulations exclude "names, titles, and slogans" and other short phrases (37 CFR 202.1(a), read October 21, 2026). The response cites *Thaler v. Perlmutter* for the human-authorship rule, and the case says so. The line about volunteers who "assign rights" is a guess the facts do not support, since the theater never said who made what. Its last sentence is the best one: check the generator's terms. Those terms are where the vendor says what you may do with the image.
+Check it against Part 2. "Writing a prompt and picking one of four outputs generally isn't enough authorship" matches the report's conclusion on prompts. The response slips on one line: "Your title, dates, text, and the layout/arrangement you created are human-authored and registrable." The layout could count as the theater's own expression, but only if its choices are creative enough. Part 2 leaves that to a case-by-case judgment, and a title and dates set on one image may not clear it. The title and dates alone are not protected. Copyright regulations exclude "names, titles, and slogans" and other short phrases (37 CFR 202.1(a), read October 21, 2026). The response cites *Thaler v. Perlmutter* for the human-authorship rule, and the case says so. The line about volunteers who "assign rights" is a guess the facts do not support, since the theater never said who made what. Its last sentence is the best one: check the generator's terms. Those terms are where the vendor says what you may do with the image.
 
 Terms of use are the vendor's policy for its users, and accepting them turns that policy into a contract you are bound by. Read the section on content or output before you put a generated image under your organization's name. A Copyright Office report cannot tell you what a vendor's contract allows.
 
 ### Try It Yourself 8.4: Who Owns Your Piece? 🛠️
 
-**Predict:** Pick something you made with AI help in this course, such as a newsletter item, an image, or a reply, or use the theater logo from Quick Check 8.3. Predict which parts of it the Copyright Office's Part 2 conclusions would treat as yours.
+**Predict:** Pick something you made with AI help in this course, such as a newsletter item, an image, or a reply, or use this case: a food bank volunteer typed one sentence, kept the first picture the tool drew, and wrote the flyer's words by hand. Predict which parts of it the Copyright Office's Part 2 conclusions would treat as yours.
 
 **Run:** Send the theater prompt with your piece described in place of the poster. Mark each claim in the response Holds, Contradicted, or Not in source, checked against the Part 2 conclusions in this section. Then open your tool's terms of use and find the section on output. Quote one sentence from it.
 
@@ -349,7 +362,7 @@ A city parks department needs a policy after a bad paste. Its deputy director as
 Draft an AI Use Policy for a city parks department, with these sections in this order: Purpose; Approved tools; What never goes in; Review before use; Disclosure; Who to ask; Review date. Use only these facts. The department has 25 staff. Staff use one approved chat assistant, on the city's work account, to draft event flyers and replies to resident emails. Last month a staff member pasted a resident's complaint, with the resident's home address, into a personal chat account. The deputy director signs the policy and answers questions. Do not name any law. Under 300 words.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -407,7 +420,7 @@ It opens with a careful disclaimer and closes with a warning to confirm every se
 
 **Diagnose:** Before you touch the prompt, open the Utah row on the Utah Legislature's site (le.utah.gov) and the Colorado row on the Colorado General Assembly's site (leg.colorado.gov). For each row, write down what you find at the place the row sends you. Then name, in one sentence, what the prompt made the model supply for every row.
 
-**Repair:** Here is what the two sites showed on October 21, 2026. Utah's disclosure rule is real and in force, and the row's summary of it is close. But "Chapter 75" is the number S.B. 226 gave the rule in 2025. The code moved it to avoid a duplicate number, and it now sits at Title 13, Chapter 77, section 13-77-103, "Required disclosures." Title 13, Chapter 75 is the Franchise Protection Act, so a reader who looks up the row's number lands in the wrong law. The row also files the rule under the "AI Policy Act," which is Chapter 72, when the rule has a chapter of its own. The Colorado row's section is real too. In SB24-205, section 6-1-1704 is titled "Disclosure of an artificial intelligence system to consumer," and the row's description of it holds. Its relevance column does not. It says the section "Mainly applies to high-risk systems," but 6-1-1704 reaches any AI system intended to interact with consumers.
+**Repair:** Here is what the two sites showed on October 21, 2026. Utah's disclosure rule is real and in force, and the row's summary of it is close. It drops one condition: a regulated occupation must disclose up front only when the AI interaction is high-risk. But "Chapter 75" is the number S.B. 226 gave the rule in 2025. The code moved it to avoid a duplicate number, and it now sits at Title 13, Chapter 77, section 13-77-103, "Required disclosures." Title 13, Chapter 75 is the Franchise Protection Act, so a reader who looks up the row's number lands in the wrong law. The row also files the rule under the "AI Policy Act," which is Chapter 72, when the rule has a chapter of its own. The Colorado row's section is real too. In SB24-205, section 6-1-1704 is titled "Disclosure of an artificial intelligence system to consumer," and the row's description of it holds. It leaves out one exception: no notice is needed when a reasonable person would see it is AI. Its relevance column does not. It says the section "Mainly applies to high-risk systems," but 6-1-1704 reaches any AI system intended to interact with consumers.
 
 None of these citations is invented. Each one is real and still sends you to the wrong place or misstates what the law covers. The model hedged ("verify exact section"), but the prompt demanded a section number for every row, so it supplied one from training data the codes have since moved past. The repair replaces one sentence of the prompt. That sentence swaps a demand for section numbers with a demand for the law's name, a source the reader can open, and the model's doubt, and that swap is the single change. Everything else stays the same:
 
@@ -415,7 +428,7 @@ None of these citations is invented. Each one is real and still sends you to the
 For each law, give only its name and the official website where I can read its current text, and say how sure you are that it applies to us.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Short answer:** I'm not aware of any Arizona or U.S. federal law that requires an IT services company to tell clients when AI helped draft a reply or document. The laws below are the closest candidates. Most apply only in specific circumstances, and my information may be out of date, so check each current text (or have an attorney do so) before relying on this.
@@ -429,7 +442,7 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 [...]
 ```
 
-**Verify:** The new table gives a website for each row, not a section number, and rates each law's fit for an Arizona company. One section number slipped back in, in the California row's name, so the repair narrowed the risk without removing it. Now follow the leads. The Utah row sends you to le.utah.gov with no chapter claim, and Title 13, Chapter 77 there holds section 13-77-103. The Colorado row says the date "may have changed again." The Colorado General Assembly's page shows SB26-189, signed May 14, 2026, which repeals and reenacts those provisions effective January 1, 2027. The Colorado row still describes the law as covering "high-risk" AI in consequential decisions, which leaves out SB24-205's separate duty in 6-1-1704 to tell consumers they are talking with an AI system. That gap is a second lead, and only the bill text settles it. The lesson holds for every row: a model's legal citations can be real and still send you to the wrong place or misstate the scope, so you open the code. For Copperwind's Disclosure section, write the rule as [policy] and [ethics], and cite a law only after you have read it on the legislature's own site.
+**Verify:** The new table gives a website for each row, not a section number, and rates each law's fit for an Arizona company. One section number slipped back in, in the California row's name, so the repair narrowed the risk without removing it. Now follow the leads. The Utah row sends you to le.utah.gov with no chapter claim, and Title 13, Chapter 77 there holds section 13-77-103. Its name is still wrong, since Chapter 77 is not the AI Policy Act. The Colorado row says the date "may have changed again." The Colorado General Assembly's page shows SB26-189, signed May 14, 2026, which repeals and reenacts those provisions effective January 1, 2027. The Colorado row still describes the law as covering "high-risk" AI in consequential decisions, which leaves out SB24-205's separate duty in 6-1-1704 to tell consumers they are talking with an AI system. That duty ends when SB26-189 takes effect on January 1, 2027. The new act reuses section 6-1-1704 for a notice about automated decisions. Only the bill text shows either gap. The lesson holds for every row: open the code. For Copperwind's Disclosure section, write the rule as [policy] and [ethics], and cite a law only after you have read it on the legislature's own site.
 
 ### Try It Yourself 8.5: What a Teller Never Types 🛠️
 
@@ -508,7 +521,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Draft the Copperwind AI Use Policy for the operations manager to sign. Build it from your own reading of the tools' data policies and the four kinds of rules, and add a note on what it settles and leaves open.
 
-**Starter files:** Provided files in `assets/code/chapter-08/` from the course data pack: `skills-lab-8a-worksheet.md` (your answer file), `policy-brief.txt` (Mei Lin's brief), `rules-sorting-sheet.md`, `data-policy-reading-sheet.md`, and `ai-use-policy-template.md`. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Provided files in `assets/code/chapter-08/` from the course data pack: `skills-lab-8a-worksheet.md` (your answer file), `policy-brief.txt` (Mei Lin's brief), `rules-sorting-sheet.md`, `data-policy-reading-sheet.md`, and `ai-use-policy-template.md`. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
 
 ### Part 1: Foundation (Aligns with Objective 8.1)
 
@@ -521,13 +534,13 @@ Work in `skills-lab-8a-worksheet.md`, which has a space for every task below. Re
 ### Part 2: Application (Aligns with Objective 8.2)
 
 4. Read the data policy pages of two tools from your course roster. Fill one `data-policy-reading-sheet.md` for each, with the page title, URL, and date for every field. Write "Not stated" where the pages are silent.
-5. In a fresh conversation, ask a chat assistant to fill the same six fields for one of those tools from what it knows, with no pages pasted in. Paste the prompt and the response with the tool and the date. Mark each field Holds, Contradicted, or Not in source against your reading sheet.
+5. In a fresh conversation, ask a chat assistant to fill the same six fields for one of those tools from what it knows, with no pages pasted in. Paste the prompt and the response with the tool, the model, and the date. Mark each field Holds, Contradicted, or Not in source against your reading sheet.
 6. Apply the touchpoints to the brief in two short paragraphs. For situation A, say what a patient's name in a ticket means under HIPAA, citing HHS's page with its date. For situation B, say what Copperwind can and cannot claim to own in the flyer image, citing the Copyright Office's Part 2 with its date.
 
 ### Part 3: Extension (Aligns with Objectives 8.2 and 8.3)
 
 7. Draft the Copperwind AI Use Policy in `ai-use-policy-template.md`, with all seven sections in order. Settle situations A, B, and C by name, and label every rule [law], [policy], [guidance], or [ethics]. You may ask a chat assistant for a first draft. If you do, paste the prompt and the response, and mark every line you kept, changed, or cut. Name no law you have not read yourself.
-8. Test the policy cold. In a fresh conversation, paste your policy and ask the chat assistant to answer situations A, B, and C as a new Deskside technician who has only the policy. Paste the prompt and the response. Mark each answer MATCHES or DIFFERS from what you meant, then fix one gap the test found and quote the changed line.
+8. Test the policy cold. Turn memory off or use a temporary chat (Chapter 7, Section 7.3). Then, in a fresh conversation, paste your policy and ask the chat assistant to answer situations A, B, and C as a new Deskside technician who has only the policy. Paste the prompt and the response. Mark each answer MATCHES or DIFFERS from what you meant, then fix one gap the test found and quote the changed line. If every answer matches, say so and quote the line that settled the hardest situation.
 9. Write a note to the operations manager (100 to 150 words). Say what the policy settles, what it leaves open (including where the applicant-summary question belongs), and when it should be reviewed and why.
 
 ### Questions & Analysis 🤔
@@ -537,7 +550,7 @@ Answer both questions in the worksheet's final section. These answers carry sign
 1. Quote one row from your Part 2 Task 5 marks where the chat assistant's account of a vendor's policy did not hold against your reading sheet. If every row held, quote the row you were least sure of. Explain what your Approved tools section would have said if you had trusted the chat assistant, and quote the line your own reading put there instead.
 2. Quote one rule from your policy with its kind label. Using its row in your `rules-sorting-sheet.md` and the primary document it rests on (with its date), argue that the label is right. Then say what in your policy would have to change if that document changed, the way the EU AI Act's dates changed in July 2026.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-8a-lastname.md`. Keep every answer under its task heading, with your filled sheets and your policy pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-8a-lastname.md`. Keep every answer under its task heading, with your filled sheets and your policy pasted into their sections. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 8A
 
@@ -556,7 +569,7 @@ attached to this lab for the values that apply to you.
 
 1. **Understand:** Explain the difference between a policy and guidance to a new coworker in no more than three sentences, using the NIST AI RMF as your example.
 
-2. **Apply:** A tutoring center's tutors want to paste students' essays, with names and grades, into a chat assistant for feedback ideas. Write the center's "What never goes in" section in three items and a closing rule, and label each item with its kind of rule.
+2. **Apply:** A community college tutoring center's tutors want to paste students' essays, with names and grades, into a chat assistant for feedback ideas. Write the center's "What never goes in" section in three items and a closing rule, and label each item with its kind of rule.
 
 3. **Analyze:** An apartment management office's leasing agent pasted a tenant's late-rent notice, with the tenant's name and unit number, into a free chat assistant on her personal account. The office has no AI policy. Analyze which of the four kinds of rules the paste may have broken, and name the document you would read to settle each one.
 
@@ -567,14 +580,16 @@ attached to this lab for the values that apply to you.
 ## Further Reading 📖
 
 * [Regulation (EU) 2024/1689, the EU AI Act, consolidated text of July 27, 2026 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727): The Act as amended by Regulation (EU) 2026/1744, read October 21, 2026. Read Article 5 (prohibited practices), Article 50 (transparency), Annex III (high-risk uses), and Article 113 (the dates).
-* [AI Risk Management Framework (NIST)](https://www.nist.gov/itl/ai-risk-management-framework): NIST's page for AI 100-1 (January 26, 2023), the Generative AI Profile, and the revision under way, read October 21, 2026. The four functions are in Section 5 of the PDF.
+* [AI Risk Management Framework (NIST)](https://www.nist.gov/itl/ai-risk-management-framework): NIST's page for AI 100-1 (January 26, 2023), now titled for the SI RMF 2.0 draft of December 9, 2026, read December 16, 2026. The four functions are in Section 5 of the AI 100-1 PDF.
 * [OECD AI Principles (OECD.AI)](https://oecd.ai/en/ai-principles): The principles adopted in May 2019 and updated in May 2024, with the list of 47 adherents, read October 21, 2026.
 * [SB26-189, Automated Decision-Making Technology (Colorado General Assembly)](https://leg.colorado.gov/bills/sb26-189): The 2026 law that repeals and reenacts Colorado's 2024 AI act effective January 1, 2027, signed May 14, 2026, read October 21, 2026. The summary names SB24-205, the 2024 act it replaces.
 * [Copyright and Artificial Intelligence (U.S. Copyright Office)](https://www.copyright.gov/ai/): The Office's report in parts, Part 2 (January 29, 2025) and the Part 3 pre-publication version (May 9, 2025), with the *Thaler v. Perlmutter* decision, read October 21, 2026.
-* [Student Privacy Policy Office: FERPA (U.S. Department of Education)](https://studentprivacy.ed.gov/ferpa): The FERPA regulations at 34 CFR Part 99 and the Department's guidance, read October 21, 2026. HHS's HIPAA pages for professionals, cited in Section 8.2, are the matching source for health information.
+* [Student Privacy Policy Office: FERPA (U.S. Department of Education)](https://studentprivacy.ed.gov/ferpa): The FERPA regulations at 34 CFR Part 99 and the Department's guidance, read October 21, 2026. For health information, the matching source is HHS's [Covered Entities and Business Associates](https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html) page, cited in Section 8.2.
 
 ---
 
 ## Looking Ahead ⏩
 
 You can now sort a rule by its kind, read a vendor's policy, and write a policy that people can follow. Chapter 9 weighs whether an AI use is worth it at all. You will evaluate a proposed Copperwind use with costs, risks, and workforce impact, and the AI Use Policy you wrote here is one of the things that decision must respect.
+
+**Still open:** The law runs behind the tools, and it may stay behind. What should you do when an AI use is legal, your policy allows it, and it still seems wrong to you?

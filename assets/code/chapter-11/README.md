@@ -12,6 +12,7 @@ in any text editor and never retype their contents.
 | `requirements-sheet-template.md` | Markdown template for the Requirements Sheet | Try It Yourself 11.1 and 11.4, lab Part 1 |
 | `work-order-template.md` | Markdown template for the Work Order | Try It Yourself 11.2 and 11.3, lab Parts 2 and 3 |
 | `selection-decision-template.md` | Markdown template for the Selection Decision | Try It Yourself 11.4 and 11.5, lab Part 3 |
+| `new-hire-laptop-notes.txt` | Plain text, a practice project for a student with none to share | Try It Yourself 11.1 and 11.2 |
 | `monday-standup-notes.txt` | Plain text, the Deskside Monday stand-up notes | Try It Yourself 11.3 |
 | `deskside-inbox-day.txt` | Plain text, 12 ticket subjects and first lines from one morning | Lab Parts 1 and 2 |
 | `deskside-tickets.csv` | Comma-separated table, a synthetic sample of 80 of the four weeks' tickets, 6 columns | Lab Parts 1 and 2 |
@@ -35,6 +36,10 @@ fields in a fixed order and a one-line note under each field. Each one
 works for a Copperwind job and for a student's own IT project. They go
 in the student's Toolkit.
 
+**new-hire-laptop-notes.txt** describes a checklist Deskside needs to
+update: how the job works today, the steps as they stand, what is wrong
+with them, and what a good update looks like.
+
 **monday-standup-notes.txt** is the note-taker's record of one Deskside
 stand-up. Technicians are named by letter only.
 
@@ -57,7 +62,9 @@ pasting any of it into a tool.
 The table is a synthetic sample of 80 of the four weeks' tickets, not
 all of them (Deskside closes about 160 a week). The sample
 over-represents slow first replies, so the owner's question has
-something to find. It is built by
+something to find. Counts from it describe the 80 sampled tickets
+only. They cannot give a four-week total or say which category
+missed most across all four weeks. It is built by
 `assets/code/_generators/gen_deskside_tickets.py` with seed 137, and
 rebuilds byte for byte. It holds no client names, requester names, or
 account details.

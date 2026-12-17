@@ -2,10 +2,12 @@
 
 Rename this file `skills-lab-6a-lastname.md` and type your answers under
 each task. Keep the headings. Wherever a task asks for a prompt or a
-response, paste it exactly as it appeared, with the tool you used and
+response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The lab files are fictional, so you may paste them into a chat
 assistant once your privacy plan allows it. Use your own library if you
 built one in Chapter 5, or the cards in `prompt-library-v2-starter.md`.
+For every fresh conversation, turn off memory or use a temporary chat,
+and note it if your tool has neither.
 
 ## Part 1: Foundation
 
@@ -27,7 +29,9 @@ Fill `criteria-sheet-template.md` for Priya's item before your first
 run. Write four to six criteria from the brief, each with how you will
 check it, and mark the must-pass ones. Include at least one accuracy
 criterion (every fact and number traces to the brief) and one for the
-caveat Priya says must survive. Then write your good enough line.
+caveat Priya says must survive. Include one more that checks both facts
+Priya insists on, with her promise word for word. Then write your good
+enough line.
 
 Your filled Criteria sheet (paste the whole sheet, with the good enough line):
 
@@ -35,10 +39,10 @@ Your filled Criteria sheet (paste the whole sheet, with the good enough line):
 
 Write version 1 using the five parts of a prompt, labeled in brackets.
 Send it in a fresh conversation, and paste the prompt and the response
-with the tool and the date. Score every criterion with evidence (a quote
+with the tool, the model, and the date. Score every criterion with evidence (a quote
 or a count), and log the result as v1 in `refinement-log-template.md`.
 
-Version 1 prompt, with the five parts labeled (tool, date):
+Version 1 prompt, with the five parts labeled (tool, model, date):
 
 Response:
 
@@ -57,9 +61,13 @@ Your Refinement Log row for v1:
 Run the refinement loop for at least two more versions, each in a fresh
 conversation, each changing one thing. For each version, write the
 diagnosis first: the criterion that failed and the strategy from the
-Prompt Strategy Checklist you chose. Then paste the prompt and the
-response, score every criterion, and fill the log row with keep or
-revert.
+Prompt Strategy Checklist you chose. If version 1 passes every
+criterion, re-run it first. If it passes again, aim each version at a
+weak spot you can name, such as a word count near a limit. Then paste the prompt and the response, score every
+criterion, and fill the log row with keep or revert. A version that
+gains nothing is still an honest row.
+
+If version 1 passed every criterion, its re-run (tool, model, date, response, and score):
 
 Copy this block once for each version.
 
@@ -67,7 +75,7 @@ Version number:
 
 Diagnosis (the criterion that failed, and the strategy from the Prompt Strategy Checklist you chose):
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -94,7 +102,7 @@ fresh, and log it. If it does not, explain why in one sentence.
 
 The version whose conversation you used:
 
-Follow-up (tool, date):
+Follow-up (tool, model, date):
 
 Response:
 
@@ -106,12 +114,13 @@ Your decision, and the folded version's prompt, response, and log row if you fol
 
 Re-run your best version in a fresh conversation and score it. State
 whether it met your good enough line both times. If it did not, run and
-log another version. Also re-run the version with your biggest gain if
-it is not your best version. Then write the final item for Priya from
+log another version. Then re-run the version just before your biggest
+gain, and the biggest-gain version too if it is not your best version,
+so each side of that change has two runs. Then write the final item for Priya from
 your best output, list every word you changed by hand, and give the
 final word count.
 
-Re-run of your best version (version number, tool, date):
+Re-run of your best version (version number, tool, model, date):
 
 Response:
 
@@ -119,7 +128,9 @@ Score, criterion by criterion:
 
 Met your good enough line both times? (yes or no, and any extra version you ran):
 
-Re-run of your biggest-gain version, if it is not your best version (version number, tool, date, response, and score):
+Re-run of the version just before your biggest gain (version number, tool, model, date, response, and score):
+
+Re-run of your biggest-gain version, if it is not your best version (version number, tool, model, date, response, and score):
 
 Final item for Priya (headline and body):
 
@@ -134,7 +145,9 @@ Final word count:
 Run your final version in a second tool from your roster, with the same
 input on the same day, and fill `two-tool-comparison-sheet.md`. State
 which tool goes on the newsletter card's Last run line and what its
-Notes must warn a volunteer about.
+Notes must warn a volunteer about. If a second tool is not open to you,
+follow "If a Tool Is Not Open to You" on the book's Getting Started
+page.
 
 Your filled Two-Tool Comparison sheet (paste the whole sheet, with both responses):
 
@@ -147,7 +160,9 @@ What the card's Notes must warn a volunteer about:
 Write the newsletter card in the `prompt-card-template.md` format from
 your final version. Replace the parts that change each month with slots
 in braces, and fill Strategies used with names from the Prompt Strategy
-Checklist.
+Checklist. Then run the card once with its slots filled for a made-up
+next issue, paste the prompt and the response, and check that no
+December detail survives.
 
 Your newsletter card:
 
@@ -157,26 +172,34 @@ Your newsletter card:
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
+
+The card run for a made-up next issue (prompt with slots filled, tool, model, date):
+
+Response:
+
+Any December detail that survived (quote it, or write "none"):
 
 ### Part 3, Task 9
 
 Assemble prompt library v3: the three cards from
-`prompt-library-v2-starter.md` (or your own v2 cards), your newsletter
-card, and your Refinement Log. Fill `library-readme-template.md` so a
+`prompt-library-v2-starter.md` or your own v2 cards (your marketing
+cards included, if you made them), your newsletter card, and your
+Refinement Log. Fill `library-readme-template.md` so a
 Deskside technician or an outreach volunteer who never saw your work
 could pick a card, run it, check it, and propose a change. Run the
 cold-read test from Section 6.4 on your README, with "library README" in
 place of "prompt card" and "use the library" in place of "run the
-prompt". Paste the prompt and the response, and make at least one fix it
+prompt". Also change the reader to "a new Deskside technician or
+outreach volunteer" and "the card" to "the README". Paste the prompt and the response, and make at least one fix it
 found.
 
-Your prompt library v3 (the three cards, your newsletter card, and your Refinement Log):
+Your prompt library v3 (your v2 cards, your newsletter card, and your Refinement Log):
 
 Your filled README (name both kinds of user, Deskside technicians and outreach volunteers):
 
-Cold-read prompt (tool, date):
+Cold-read prompt (tool, model, date):
 
 Response:
 
@@ -196,9 +219,11 @@ Your note to Mei Lin:
 ### Q1
 
 Find the version in your Refinement Log with the biggest gain. Quote its
-row and the row before it from your log. Explain how you know that the
-one change caused the gain and not chance, using your Part 2 Task 6
-re-run, and name any criterion the change made worse.
+row and the row before it from your log. Using your Part 2 Task 6
+re-runs of both versions, judge how strongly they show that the
+change, not chance, caused the gain. A tie or an unclear result
+is an honest answer. Name any criterion the change made worse. If no
+version gained, use the change you expected to help most.
 
 Your answer:
 

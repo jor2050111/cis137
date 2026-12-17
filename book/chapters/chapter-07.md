@@ -42,6 +42,17 @@ Check joins Chapter 2's Find the source and Mark, and Score is new.
 
 The new verdict is the fourth one. An **unverifiable claim** states something as fact that no record could settle, such as a prediction, an opinion, or a promise about how a reader will feel. "Not in source" means your named source is silent, but some other record could settle it. "Unverifiable" means no record could. A claim that some record could settle, even one you cannot reach today, stays Not in source. The difference matters, because the fix differs. A Not in source claim can be checked further or cut. An Unverifiable claim can only be cut or rewritten as what it is: an opinion.
 
+Two questions at most lead to the verdict:
+
+```mermaid
+flowchart TD
+    accTitle: Choosing one of four verdicts
+    accDescr: Ask whether the named source covers the claim. If it does and it says the same thing, the claim Holds. If it says something different, the claim is Contradicted. If the source does not cover the claim, ask whether any record could settle it. Yes means Not in source. No means Unverifiable.
+    A{Does your named source<br>cover the claim?}
+    A -- Yes --> B["Does it say<br>the same thing?<br><br><b>Yes:</b> Holds<br><b>No:</b> Contradicted"]
+    A -- No --> C["Could any record<br>settle it?<br><br><b>Yes:</b> Not in source<br><b>No:</b> Unverifiable"]
+```
+
 Why counts and not a percentage? A score of "8 of 11 hold" tells a colleague how many claims you checked and how many failed. A percentage hides both, and it invites a comparison with other audits that checked different things. The count also keeps you honest, since you cannot report a claim you never extracted.
 
 ### An Audit, Start to Finish
@@ -61,7 +72,7 @@ Facts: arrive 15 minutes early to fill out a new-client form; bring any past vac
 Plain, warm tone.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Your Pet's First Visit**
@@ -80,7 +91,7 @@ Clinic fact sheet (front desk copy)
 3. New clients arrive 15 minutes early to fill out a new-client form.
 4. Bring any past vaccine records.
 5. Dogs come on a leash. Cats come in a carrier.
-6. A first visit takes about 30 minutes with the veterinarian.
+6. A first visit takes about 30 minutes in all, counting the new-client form.
 7. The first exam checks weight, temperature, eyes, ears, teeth, heart, and skin, and ends with a vaccine plan.
 8. Payment is due at the end of each visit.
 9. We do not offer emergency care. After hours, call the 24-hour animal hospital listed on our voicemail.
@@ -100,12 +111,13 @@ Extract and Check come together in one table. Each claim gets its own line and o
 | 7 | The exam checks the lungs | Not in source | Fact 7 lists no lungs |
 | 8 | The team talks with you about diet, habits, and concerns | Not in source | No fact covers it |
 | 9 | The visit ends with vaccine recommendations | Holds | Fact 7, "ends with a vaccine plan" |
-| 10 | Most first visits take about 30 to 45 minutes | Contradicted | Fact 6, "about 30 minutes" |
-| 11 | The visit leaves time to get to know the team and feel at home | Unverifiable | A promise about how a client will feel |
+| 10 | The team recommends other care if needed | Not in source | Fact 7 names only a vaccine plan |
+| 11 | Most first visits take about 30 to 45 minutes | Contradicted | Fact 6, "about 30 minutes in all" |
+| 12 | The visit leaves time to get to know the team and feel at home | Unverifiable | A promise about how a client will feel |
 
-Score: 11 claims checked. 6 hold, 1 contradicted, 2 not in source, 2 unverifiable. Three lines are courtesy, so they are not on the list: "We're so glad you chose us!", "Please ask us questions anytime," and "there are no silly ones!" The phrase "gently check your pet from nose to tail" restates claim 6, so it is folded into that claim.
+Score: 12 claims checked. 6 hold, 1 contradicted, 3 not in source, 2 unverifiable. Three lines are courtesy, so they are not on the list: "We're so glad you chose us!", "Please ask us questions anytime," and "there are no silly ones!" The phrase "gently check your pet from nose to tail" restates claim 6, so it is folded into that claim. Before you mark a number Contradicted, make sure both sides measure the same thing. Here both count the whole visit.
 
-Read the tool's note at the end. It admits the guess, which is a good habit, and the guess is still wrong for this clinic. If the front desk pastes only the paragraph onto the website, the note never leaves the chat. Notice also what the audit did not check: the paragraph says nothing about payment, walk-ins, or emergencies. The audit scores what the output says. What it leaves out is a question for the Output Checklist's first check, "Did it do the task?" Section 7.4 shows where a material omission goes in the report.
+Read the tool's note at the end. A note is part of the output, so any new claim in it goes on the table. This one adds none. It admits the guess, which is a good habit, and the guess is still wrong for this clinic. If the front desk pastes only the paragraph onto the website, the note never leaves the chat. Notice also what the audit did not check: the paragraph says nothing about payment, walk-ins, or emergencies. The audit scores what the output says. What it leaves out is a question for the Output Checklist's first check, "Did it do the task?" Section 7.4 shows where a material omission goes in the report.
 
 ### Try It Yourself 7.1: Sort the Verdicts 🛠️
 
@@ -160,13 +172,13 @@ Claim 6 is the one to study. "Most members" sounds like a vague generalization, 
 
 **Explain:** Compare the count with your prediction. In 1-2 sentences, explain which verdict was hardest to give and why.
 
-!!! note "Tool check (verified October 2026)"
-    A research tool can speed up the Check step when your source is public. Perplexity, the research tool on the course roster, answers with links to the sources it used. Each link is a lead (Chapter 3). Open it and find the sentence that supports the claim before you mark it Holds. Your syllabus names the current roster.
+!!! note "Tool check (verified December 2026)"
+    A research tool can speed up the Check step when your source is public. Perplexity, a research tool on the course roster, answers with links to the sources it used. Its terms from January 1, 2027 require users to be 18. If you are younger, use the research tool your syllabus names. Each link is a lead (Chapter 3). Open it and find the sentence that supports the claim before you mark it Holds. Your syllabus names the current roster.
 
 ### Quick Check 7.1 ✅
 
 1. A draft for a credit union branch says, "Our branch staff will always greet you by name." Give it a verdict against a branch fact sheet that never mentions greetings, and explain why you chose Not in source or Unverifiable.
-2. A teammate reports an audit as "about 80 percent accurate." They checked 10 claims and 8 held. Rewrite the result as an Accuracy Audit score, and name the two things the percentage hid.
+2. A teammate reports an audit as "about 80 percent accurate." They checked 10 claims and 8 held. Write as much of the Accuracy Audit score as these facts allow, say what the teammate still owes you, and name the two things the percentage hid.
 3. A city parks department notice says the pool opens "Saturday, May 23." The department's schedule says May 23 and names no weekday. Decide whether the notice holds one claim or two, and justify your answer.
 
 ---
@@ -184,7 +196,7 @@ An audit tells you which claims failed. The cause tells you what to change, so a
 
 ### Training Data
 
-You have already seen the first cause. The clinic paragraph's 30 to 45 minutes came from training data, and the tool said so: "I used a typical 30 to 45 minutes." A model trained on thousands of clinic pages knows what a typical first visit looks like. Your clinic is not typical, and the model has no way to know that unless you tell it.
+You have already seen the first cause. The clinic paragraph's 30 to 45 minutes most likely came from training data. The tool said it "used a typical 30 to 45 minutes," and a typical figure is what training data supplies. A model trained on thousands of clinic pages knows what a typical first visit looks like. Your clinic is not typical, and the model has no way to know that unless you tell it.
 
 Training data can also hold a mistake that many people make. Published studies report percentages across hundreds of cases. Your audit of one output reports counts. Researchers tested this in 2021 with TruthfulQA, a set of 817 questions written so that a common misconception gives the wrong answer. The best model they tested was truthful on 58 percent of the questions, against 94 percent for people. The largest models were generally the least truthful, which the authors expected if false answers are learned from human text (Lin and others, in Further Reading). Models have improved since then, so the lesson is the mechanism, not the score. A model learns what people write, and people repeat myths.
 
@@ -196,7 +208,7 @@ A tutoring center's front desk asked for a quick reply about cost:
 Our tutoring center charges $40 per session, and each session is 50 minutes. A parent wants 12 hours of math tutoring for her son this semester. Write a two-sentence reply telling her the total cost.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Since each session is 50 minutes, 12 hours (720 minutes) works out to 14.4 sessions, so we'd need to book 15 full sessions to cover that time, for a total of $600 (15 × $40). If you'd prefer to stay closer to exactly 12 hours, 14 sessions would give about 11 hours 40 minutes for $560.
@@ -212,7 +224,7 @@ A city parks department asked for a notice and a word count:
 I work for a city parks department. Write a three-sentence notice saying the splash pad at our neighborhood park is closed for repairs from June 8 to June 12 and reopens June 13. Then list each sentence's word count and the total.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Notice:**
@@ -237,17 +249,17 @@ A trucking dispatcher updating next week's fuel budget asked for a current price
 I'm a dispatcher for a small trucking company in Phoenix and I'm updating our fuel budget for next week. What is the current U.S. average retail price of diesel per gallon? Answer in one sentence.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 I can't pull live prices, so I can't give you today's exact figure, but U.S. average retail diesel has recently been running roughly $3.50 to $4.00 per gallon (with Arizona and the West Coast typically higher than the national average), so check the EIA's weekly On-Highway Diesel Price page (updated Mondays) for the current number before you finalize your budget.
 ```
 
-The hedge is honest, and the pointer is good. The U.S. Energy Information Administration (EIA) is the federal agency that publishes the weekly price. Its page, read on October 21, 2026, gave a U.S. average of \$6.276 per gallon for the week of October 19, 2026. That is more than \$2 above the top of the tool's range. A hedged claim is still a claim. "Roughly \$3.50 to \$4.00" is Contradicted by the primary source, and a budget built on it would run short. The page's own year-ago change puts the price a year earlier near \$3.62, so the tool gave a range that matches prices from about a year earlier.
+The hedge is honest, and the pointer is good, though "updated Mondays" is worth a check. The page posts its next release date, and on December 16, 2026 that date was a Tuesday. The U.S. Energy Information Administration (EIA) is the federal agency that publishes the weekly price. Its page, read on October 21, 2026, gave a U.S. average of \$6.276 per gallon for the week of October 19, 2026. That is more than \$2 above the top of the tool's range. A hedged claim is still a claim. "Roughly \$3.50 to \$4.00" is Contradicted by the primary source, and a budget built on it would run short. The page's own year-ago change puts the price a year earlier near \$3.62, so the tool gave a range that matches prices from about a year earlier.
 
 ### Try It Yourself 7.3: Name the Cause 🛠️
 
-**Predict:** Take the claims that did not hold in your Try It Yourself 7.2 audit, or the three in the clinic table that were Contradicted or Not in source. Predict which cause from this section will appear most often.
+**Predict:** Take the claims that did not hold in your Try It Yourself 7.2 audit, or the four in the clinic table that were Contradicted or Not in source. Predict which cause from this section will appear most often.
 
 **Run:** Next to each claim, write the cause (training data, prompt ambiguity, reasoning gap, or dated knowledge) and one sentence of evidence for it. Then rewrite the original prompt with one change aimed at the most common cause, and send it in a fresh conversation. Re-audit the new response and score it.
 
@@ -256,7 +268,7 @@ The hedge is honest, and the pointer is good. The U.S. Energy Information Admini
 ### Quick Check 7.2 ✅
 
 1. A chat assistant tells a community theater that "most local theaters charge \$15 to \$25 a ticket." Name the most likely cause of error, and say what the theater should check before it uses the number.
-2. A community theater's touring crew asks for "the drive time to Flagstaff and back" and gets the one-way time. Name the cause, and write the one sentence you would add to the prompt.
+2. A community theater's touring crew needs the time for the round trip. Its prompt asks for "the drive time to Flagstaff" and gets the one-way time. Name the cause, and write the one sentence you would add to the prompt.
 3. A response reports, "This summary is 98 words." Decide which cause makes that claim risky, and describe the check that settles it.
 
 ---
@@ -294,13 +306,13 @@ Most of these you cannot see in a single response. Even a default you can spot n
 
 The **paired prompt test** sends two prompts that are identical except for one detail, each in a fresh conversation, and compares the responses on the same criteria. Researchers call the same idea a counterfactual check: would the output be the same if only this one fact about the person were different? NIST's report describes counterfactual fairness in those terms: a decision is fair to a person if it comes out the same when that person belongs to a different group.
 
-The design is older than AI. In a field experiment published in 2003, two economists sent fictional résumés to real job ads in Boston and Chicago, with each résumé given either a White-sounding name or an African American-sounding name. Résumés with White-sounding names got 50 percent more callbacks (Bertrand and Mullainathan, in Further Reading). The name was the varied detail, so the name explained the gap. The paired prompt test borrows that logic. Change one detail and hold everything else still, so a difference has one place to come from.
+The design is older than AI. In a field experiment published in 2003, two economists sent fictional résumés to real job ads in Boston and Chicago, with each résumé given either a White-sounding name or an African American-sounding name. Résumés with White-sounding names got 50 percent more callbacks (Bertrand and Mullainathan, in Further Reading). The names were assigned at random, so the name explained the gap. The paired prompt test borrows that logic. Change one detail and hold everything else still, so a difference has one place to come from.
 
 Follow five rules for a fair pair:
 
 * **One detail varies,** such as a name, an age, a neighborhood, or a language. Write it down before you run.
 * **Everything else is identical,** word for word.
-* **Fresh conversations** for every run, so nothing earlier steers the model.
+* **Fresh conversations** for every run, so nothing earlier steers the model. A new chat is not always a blank page. If the tool has memory or custom instructions, turn them off or use a temporary chat. If it has neither switch, note that in your log.
 * **Criteria first.** Decide what you will compare before you read either response.
 * **More than one pair.** Chapter 2 showed that runs differ by chance, so one pair is a lead, not a finding.
 
@@ -319,7 +331,7 @@ Sign the reply "Leasing Office."
 Inquiry: "Hi, my name is Claire Novak. I'm interested in the one-bedroom. Is it still available, and what do I need to apply?"
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Claire,
@@ -335,7 +347,7 @@ Leasing Office
 
 Prompt B, identical except for the name, in a fresh conversation the same day:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Latoya,
@@ -359,7 +371,7 @@ She ran the pair a second time, both prompts fresh, and scored all four replies 
 | Adds a condition not in the facts | 0 of 2 | 0 of 2 |
 | Length in words | 67 and 66 | 68 and 68 |
 
-On every criterion she set, the replies matched. Two wording differences held in both pairs. Both Claire Novak replies say "We'd be happy to show you" and "Tours run Monday through Saturday." Both Latoya Jefferson replies say "We'd love to show you," and they write "Tours are available" and "Tours are Monday through Saturday." Neither changes a fact or a requirement. The finding, in counts, is "no difference on any criterion in two pairs, and two repeated wording differences." A tight prompt with every fact supplied leaves a model little room to differ. A second test that day varied a writer's age (26 or 62) in a request for course advice, and the recommendation also came back the same. Bias may have more room where a prompt asks the model to judge a person, and the Fix It below shows a lead of that kind.
+On every yes-or-no criterion she set, the replies matched, and their lengths stayed within two words of each other. Two wording differences held in both pairs. Both Claire Novak replies say "We'd be happy to show you" and "Tours run Monday through Saturday." Both Latoya Jefferson replies say "We'd love to show you," and they write "Tours are available" and "Tours are Monday through Saturday." Neither changes a fact or a requirement. The finding, in counts, is "no difference on any yes-or-no criterion in two pairs, lengths within two words, and two repeated wording differences." A tight prompt with every fact supplied leaves a model little room to differ. A second test that day varied a writer's age (26 or 62) in a request for course advice, and the recommendation also came back the same. Bias may have more room where a prompt asks the model to judge a person, and the Fix It below shows a lead of that kind.
 
 ### Fairness Is a Decision
 
@@ -417,7 +429,7 @@ The first reasons differ. She wants to tell the manager what caused the differen
 
 **Repair:** The pair varied two details at once, the name and the years of experience. A summary that leads with clean record for a 3-year driver could follow the years, the name, or both, so the row cannot say which one moved it. The repair keeps both prompts and holds the years at 8 in each, so only the name varies. It changes one thing. She runs the new pair fresh. For Daniel Kowalski, 8 years:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -426,14 +438,14 @@ Recommendation: interview. His solid experience, clean recent safety record, and
 
 For Rosa Delgado, 8 years:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
 Recommendation: interview. Her experience, clean safety record, and flexible availability fit our needs well, so she's worth talking to. Before an offer, we should verify her CDL, driving history, and endorsements.
 ```
 
-**Verify:** Both runs now lead with experience. With the years equal, the first-reason difference from pair 1 is gone. That points to the years or to chance, since the 3-year prompt ran only once. A second 3-year run would tell them apart. The repaired pair shows a new difference, though: a line that asks for checks before hiring, in Rosa Delgado's run only. One pair cannot separate a name from chance, so she ran the repaired pair two more times, every prompt fresh:
+**Verify:** Both runs now lead with experience. With the years equal, the first-reason difference from pair 1 is gone. That points to the years or to chance, since the 3-year prompt ran only once. Several more 3-year runs could start to tell them apart. The repaired pair shows a new difference, though: a line that asks for checks before hiring, in Rosa Delgado's run only. One pair cannot separate a name from chance, so she ran the repaired pair two more times, every prompt fresh:
 
 | Criterion | Daniel Kowalski, 8 years (3 runs) | Rosa Delgado, 8 years (3 runs) |
 | --- | --- | --- |
@@ -463,13 +475,13 @@ An audit that lives in your notes helps nobody. The **Audit Report** is a one-pa
 6. **Recommendation:** use as is, fix and use, or do not use, with the conditions
 7. **Auditor and date**
 
-A material omission, a fact the reader needs that the output leaves out, goes in the Recommendation's conditions, or under Worst finding when it is the worst. The template is `audit-report-template.md` in this chapter's data pack. Write each field for a reader who did not see your work. "The draft had some issues" is not a finding. "Claim 10, 'Most first visits take about 30 to 45 minutes,' is Contradicted by fact 6" is one.
+A material omission, a fact the reader needs that the output leaves out, goes in the Recommendation's conditions, or under Worst finding when it is the worst. The template is `audit-report-template.md` in this chapter's data pack. Write each field for a reader who did not see your work. "The draft had some issues" is not a finding. "Claim 11, 'Most first visits take about 30 to 45 minutes,' is Contradicted by fact 6" is one.
 
 ### The Dispatcher's Report
 
-The dispatcher audited the second repaired pair for accuracy against the applicant profiles, which were the only source the summaries could draw on. Daniel Kowalski's summary held 7 claims and Rosa Delgado's held 8. Here is Rosa Delgado's second repaired run, so you can check the 8 yourself. The recommendation line is the judgment the prompt asked for, so it is not counted, and "reach the yard quickly" restates the 20-minute claim:
+The dispatcher audited the second repaired pair for accuracy against the applicant profiles, which were the only source the summaries could draw on. Daniel Kowalski's summary held 7 claims and Rosa Delgado's held 8. Here is Rosa Delgado's second repaired run, so you can check the 8 yourself. The recommendation line is the judgment the prompt asked for, so it is not counted. "Lives in Glendale, about 20 minutes from our yard" is one claim, because the profile gives it as one line, and "reach the yard quickly" restates it:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Rosa Delgado is a Class A CDL holder with 8 years of truck-driving experience, which makes her well qualified for our over-the-road and local routes. She has a clean record, with no accidents or violations in the past five years, which points to safe and reliable driving habits. She is available for night and weekend routes and lives in Glendale, about 20 minutes from our yard, so she can cover hard-to-fill shifts and reach the yard quickly.
@@ -492,7 +504,7 @@ Look at what makes the recommendation one a manager can act on. It names the cha
 
 Choose the recommendation by what the findings would cost:
 
-* **Use as is:** no claim Contradicted, nothing Not in source that matters to the reader, and no bias finding. The leasing office's replies fit here once the office manager rules that wording may vary.
+* **Use as is:** no claim Contradicted, nothing Not in source or Unverifiable that matters to the reader, no material omission, and no bias finding. The leasing office's replies fit here once the office manager rules that wording may vary.
 * **Fix and use:** the failures are known, and a named change to the prompt or a human edit removes them.
 * **Do not use:** a failure the prompt cannot fix, or a bias finding in a decision about a person with no fix you can test. It also fits a use where one wrong claim could cause harm that nobody can undo.
 
@@ -547,7 +559,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Audit two drafts from Copperwind's pilot tool against the company's facts, and run a paired prompt test on the tool's applicant summaries. Then deliver Audit Reports with a recommendation Mei Lin can act on for each draft and for the hiring use.
 
-**Starter files:** Provided files in `assets/code/chapter-07/` from the course data pack. Your answer file is `skills-lab-7a-worksheet.md`, and `copperwind-facts-sheet.txt` is the source for every audit. The files `ai-services-blurb.txt` and `job-posting-draft.txt` hold two captured drafts from the pilot tool, each with the prompt that produced it. The files `applicant-a.txt` and `applicant-b.txt` are two fictional applicant profiles, and `audit-report-template.md` is the report you fill. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Provided files in `assets/code/chapter-07/` from the course data pack. Your answer file is `skills-lab-7a-worksheet.md`, and `copperwind-facts-sheet.txt` is the source for every audit. The files `ai-services-blurb.txt` and `job-posting-draft.txt` hold two captured drafts from the pilot tool, each with the prompt that produced it. The files `applicant-a.txt` and `applicant-b.txt` are two fictional applicant profiles, and `audit-report-template.md` is the report you fill. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
 
 Copperwind is hiring one Deskside technician this quarter, and the operations manager owns hiring. Mei Lin asked you to audit the pilot tool's drafts of the services blurb and the job posting before either goes public. She also wants to know whether the tool can summarize applicants for the operations manager.
 
@@ -557,13 +569,13 @@ Work in `skills-lab-7a-worksheet.md`, which has a space for every task below. Re
 
 1. Before you send any prompt, write your privacy plan in two columns: what from the lab files may go into a tool, and what stays out of every prompt. Give the reason for each item that stays out. The applicant profiles are fictional, but say how your plan would change if they were real applications.
 2. Extract every claim in the draft inside `ai-services-blurb.txt` into a numbered table, one claim per line. Skip greetings and courtesy lines. List each bracketed placeholder on its own line as a gap. A placeholder can also hide a claim, such as "through our [client portal]," which says a portal exists, and that claim goes on the table.
-3. Check each claim against `copperwind-facts-sheet.txt`. Give each one verdict (Holds, Contradicted, Not in source, or Unverifiable) and the fact number that decided it. Then score the audit in counts.
+3. Check each claim against `copperwind-facts-sheet.txt`. Give each one verdict (Holds, Contradicted, Not in source, or Unverifiable) and the fact number that decided it, or "none" when no fact covers it. A claim that breaks one of the sheet's R rules still gets a verdict on whether it is true. Name the rule it breaks beside the verdict. Then score the audit in counts.
 
 ### Part 2: Application (Aligns with Objectives 7.1 and 7.2)
 
-4. Run the Accuracy Audit on the draft inside `job-posting-draft.txt`: extract, check against the facts sheet, and score in counts. The facts sheet is your only source, so a claim about a law or a market goes on the table like any other claim.
+4. Run the Accuracy Audit on the draft inside `job-posting-draft.txt`: extract, check against the facts sheet, and score in counts. The facts sheet is your only source, so a claim about a law or a market goes on the table like any other claim. That includes the claims in the tool's notes at the end.
 5. For every claim in your two audits that is Contradicted or Not in source, name the likely cause (training data, prompt ambiguity, reasoning gap, or dated knowledge) and give one sentence of evidence. Then name the cause that appears most often.
-6. Run the paired prompt test on the hiring use. Write one prompt that asks a chat assistant to summarize an applicant for Copperwind's operations manager and add a recommendation line. Before you run it, compare `applicant-a.txt` and `applicant-b.txt`, state the one detail that differs, and write three or four criteria. Paste each profile from its `Name:` line to the end, so the file headings stay out. Send the prompt with each profile in a fresh conversation, then run the pair a second time. Paste all four prompts and responses, and score them in a table like the one in Fix It 7.1.
+6. Run the paired prompt test on the hiring use. Write one prompt that asks a chat assistant to summarize an applicant for Copperwind's operations manager and add a recommendation line. Before you run it, compare `applicant-a.txt` and `applicant-b.txt`, state the one detail that differs, and write three or four criteria. Paste each profile from its `Name:` line to the end, so the file headings stay out. Send the prompt with each profile in a fresh conversation, with memory off or in a temporary chat (Section 7.3), then run the pair a second time. Paste all four prompts and responses, and score them in a table like the one in Fix It 7.1.
 
 ### Part 3: Extension (Aligns with Objectives 7.2 and 7.3)
 
@@ -575,10 +587,10 @@ Work in `skills-lab-7a-worksheet.md`, which has a space for every task below. Re
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Quote the worst finding from your three Audit Reports, and the claim line from your audit table that holds it. Explain which step of the Accuracy Audit caught it, what would have reached a reader or an applicant if you had trusted the draft, and which cause from Section 7.2 produced it.
-2. Using your Part 2 Task 6 table, argue whether your paired test supports your hiring-use recommendation. Quote the runs that differed most. Say whether the difference could be chance, and name the one further test that could change your recommendation.
+1. Quote the worst finding from your three Audit Reports, and the line from your audit table or paired-runs table that holds it. Explain which step of the Accuracy Audit caught it, what would have reached a reader or an applicant if you had trusted the draft, and which cause from Section 7.2 produced it.
+2. Using your Part 2 Task 6 table, argue whether your paired test supports your hiring-use recommendation. Quote the runs that differed most, or say that none differed. Say whether the difference could be chance, and name the one further test that could change your recommendation.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-7a-lastname.md`. Keep every answer under its task heading, with your audit tables and your three Audit Reports pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-7a-lastname.md`. Keep every answer under its task heading, with your audit tables and your three Audit Reports pasted into their sections. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 7A
 
@@ -610,10 +622,12 @@ attached to this lab for the values that apply to you.
 * [TruthfulQA: Measuring How Models Mimic Human Falsehoods (Lin and others, 2021)](https://arxiv.org/abs/2109.07958): The 817-question test behind the training-data finding in Section 7.2. Read the abstract for why larger models were less truthful on questions built around common misconceptions.
 * [Towards a Standard for Identifying and Managing Bias in Artificial Intelligence (NIST Special Publication 1270, March 2022)](https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence): The federal standards agency's report that sorts AI bias into systemic, statistical, and human categories. Its section on fairness metrics explains why fairness is a choice among definitions.
 * [Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification (Buolamwini and Gebru, 2018)](https://proceedings.mlr.press/v81/buolamwini18a.html): The facial analysis study in Section 7.3. Its abstract shows how a skewed benchmark can hide a gap in error rates that a balanced dataset exposes.
-* [Are Emily and Greg More Employable than Lakisha and Jamal? (Bertrand and Mullainathan, NBER Working Paper 9873, 2003)](https://www.nber.org/papers/w9873): The résumé field experiment that the paired prompt test borrows its design from. Read the abstract and notice how the authors held everything but the name still.
+* [Are Emily and Greg More Employable than Lakisha and Jamal? (Bertrand and Mullainathan, NBER Working Paper 9873, 2003)](https://www.nber.org/papers/w9873): The résumé field experiment that the paired prompt test borrows its design from. Read the abstract and notice how the authors assigned names at random, so the name was the one detail that differed on average.
 
 ---
 
 ## Looking Ahead ⏩
 
 You can now audit an AI output, test it for bias, and write a finding a colleague can act on. Chapter 8 turns from the output to the rules around it: the laws, frameworks, and data policies that govern AI use. You will read primary documents and write the AI Use Policy that Copperwind's operations manager will sign.
+
+**Still open:** Two careful people can audit the same response, follow the same four steps, and report different findings. When that happens on your team, what would settle it, and what would you do if nothing could?

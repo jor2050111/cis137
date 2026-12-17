@@ -21,7 +21,7 @@ card.
 * **What it is for:** first replies to Deskside tickets from the team's written steps
 * **Tier and cost:** (plan, price, and the date you checked)
 * **Data policy:** (two lines, with the date and where you read them)
-* **Access:** (how you sign in, and any age or district rule)
+* **Access:** (how you sign in, and any age, school, or employer rule)
 * **Last tested:** Task 1 (printer-offline first reply), October 21, 2026. Capability 4 of 4 checks in both runs. Accuracy 5 claims checked, 4 hold, 1 not in source, in both runs
 * **Notes:** Generative AI (a large language model) writes the replies. In both runs the reply added a guess that the printer itself is fine before the steps. Read the first line of every reply before you send it.
 

@@ -53,6 +53,8 @@ textbooks/cis137/       # local folder = GitHub repo: cis137
 │   └── settings.json                  # Workspace settings
 ├── book/                              # PUBLISHED textbook (single source of truth)
 │   ├── index.md                       # Site home page
+│   ├── getting-started.md             # Data pack, tools, and the route for a student without a second tool
+│   ├── about-this-book.md             # Author, citation, versions, accessibility, instructor notes
 │   ├── glossary.md                    # Published glossary
 │   ├── fluency-contract.md            # The rigor band, student-facing (transcluded into index.md)
 │   ├── skills-lab-rubric.md               # Universal Skills Lab rubric (synced)
@@ -454,9 +456,10 @@ as the course requires). Students never hand-type datasets. Each
 chapter's files live in `assets/code/chapter-NN/`, and every folder has
 a README data dictionary (contents, types, source, license).
 
-**Loading convention:** students download ONE course data pack zip from
-Canvas, extract it, and save their work at the extracted `cis137`
-root, so every load uses one path pattern:
+**Loading convention:** students download ONE course data pack zip
+(https://jor2050111.github.io/data-packs/cis137-data-pack.zip, linked
+from the Getting Started page and every lab), extract it, and save their
+work at the extracted `cis137` root, so every load uses one path pattern:
 
 ```
 assets/code/chapter-01/[filename]
@@ -515,7 +518,8 @@ derived values may shorten when the name still says what the data is, and
 deliberately broken teaching code may violate the rule. Course-specific naming
 conventions: file names use kebab-case (`support-reply-brief.txt`).
 Prompts in a log are labeled `Prompt 1`, `Prompt 2`, and so on, and
-each response is labeled with the tool and the date it was generated.
+each response is labeled with the tool, the model, and the date it was
+generated ("model not shown" when a tool hides it).
 Fictional people and companies follow the Copperwind canon in
 docs/part-structure.md and never collide with a real company.
 
@@ -634,6 +638,10 @@ chapter instead of retrofitting them. Summary:
 ## Course Conclusion: Where You Go from Here  (final chapter, NO ICON)
 ```
 
+The last paragraph of every chapter is "**Still open:**", one question
+the field has not settled (added 2026-12-16). Each chapter also carries
+one Mermaid diagram. Rules for both: `docs/style-guide.md`.
+
 **Lists:**
 
 - **CRITICAL: Always use asterisks (`* `) for bullet points, NEVER dashes (`- `)**
@@ -742,6 +750,13 @@ to GitHub Pages. One-time repo setup: Settings -> Pages -> Source =
 - Pipe tables, admonitions, and fenced code blocks render natively
 - Math uses `pymdownx.arithmatex` (write LaTeX in `$...$` or `$$...$$`)
 - Brand colors live in `book/stylesheets/colors.css` and `brand.css` (synced)
+
+### PDF and EPUB editions
+
+`python3 tools/build_downloads.py` builds the whole book as one PDF and
+one EPUB in `build/`. Copy both to `docs/cis137/` in the
+jor2050111.github.io repo whenever a version ships. The About page links
+them there.
 
 ### Optional: Google Docs export
 

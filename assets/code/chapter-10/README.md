@@ -13,8 +13,14 @@ these in any text editor and never retype their contents.
 | `comparison-matrix-template.md` | Markdown template for one Comparison Matrix (one task) | Try It Yourself 10.2, 10.3, and 10.4, lab Parts 1-3 |
 | `tool-survey-card-template.md` | Markdown template for one Tool Survey card | Try It Yourself 10.1, lab Parts 1 and 3 |
 | `tool-survey-starter.md` | Markdown Tool Survey with one filled card and three blank ones | Section 10.4, Try It Yourself 10.5, lab Part 3 |
+| `new-hire-laptop-notes.txt` | Plain text, a practice project for a student with none to share | Try It Yourself 10.2, lab Part 3 |
 
 ## File details
+
+**new-hire-laptop-notes.txt** describes a checklist Deskside needs to
+update: how the job works today, the steps as they stand, what is wrong
+with them, and what a good update looks like. It is a practice project
+for a student with none of their own to share.
 
 **skills-lab-10a-worksheet.md** holds a heading and answer slots for
 every task in Parts 1-3, starting with the privacy plan students write

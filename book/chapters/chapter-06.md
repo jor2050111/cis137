@@ -4,7 +4,7 @@ The owner of a small landscaping company, whom you may have met in Chapter 4, as
 
 Chapter 4 named the five parts of a prompt, and Chapter 5 gave you the Prompt Strategy Checklist and the Output Checklist. This chapter turns those tools into a method. You will use artificial intelligence (AI) the way a careful practitioner improves anything: decide what good looks like before the first try, change one thing at a time, and write down what happened. A first draft that misses is normal. A tenth draft you cannot explain is the real problem.
 
-You will write criteria before you run a prompt, then run the refinement loop and keep a Refinement Log. You will learn when a follow-up in the same conversation fits and when a fresh run does. Then you will test one prompt in two tools and decide when a prompt is good enough. You will finish by documenting the result so a colleague can use it. At Copperwind, that last step completes the shared prompt library Mei Lin asked for. Deskside technicians and Priya Sharma's outreach volunteers will both use it, and Priya's newsletter prompt is the card that finishes it.
+You will write criteria before you run a prompt, then run the refinement loop and keep a Refinement Log. You will learn when a follow-up in the same conversation fits and when a fresh run does. Then you will test one prompt in two tools and decide when a prompt is good enough. You will finish by documenting the result so a colleague can use it. At Copperwind, that last step completes the shared prompt library Mei Lin asked for. Deskside technicians will use it, and so will the outreach volunteers of Priya Sharma, who writes for Copperwind's community newsletter. Priya's newsletter prompt is the card that finishes the library.
 
 ## Module Overview 🧭
 
@@ -66,7 +66,7 @@ Her good enough line reads: "All four must-pass criteria pass in a fresh run and
 You are the office manager at a small landscaping company in Mesa, Arizona. Write an email to our residential clients about the switch to our winter watering schedule. Facts: On November 1, we switch every client's irrigation timer to the winter schedule. Your crew will make the change at your regular monthly visit, so you do not need to do anything. Plants that went in during the last 60 days stay on the summer schedule until your crew lead checks them. Questions go to the office at 480-555-0163. Keep it friendly.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Subject:** Your winter watering schedule starts November 1
@@ -97,7 +97,7 @@ She scores it against the sheet, one criterion at a time, with the evidence:
 | 4 | Ready to send | Fail | "[Your Name]" and "[Company Name]" |
 | 5 | Plain words | Pass | No jargon |
 
-Score: 2 of 5, with three must-pass criteria failed. The added reasons may even be true. That is not the test. Nobody at the company said them, and the email goes out under the company's name. Without criterion 2 written down first, those friendly lines would read as polish. The tool also bolded the date and the phone number with Markdown asterisks, which some email programs show as stray symbols.
+Score: 2 of 5, with three must-pass criteria failed. The added reasons may even be true. That is not the test. Nobody at the company said them, and the email goes out under the company's name. Without criterion 2 written down first, those friendly lines would read as polish. The tool also bolded the date, one whole sentence, and (in a cut line) the phone number with Markdown asterisks, which some email programs show as stray symbols.
 
 ### Try It Yourself 6.1: Criteria Before the First Run 🛠️
 
@@ -127,13 +127,28 @@ With criteria in hand, improving a prompt becomes a loop instead of a hunch. The
 6. **Run again:** send the new version and score it.
 7. **Stop when the criteria are met:** the good enough line on your Criteria sheet tells you when.
 
+The loop, as a picture:
+
+```mermaid
+flowchart TD
+    accTitle: The refinement loop
+    accDescr: Write the criteria, run the prompt, and score the output. If every must-pass criterion is met, stop and document the prompt. If not, diagnose the failure, change one thing, and run again.
+    A[Criteria] --> B[Run]
+    B --> C[Score]
+    C --> D{Criteria met?}
+    D -- No --> E[Diagnose]
+    E --> F[Change one thing]
+    F -- Run again --> B
+    D -- Yes --> G[Stop and document it]
+```
+
 Each pass through the loop makes a new **version**: a numbered, saved copy of a prompt that differs from the one before it by a recorded change. The record is a **refinement log**, one row per version. Your Refinement Log (`refinement-log-template.md`) has four fields: version, the one change, score against the criteria, and keep or revert.
 
 ### Two Versions, One Change Each
 
 The landscaping owner diagnoses version 1. The placeholders appeared because the prompt never said who signs the email, so the model left blanks. That is mostly missing context, though a Constraints line could fix it too. Version 2 adds one sentence at the end: `Sign it "The Office Team" and leave no blanks or placeholders to fill in.`
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hello,
@@ -163,7 +178,7 @@ Keep it friendly. Sign it "The Office Team" and leave no blanks or placeholders 
 Use only the facts above, and do not add reasons, benefits, or watering advice of your own.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Subject:** Your Winter Watering Schedule Starts November 1
@@ -192,11 +207,11 @@ The body runs 97 words. Every fact matches the list, the exception survives, and
 | v2 | Added who signs, and no placeholders | 3 of 5 (fails 1 and 2) | Keep: criterion 4 fixed |
 | v3 | Added "use only the facts above," with no reasons or advice | 5 of 5 | Keep |
 
-Each row names one change, so each gain belongs to one edit. Version 3 cut the length from 131 words to 97 without a word limit, which suggests the length came from the added reasons. A log with one change per row lets you see that. Her good enough line also asks for a re-run, so she sent version 3 again in a fresh conversation, and it came back at 88 words with all five criteria met.
+Each row names one change, so each gain belongs to one edit. Version 3 cut the length from 131 words to 97 without a word limit, which suggests the length came from the added reasons. Her good enough line also asks for a re-run, so she sent version 3 again in a fresh conversation, and it came back at 88 words with all five criteria met.
 
 ### Why One Change at a Time
 
-Chapter 2 showed that the same prompt gives different answers from one run to the next. So a version can score better by chance, and a single run is a weak test of a small gain. Two habits protect you. Change one thing per version, so a real gain has one cause. When a gain is small or a score sits right at a limit, run the same version again in a fresh conversation before you mark it keep.
+Chapter 2 showed that the same prompt can give different answers from one run to the next. So a version can score better by chance, and a single run is a weak test of a small gain. Two habits protect you. Change one thing per version, so a real gain has one cause. When a gain is small or a score sits right at a limit, run the same version again in a fresh conversation before you mark it keep.
 
 ### Try It Yourself 6.2: One Change, Logged 🛠️
 
@@ -232,7 +247,7 @@ It ran 51 words with every fact in place, so it failed only the length, since un
 
 **Repair:** The row holds two changes, so the 13 words it saved belong to both and to neither. She cannot tell whether dropping the greeting saved the words or the limit did, so she cannot tell which line to tighten. The repair goes back to version 1 and adds only one of the two lines, "No greeting and no sign-off." It changes one thing. She calls it version 2a and runs it fresh:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Because of the heat forecast, all Saturday games this weekend will start at 7 a.m. instead of 9 a.m. Fields and opponents are unchanged. Please make sure each player brings two full water bottles. If the forecast drops below 100 degrees by Friday at 6 p.m., we'll switch back to the 9 a.m. start and text you again.
@@ -250,7 +265,7 @@ Here is one conversation with a community college's cybersecurity club officer. 
 Shorter: under 60 words. And take out anything I did not give you.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Join our community college's Cybersecurity Club for our first meeting! It's Thursday, September 10, at 3:30 p.m. in Room B-114. No experience needed. At the first meeting, teams will try to crack a practice password list on club laptops. We hope to see you there!
@@ -260,7 +275,7 @@ Join our community college's Cybersecurity Club for our first meeting! It's Thur
 Good. Now make it sound more casual, for a social media post.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Ever wanted to crack some passwords? 🔐 The cybersecurity club's first meeting is Thursday, Sept. 10, at 3:30 p.m. in Room B-114. No experience needed! Teams will take on a practice password list on club laptops. Come hang out and give it a shot!
@@ -272,7 +287,7 @@ Follow-ups are fast, and the model can see exactly what to cut. (Turn 2 still ke
 Write a casual social media post, under 60 words, inviting students to the first meeting of our community college's cybersecurity club. Facts: Thursday, September 10, at 3:30 p.m. in Room B-114. No experience needed. At the first meeting, teams will try to crack a practice password list on club laptops. Use only these facts.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Cybersecurity club kicks off this Thursday, Sept. 10, at 3:30 p.m. in Room B-114! 🔐
@@ -301,7 +316,7 @@ The rule for the library: explore in follow-ups if you like, then fold the winni
 Write a casual social media post, under 60 words, inviting students to the first meeting of our community college's cybersecurity club. Facts: Thursday, September 10, at 3:30 p.m. in Room B-114. No experience needed. At the first meeting, teams will try to crack a practice password list on club laptops. Use only these facts. ____
 ```
 
-Score the result against four criteria: under 60 words, all four facts, no added claim (greetings and invitations are allowed), and a casual tone. Log it as version 3 in a Refinement Log row, with your sentence as the one change.
+Score the result against five criteria: under 60 words, all four facts, no added claim (greetings and invitations are allowed), no emoji, and a casual tone. Log it as version 3 in a Refinement Log row, with your sentence as the one change.
 
 **Explain:** Compare your run with the sample below. In 1-2 sentences, explain whether your sentence did better or worse, and what the next version's one change would be.
 
@@ -311,11 +326,11 @@ Compare your run with the response one chat assistant gave in October 2026, when
 Cybersecurity club's first meeting is Thursday, September 10, at 3:30 p.m. in Room B-114. No experience needed! Teams will try to crack a practice password list on club laptops. Come hang out and give it a shot.
 ```
 
-The emoji and the added claim are gone, and the post runs 37 words. "Come hang out and give it a shot." is an invitation, which the criteria allow, even though the gap sentence asked for no line beyond the facts. The criteria, not the prompt, decide the score. That closer and "No experience needed!" keep the tone casual, so this run scores 4 of 4. It is one run, so a re-run decides whether the tone holds. A tighter constraint can cost another quality, and the log is where you would see the trade.
+The emoji and the added claim are gone, and the post runs 37 words. "Come hang out and give it a shot." is an invitation, which the criteria allow, even though the gap sentence asked for no line beyond the facts. The criteria, not the prompt, decide the score. That closer and "No experience needed!" keep the tone casual, and no emoji remains, so this run scores 5 of 5. It is one run, so a re-run decides whether the tone holds. A tighter constraint can cost another quality, and the log is where you would see the trade.
 
 ### Quick Check 6.2 ✅
 
-1. A log row reads "v4 | changed the role and cut the example | 4 of 5 | keep." Analyze what the row can and cannot tell a teammate, then rewrite it as two rows.
+1. A log row reads "v4 | changed the role and cut the example | 4 of 5 | keep." Analyze what the row can and cannot tell a teammate. Then write the two rows a teammate would need to run instead, with each score marked "pending" until it is run.
 2. You are polishing a one-time thank-you note to a mentor. Decide whether to refine with follow-ups or with fresh runs, and justify your choice in two sentences.
 3. A new version scored one criterion higher than the last, in a single run, and its word count sits one word under the limit. Decide what you do before you mark it keep, and explain why.
 
@@ -323,7 +338,7 @@ The emoji and the added claim are gone, and the post runs 37 words. "Come hang o
 
 ## 6.3 One Prompt, Two Tools
 
-A prompt card records its last run with the tool and the date, because a prompt that works in one tool can behave differently in another. A team rarely uses one tool. A technician may run a card in whichever chat assistant is open, so the card should say what to expect. Researchers have measured how fragile this can be. One 2023 study found that small formatting changes to a prompt moved one model's accuracy by up to 76 points on few-shot tasks. How well a format worked for one model said little about how it would work for another (Sclar and others, in Further Reading).
+A prompt card records its last run with the tool, the model, and the date, because a prompt that works in one tool can behave differently in another. A technician may run a card in whichever chat assistant is open, so the card should say what to expect. Researchers have measured how fragile this can be. One 2023 study found that small formatting changes to a prompt moved one model's accuracy by up to 76 points on few-shot tasks. How well a format worked for one model said little about how it would work for another (Sclar and others, in Further Reading).
 
 ### A Fair Comparison
 
@@ -331,7 +346,7 @@ A comparison is fair only when the prompt is the one thing that stays the same. 
 
 * **Same prompt,** word for word. Rewording it "to suit" a tool means you are testing two prompts.
 * **Same input,** pasted the same way.
-* **Fresh conversations** in both tools, so nothing earlier steers either one.
+* **Fresh conversations** in both tools, so nothing earlier steers either one. Memory or custom instructions can still carry facts into a new chat, so turn them off or use a temporary chat, and note it if the tool has neither.
 * **Same day,** because tools change without notice.
 * **Same criteria,** scored the same way, and a second run of each when a result is close.
 
@@ -345,7 +360,7 @@ Here is a Deskside card from `prompt-library-v2-starter.md`, the VPN connection 
 You are a Deskside support technician at a managed IT services company. The reader is an office worker at a client company, not a technical person. Write a reply to the ticket below that walks them through our first checks for a VPN connection failure. Use only these checks, in this order: 1. Open any website to confirm the internet works without the VPN. 2. Quit the VPN app completely, open it again, and sign in. 3. If it still fails, reply to this email with the exact words of the error message. Ticket: "The VPN won't connect from home. It just spins and then says something failed. I need the shared drive today." Format: under 100 words, plain text, a one-line greeting, the three checks as numbered steps, and a sign-off from "Deskside Support." Do not add any other troubleshooting steps, and do not promise when it will be fixed.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi, sorry the VPN is giving you trouble. Let's try these in order:
@@ -360,7 +375,7 @@ Deskside Support
 
 Tool B, a second model, same prompt, same day:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi there,
@@ -415,15 +430,15 @@ Stop the loop when one of these is true:
 * **The criteria are met** in a fresh run and in a re-run. That is the normal finish.
 * **Two versions in a row gained nothing.** The prompt may be as good as this tool gets on this job.
 * **The remaining fix is faster by hand.** The landscaping version 3 closes with "Thank you for being a valued client!" If the owner dislikes the line, deleting it takes three seconds. Version 4 would take ten minutes.
-* **Prompting cannot fix the failure.** The facts are missing, or the job needs a decision a person must make. Say so and stop, which is the fifth habit in the fluency contract: know when to say no. "Perfect" is not on the list, because perfect has no criteria.
+* **Prompting cannot fix the failure.** The facts are missing, or the job needs a decision a person must make. Say so and stop, which is the fifth habit in the [fluency contract](../fluency-contract.md): know when to say no. "Perfect" is not on the list, because perfect has no criteria.
 
 ### From Prompt to Template
 
-A prompt you reuse has two kinds of text: the parts that stay fixed and the parts that change each time. Turn the changing parts into slots, written in braces. The VPN card's ticket became `{ticket text}`. A newsletter prompt might take `{topic}` and `{facts for this issue}`. The fixed text is what you refined and logged. The slots tell a colleague exactly what to fill in. If they edit outside the slots, they are running a new version, and it deserves its own log row.
+A prompt you reuse has two kinds of text: the parts that stay fixed and the parts that change each time. Turn the changing parts into slots, written in braces so they never look like the `[Role]` labels. (Chapters 4 and 5 used square brackets.) The VPN card's ticket became `{ticket text}`. A newsletter prompt might take `{topic}` and `{facts for this issue}`. The fixed text is what you refined and logged. The slots tell a colleague exactly what to fill in. If they edit outside the slots, they are running a new version, and it deserves its own log row.
 
 ### What Library v3 Holds
 
-Mei Lin's ask was a library the Deskside team can share, so a technician's good prompt does not live only in that technician's chat history. Priya's outreach volunteers will run cards from it too, so v3 is Copperwind's shared prompt library, with two kinds of user. A card alone is not enough for either group. Prompt library v3 holds three things:
+Deskside technicians and Priya's outreach volunteers will both run cards from it, so v3 is Copperwind's shared prompt library, with two kinds of user. A card alone is not enough for either group. Prompt library v3 holds three things:
 
 * **The cards,** each with its Strategies used line filled
 * **A Refinement Log for each card** you refined, so a colleague can see what was tried and why
@@ -433,7 +448,7 @@ The template `library-readme-template.md` gives you those sections. The hard par
 
 ### The Cold-Read Test
 
-How do you find what a stranger would not understand? Ask a fresh conversation to read the card cold, as a new teammate would. Here is that test run on the shared mailbox card, pasted exactly as it ships in `prompt-library-v2-starter.md`, without the sample output below it. Send the prompt without the [Step] lines:
+How do you find what a stranger would not understand? Ask a fresh conversation to read the card cold, as a new teammate would. Here is that test run on the shared mailbox card, pasted as it shipped in `prompt-library-v2-starter.md` in October, without the sample output below it. Send the prompt without the [Step] lines:
 
 ````text
 [Step 1: name the reader and the condition they work under]
@@ -463,11 +478,11 @@ Card:
     * clarifying questions first
     * examples (few-shot)
     * negative constraints and guardrails
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 13 in the textbook author's capture log, not in the data pack)
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 13 in the textbook author's capture log, not in the data pack)
 * Notes (what to watch, what it gets wrong): The last run copied the example reply word for word. That fits a ticket that is missing both facts. When the ticket names a mailbox, check that the reply does not still ask which mailbox.
 ````
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. What goes in the `{ticket text}` slot: the requester's message only, or also the ticket's subject, requester name, notes, and prior replies? (Approval or mailbox details may sit outside the message body.)
@@ -477,7 +492,9 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 6. After running it, who sends the reply, and what must be checked first? (Edit the draft, confirm the mailbox exists, check the requester's identity and client, then send or log it in the ticket.)
 ```
 
-Sort each question by where its answer belongs. Questions 1 and 2 are card fixes: say what goes in the slot, and say what counts as written approval. Question 2 is the sharpest, because a requester who writes "my manager said OK" could slip past the rule. Questions 5 and 6 are README fixes. Which tool to use and who checks and sends a reply apply to every card, so they belong on the library's first page. (The two cut questions ask what to do when an approval looks unverifiable, and what a reply should say when only one fact is missing. Both are card fixes.)
+Sort each question by where its answer belongs. Questions 1 and 2 are card fixes: say what goes in the slot, and say what counts as written approval. Question 2 is the sharpest. The card never says what counts as approval in writing, so a technician could take "my manager said OK" as enough. Questions 5 and 6 are README fixes. Which tool to use and who checks and sends a reply apply to every card, so they belong on the library's first page. (The cut questions ask what to do when an approval looks unverifiable, a card fix, and what to say when only one fact is missing, which the card already answers. Reject a question the card answers.)
+
+The cold read also missed a real error. The card labeled a strategy "clarifying questions first," but the prompt never pauses for your answers, so strategy 8 does not fit. The starter now lists specificity and context. A cold read finds a newcomer's questions, not a card's mistakes.
 
 Treat the list as leads, the way Chapter 3 treated a chat assistant's research. The model predicted questions a newcomer might ask. A real colleague who tries the card is the better test, and the cold read gets you to that test with fewer gaps.
 
@@ -533,37 +550,37 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Refine Priya Sharma's newsletter prompt against written criteria across at least three logged versions, and compare the final version in two tools. Then deliver prompt library v3, Copperwind's shared prompt library, with a README that Mei Lin's Deskside technicians and Priya's outreach volunteers can follow.
 
-**Starter files:** Provided files in `assets/code/chapter-06/` from the course data pack: `skills-lab-6a-worksheet.md` (your answer file) and `priya-newsletter-brief-2.txt` (Priya's request). The sheets you fill are `criteria-sheet-template.md`, `refinement-log-template.md`, and `two-tool-comparison-sheet.md`. The formats are `prompt-card-template.md` and `library-readme-template.md`, and `prompt-library-v2-starter.md` holds three finished Deskside cards. Use your own library if you built one in Chapter 5, or the starter. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Provided files in `assets/code/chapter-06/` from the course data pack: `skills-lab-6a-worksheet.md` (your answer file) and `priya-newsletter-brief-2.txt` (Priya's request). The sheets you fill are `criteria-sheet-template.md`, `refinement-log-template.md`, and `two-tool-comparison-sheet.md`. The formats are `prompt-card-template.md` and `library-readme-template.md`, and `prompt-library-v2-starter.md` holds three finished Deskside cards. Use your own library if you built one in Chapter 5, or the starter. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file. For every fresh conversation, turn off memory or use a temporary chat, and note it if your tool has neither.
 
 ### Part 1: Foundation (Aligns with Objective 6.1)
 
 Work in `skills-lab-6a-worksheet.md`, which has a space for every task below. Read `priya-newsletter-brief-2.txt` in full before you write anything.
 
 1. Before you send any prompt, write your privacy plan in two columns: what from the brief may go into a tool, and what stays out of every prompt. Give the reason for each item that stays out.
-2. Fill `criteria-sheet-template.md` for Priya's item before your first run. Write four to six criteria from the brief, each with how you will check it, and mark the must-pass ones. Include at least one accuracy criterion (every fact and number traces to the brief) and one for the caveat Priya says must survive. Then write your good enough line.
-3. Write version 1 using the five parts of a prompt, labeled in brackets. Send it in a fresh conversation, and paste the prompt and the response with the tool and the date. Score every criterion with evidence (a quote or a count), and log the result as v1 in `refinement-log-template.md`.
+2. Fill `criteria-sheet-template.md` for Priya's item before your first run. Write four to six criteria from the brief, each with how you will check it, and mark the must-pass ones. Include at least one accuracy criterion (every fact and number traces to the brief) and one for the caveat Priya says must survive. Include one more that checks both facts Priya insists on, with her promise word for word. Then write your good enough line.
+3. Write version 1 using the five parts of a prompt, labeled in brackets. Send it in a fresh conversation, and paste the prompt and the response with the tool, the model, and the date. Score every criterion with evidence (a quote or a count), and log the result as v1 in `refinement-log-template.md`.
 
 ### Part 2: Application (Aligns with Objectives 6.1 and 6.2)
 
-4. Run the refinement loop for at least two more versions, each in a fresh conversation, each changing one thing. For each version, write the diagnosis first: the criterion that failed and the strategy from the Prompt Strategy Checklist you chose. Then paste the prompt and the response, score every criterion, and fill the log row with keep or revert.
+4. Run the refinement loop for at least two more versions, each in a fresh conversation, each changing one thing. For each version, write the diagnosis first: the criterion that failed and the strategy from the Prompt Strategy Checklist you chose. If version 1 passes every criterion, re-run it first. If it passes again, aim each version at a weak spot you can name, such as a word count near a limit. Then paste the prompt and the response, score every criterion, and fill the log row with keep or revert. A version that gains nothing is still an honest row.
 5. In the conversation of your best version so far, send one follow-up (narrow, expand, correct, or restyle). Paste the follow-up and the response, and name the move. Decide whether its gain belongs in the prompt. If it does, fold it in as your next version, run that version fresh, and log it. If it does not, explain why in one sentence.
-6. Re-run your best version in a fresh conversation and score it. State whether it met your good enough line both times. If it did not, run and log another version. Also re-run the version with your biggest gain if it is not your best version. Then write the final item for Priya from your best output, list every word you changed by hand, and give the final word count.
+6. Re-run your best version in a fresh conversation and score it. State whether it met your good enough line both times. If it did not, run and log another version. Then re-run the version just before your biggest gain, and the biggest-gain version too if it is not your best version, so each side of that change has two runs. Then write the final item for Priya from your best output, list every word you changed by hand, and give the final word count.
 
 ### Part 3: Extension (Aligns with Objectives 6.2 and 6.3)
 
-7. Run your final version in a second tool from your roster, with the same input on the same day, and fill `two-tool-comparison-sheet.md`. State which tool goes on the newsletter card's Last run line and what its Notes must warn a volunteer about.
-8. Write the newsletter card in the `prompt-card-template.md` format from your final version. Replace the parts that change each month with slots in braces, and fill Strategies used with names from the Prompt Strategy Checklist.
-9. Assemble prompt library v3: the three cards from `prompt-library-v2-starter.md` (or your own v2 cards), your newsletter card, and your Refinement Log. Fill `library-readme-template.md` so a Deskside technician or an outreach volunteer who never saw your work could pick a card, run it, check it, and propose a change. Run the cold-read test from Section 6.4 on your README, with "library README" in place of "prompt card" and "use the library" in place of "run the prompt". Paste the prompt and the response, and make at least one fix it found.
+7. Run your final version in a second tool from your roster, with the same input on the same day, and fill `two-tool-comparison-sheet.md`. State which tool goes on the newsletter card's Last run line and what its Notes must warn a volunteer about. If a second tool is not open to you, follow [If a Tool Is Not Open to You](../getting-started.md#if-a-tool-is-not-open-to-you).
+8. Write the newsletter card in the `prompt-card-template.md` format from your final version. Replace the parts that change each month with slots in braces, and fill Strategies used with names from the Prompt Strategy Checklist. Then run the card once with its slots filled for a made-up next issue, paste the prompt and the response, and check that no December detail survives.
+9. Assemble prompt library v3: the three cards from `prompt-library-v2-starter.md` or your own v2 cards (your marketing cards included, if you made them), your newsletter card, and your Refinement Log. Fill `library-readme-template.md` so a Deskside technician or an outreach volunteer who never saw your work could pick a card, run it, check it, and propose a change. Run the cold-read test from Section 6.4 on your README, with "library README" in place of "prompt card" and "use the library" in place of "run the prompt". Also change the reader to "a new Deskside technician or outreach volunteer" and "the card" to "the README". Paste the prompt and the response, and make at least one fix it found.
 10. Write a note to Mei Lin (100 to 150 words). Say what "good enough" meant for the newsletter prompt, which version you stopped at and why, and the log evidence behind that choice. Then name the card in the library her team should re-run first, and why.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Find the version in your Refinement Log with the biggest gain. Quote its row and the row before it from your log. Explain how you know that the one change caused the gain and not chance, using your Part 2 Task 6 re-run, and name any criterion the change made worse.
+1. Find the version in your Refinement Log with the biggest gain. Quote its row and the row before it from your log. Using your Part 2 Task 6 re-runs of both versions, judge how strongly they show that the change, not chance, caused the gain. A tie or an unclear result is an honest answer. Name any criterion the change made worse. If no version gained, use the change you expected to help most.
 2. Using your Two-Tool Comparison sheet and your last two log rows, argue whether the newsletter card is good enough to publish in the library. Name the criterion that decided it, and the one result in a future run that would send you back into the loop.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-6a-lastname.md`. Keep every answer under its task heading, with your filled sheets, your card, and your library v3 pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Keep a copy of your library v3 for yourself. It is a working tool you can keep using.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-6a-lastname.md`. Keep every answer under its task heading, with your filled sheets, your card, and your library v3 pasted into their sections. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Keep a copy of your library v3 for yourself. It is a working tool you can keep using.
 
 ### Rubric: Skills Lab 6A
 
@@ -602,3 +619,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now refine a prompt against written criteria, log every version, and hand a colleague a library they can trust. Part III turns the same discipline on AI output itself. Chapter 7 asks you to audit responses for accuracy and bias with a repeatable method, and your criteria and logs come with you.
+
+**Still open:** You fitted each prompt to a model as it was this month. When the model changes, nobody sends you a list of the cards that broke. Who on a team should have the job of finding out, and how often?

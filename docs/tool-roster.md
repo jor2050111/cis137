@@ -35,17 +35,21 @@ it is quoted in a chapter.
   Center (ai.maricopa.edu).
 * MCLI publishes faculty guidance on generative AI and academic
   misconduct.
-* Age rules from secondary guides: ChatGPT 13+ with guardian
-  permission under 18 (plus a teen mode), Gemini 13+ on a personal
-  account, Copilot 13+, Claude 18+ with no consent route, Perplexity
-  13+ with a parent accepting the terms. Verify against each vendor's
-  current terms.
+* Age rules, read on each vendor's page on 2026-12-16: ChatGPT 13+,
+  with a parent or guardian's permission under 18 (Terms of Use,
+  effective January 1, 2026). Gemini 13+ on a personal or school
+  account and 18+ on a work account ("What you need to sign in to
+  Gemini Apps"). Microsoft Copilot Chat on a school account 13+
+  (Microsoft Learn, "Manage Copilot Chat"). Personal Copilot app 13+
+  (search result only, not opened). Claude 18+ with no consent route
+  (Consumer Terms, effective October 8, 2025). Perplexity 18+ from
+  January 1, 2027 (Terms of Service effective that date).
 
 ## Proposed core set (students create accounts on at least two)
 
 | Tool | Vendor | Why it is on the list | Verify before the first offering |
 | ---- | ------ | --------------------- | -------------------------------- |
-| Microsoft 365 Copilot (through the student's MEID) | Microsoft | If the district fact holds, every enrolled student already has it, with district data protections and no personal account to create. It is also the AI most students will find inside Windows and Office at work. | The help.maricopa.edu claim, what the district license includes, which "Copilot" the callout means |
+| Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat, through the student's MEID) | Microsoft | If the district fact holds, every enrolled student already has it, with district data protections and no personal account to create. It is also the AI most students will find inside Windows and Office at work. | The help.maricopa.edu claim, what the district license includes, which "Copilot" the callout means |
 | ChatGPT | OpenAI | The most widely used chat assistant, so students will meet it at work. Free tier. A personal account. | Free-tier limits, minimum age and consent rule, data-training opt-out location |
 | Gemini | Google | Students already hold Maricopa Google accounts, and the district may enable it for students later. Until then a personal Google account. Free tier. | Whether District ITS has enabled Gemini for student accounts, the age rule for personal accounts |
 
@@ -59,7 +63,7 @@ can still complete every lab.
 | Tool | Vendor | Role in the book |
 | ---- | ------ | ---------------- |
 | Claude | Anthropic | A fourth chat assistant for the comparison labs (18+ per the reported terms, so never required) |
-| Perplexity | Perplexity AI | A research tool that cites sources, used in Chapter 3 (research) and Chapter 7 (accuracy audits) |
+| Perplexity | Perplexity AI | A research tool that cites sources, used in Chapter 3 (research) and Chapter 7 (accuracy audits). 18+ under its terms from January 1, 2027, so never required |
 | Gemini Notebook (formerly NotebookLM; the plans page redirected to the new name on 2026-10-22) | Google | A source-grounded research tool: students load their own documents and ask questions of them (faculty-only in the district as reported, so a personal account until that changes). Its plans page says individual data is not used for training unless the user shares feedback (read 2026-10-22) |
 | One image generator | Microsoft Designer, Adobe Firefly, or the image feature inside a core assistant | Chapter 3 (creative applications) and Chapter 11 (a flyer image). Pick one with a free tier and a clear training-data policy |
 

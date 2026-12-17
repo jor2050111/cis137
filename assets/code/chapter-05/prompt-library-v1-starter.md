@@ -4,12 +4,20 @@ Three finished prompt cards for Copperwind's Deskside team, in the
 standard prompt card format. Use these if you did not build your own
 library in Chapter 4. If you did, you may use yours instead.
 
-Each card's Prompt has a slot for the input. Paste the ticket or
-request into the slot before you send it. Every sample output below is
+Each card's Prompt has a slot for the input. Before you paste a
+ticket or request into the slot, replace its names, usernames, phone
+numbers, and account numbers. They never go into the tool. If the
+finished reply needs a real name, add it by hand after the run. The
+example inputs below kept their names only because the people are
+fictional. Replace them when you run a card, to keep the habit. Every sample output below is
 a real capture: the card's prompt with its example input in the slot,
 sent once in a fresh conversation on the textbook author's test setup
 (not a roster product). The tool and date are in the author's capture
 log, which is not in the data pack.
+
+The process facts in the cards are fictional Copperwind procedures.
+Chapter 6's `prompt-library-v2-starter.md` follows the same procedures,
+rewords the cards, and replaces Card 3.
 
 This is library v1, so the Strategies used field is still empty.
 Chapter 5 fills it.
@@ -23,34 +31,36 @@ Chapter 5 fills it.
     ```text
     [Role] You are a Deskside support technician at Copperwind IT Services, a managed IT services company in Phoenix.
     [Task] Write a reply to the client ticket below about a password reset.
-    [Context] Copperwind resets a client's password only after the person calls the Deskside line at 602-555-0149 and confirms who they are. Ticket: [paste the ticket here]
+    [Context] Before any password reset, Copperwind verifies identity by calling the person back at the phone number we have on file. Then we send a temporary password that must be changed at the first sign-in. Ticket: [paste the ticket here]
     [Format] A short email reply, under 100 words, with a greeting and a sign-off from the Deskside team.
     [Constraints] Never ask for a password or include one in the reply.
     ```
 
-* Example input: I'm locked out of my email after too many tries. Can you reset my password and send me the new one? - Marcus, front desk at a client law office
+* Example input: I'm locked out of my email after too many tries. Can you reset my password and send me the new one? - front desk at a client law office
 * Good output looks like (two or three criteria):
 
-    * Routes the reset to a phone call on the Deskside line, where the person confirms who they are
+    * Says Deskside will call back at the number on file to confirm who the person is, before any reset
     * Never asks for a password and never includes one
     * Under 100 words, with a greeting and a sign-off from the Deskside team
 
 * Strategies used (Chapter 5):
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026. Tool and date in the author's capture log, which is not in the data pack
-* Notes (what to watch, what it gets wrong): The October run added a subject line the Format part did not ask for, and it promised to get the client back in "right away." Delete the subject line if your ticket system adds its own, and strike any promise of a time. Check the phone number in every run.
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), December 16, 2026. Tool and date in the author's capture log, which is not in the data pack
+* Notes (what to watch, what it gets wrong): The December run added a subject line the Format part did not ask for, and a line asking the person to keep their phone nearby. Delete the subject line if your ticket system adds its own. Check every added line against the process, and strike any promise of a time.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, December 2026). Your output may differ:
 
 ```text
 Subject: Re: Locked out of email
 
-Hi Marcus,
+Hello,
 
-Sorry about the lockout. For security, we can only reset a password after we verify your identity by phone. Please call our Deskside line at 602-555-0149, and we'll confirm who you are and get you back into your email right away.
+Sorry about the lockout. We can reset this for you. First, we'll call you back at the phone number we have on file to verify your identity. Please keep your phone nearby.
 
-For your protection, we'll never ask you to send a password by email, and we won't email one to you.
+Once you're verified, we'll send a temporary password, which you'll be asked to change the first time you sign in.
 
-Thanks,
+For your security, please don't send us your password by email or in the ticket.
+
+Thank you,
 The Deskside Team
 Copperwind IT Services
 ```
@@ -77,10 +87,10 @@ Copperwind IT Services
     * Tells the client nothing about changing home router settings
 
 * Strategies used (Chapter 5):
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026. Tool and date in the author's capture log, which is not in the data pack
-* Notes (what to watch, what it gets wrong): The October run added bold step titles and a line saying "we'll dig in further." Its update check also told the client to restart the computer, which the Context part never mentions. Read the checks against what the client's setup allows.
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026. Tool and date in the author's capture log, which is not in the data pack
+* Notes (what to watch, what it gets wrong): The October run added bold step titles and a line saying "we'll dig in further." Its update check also told the client to restart the computer, which the Context part never mentions. The checks are the model's, not the team's. Deskside's own first checks for a VPN failure are: (1) open any website to confirm the internet works without the VPN, (2) quit the VPN app completely, open it again, and sign in, (3) if it still fails, reply with the exact words of the error message. This card does not supply them yet. The VPN card in Chapter 6's v2 starter is grounded in them.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Keisha,
@@ -121,10 +131,10 @@ Deskside Support, Copperwind IT Services
     * Keeps the start date and the person's role from the request
 
 * Strategies used (Chapter 5):
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026. Tool and date in the author's capture log, which is not in the data pack
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026. Tool and date in the author's capture log, which is not in the data pack
 * Notes (what to watch, what it gets wrong): The October run added items the request did not ask for, such as imaging the laptop, joining it to the client's network with standard security settings, and delivering it, and it put software tests under Hardware. Strike any item the client did not ask for before the technician starts.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **New-Hire Setup Checklist: Jordan Reyes (Part-Time Receptionist)**

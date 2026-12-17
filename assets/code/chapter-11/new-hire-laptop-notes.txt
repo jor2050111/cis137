@@ -1,0 +1,65 @@
+New-Hire Laptop Checklist: Notes for the Update
+================================================
+
+From: Technician D, Deskside
+For: anyone who wants a practice project
+
+Deskside follows this checklist when a client hires someone who needs
+a laptop. It is out of date, and I am updating it this week. Use these
+notes as your project when you have none of your own to share.
+Everything here is fictional. There are no client names, account
+numbers, or passwords in this file.
+
+
+How the job works today
+-----------------------
+
+  * One technician sets up one laptop, usually the day before the new
+    person starts.
+  * Updating the checklist by hand will take me about 60 minutes. That
+    is the no-AI option.
+  * A second technician reads it before anyone uses it. That takes
+    about 10 minutes.
+
+
+The checklist as it stands
+--------------------------
+
+  1. Read the new-hire request. Note the start date and the access the
+     manager approved.
+  2. Turn on the laptop, install every waiting update, and restart.
+  3. Create the person's account.
+  4. Install the VPN app and test the connection.
+  5. Add the office printer and print a test page.
+  6. Send a test email.
+  7. Open the shared drive and save a test file.
+  8. Leave the laptop on the person's desk with the first password on
+     a sticky note.
+
+
+What is wrong with it
+---------------------
+
+  * Step 4 means the old VPN app. Network Ops moves clients to a new
+    one next month.
+  * Step 8 has to go. A password never sits on paper.
+  * Two-step sign-in is missing. Every new account needs it.
+  * No step says to give only the access the manager approved.
+  * Nobody checks the finished laptop before the person starts.
+
+
+What a good update looks like
+-----------------------------
+
+  * One action per line, in an order a new technician can follow alone.
+  * Every step ends with something the technician can see pass or fail.
+  * It fits on one printed page.
+  * It adds no step that these notes do not support.
+
+
+What I still do not know
+------------------------
+
+  * Does the new VPN app need the new person there the first time it
+    opens?
+  * Who tells the client's manager that the laptop is ready?

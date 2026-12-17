@@ -55,9 +55,11 @@ The privacy rule
 The same artifacts as the Copperwind option
 -------------------------------------------
 
-  * A Requirements Sheet, written before you name a tool.
+  * A Requirements Sheet for the project's job, written before you
+    name a tool.
   * A Tool Survey card for each tool you consider.
   * At least two Work Orders, each with its runs and a scored result.
+  * The finished deliverable, after your edits and checks.
   * A Verification Trail with its README.
   * A Presentation outline, and the presentation itself in the format
     your instructor sets, given to your stakeholder or to someone

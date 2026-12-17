@@ -5,6 +5,13 @@ course author in the prompt card format. Each card already has its
 Strategies used line, which is what makes this library v2. Use your own
 library if you built one in Chapter 5, or start from these cards.
 
+These cards build on the Chapter 5 v1 starter and follow the same
+Copperwind procedures, though their wording differs. Two changes matter
+most. The VPN card is now grounded
+in Deskside's first three checks, and a shared mailbox card, which
+Section 6.4's cold-read test uses, takes the place of the new-hire
+checklist card.
+
 How to read a card:
 
 * The bracket labels in the Prompt field mark the five parts of a
@@ -13,8 +20,13 @@ How to read a card:
   the second holds the grounded checks. Its Format part begins with the
   word "Format:", which the last run sent as written.
 * `{ticket text}` is a slot. Replace it with the ticket, including its
-  quotation marks, after you remove any names, usernames, or account
-  details.
+  quotation marks, after you replace any names, usernames, phone
+  numbers, or account details. They never go into the tool. If the
+  finished reply needs a real name, add it by hand after the run.
+* Card 3 shipped in October with "clarifying questions first" as its
+  first strategy. That label was wrong. Strategy 8 asks the model to
+  question you before it writes, and this prompt drafts a reply to the
+  client instead. The label now reads specificity and context.
 * Last run names the date of a real run with the card's example input.
   The output of that run sits under each card. The tool and the full
   record are in the textbook author's capture log, which is not in the
@@ -44,10 +56,10 @@ How to read a card:
     * specificity and context
     * output structure
     * negative constraints and guardrails
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 11 in the textbook author's capture log, not in the data pack)
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 11 in the textbook author's capture log, not in the data pack)
 * Notes (what to watch, what it gets wrong): The last run added an apology for the lockout and a line asking the person to keep their phone nearby and answer calls from us. Those lines are harmless, but check every added line against the process. Watch for a promised time, such as "within the hour," when a ticket mentions a deadline.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hello,
@@ -84,10 +96,10 @@ Deskside Support
     * grounding (supply the source, answer only from it)
     * persona and audience framing
     * output structure
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 12 in the textbook author's capture log, not in the data pack)
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 12 in the textbook author's capture log, not in the data pack)
 * Notes (what to watch, what it gets wrong): The last run added an apology to the greeting and an example website to check 1. Both are harmless, but they are additions, so read check 1 before you send.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi, sorry the VPN is giving you trouble. Let's try these in order:
@@ -118,13 +130,13 @@ Deskside Support
     * promises no time
     * signed "Deskside Support."
 * Strategies used (Chapter 5):
-    * clarifying questions first
-    * examples (few-shot)
+    * specificity and context (the approval rule and the two facts to check)
+    * examples (few-shot), with one example here
     * negative constraints and guardrails
-* Last run (tool, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 13 in the textbook author's capture log, not in the data pack)
+* Last run (tool, model, date): the textbook author's test setup (not a roster product), October 21, 2026 (Prompt 13 in the textbook author's capture log, not in the data pack)
 * Notes (what to watch, what it gets wrong): The last run copied the example reply word for word. That fits a ticket that is missing both facts. When the ticket names a mailbox, check that the reply does not still ask which mailbox.
 
-Sample output from the last run (captured from a chat assistant, October 2026). Your output will differ:
+Sample output from the last run (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Thanks for your request. Which shared mailbox do you need, for example billing@ or frontdesk@? Also, please ask your manager to reply to this email to approve the access.

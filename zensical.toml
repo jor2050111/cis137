@@ -37,6 +37,7 @@ extra_javascript = ["javascripts/a11y.js"]
 # missing file.
 nav = [
   { "Home" = "index.md" },
+  { "Getting Started" = "getting-started.md" },
   { "The Fluency Contract" = "fluency-contract.md" },
   { "Part I: Foundations of AI and Generative Tools" = [
     { "Chapter 1: What Artificial Intelligence Is" = "chapters/chapter-01.md" },
@@ -60,6 +61,7 @@ nav = [
   ] },
   { "Glossary" = "glossary.md" },
   { "Skills Lab Rubric" = "skills-lab-rubric.md" },
+  { "About This Book" = "about-this-book.md" },
 ]
 
 # ----------------------------------------------------------------------------

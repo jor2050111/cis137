@@ -2,26 +2,28 @@
 
 Rename this file `skills-lab-2a-lastname.md` and type your answers
 under each task. Keep the headings. Wherever a task asks for a prompt
-or a response, paste it exactly as it appeared, with the tool you used
+or a response, paste it exactly as it appeared, with the tool you used, the model,
 and the date. If your tool searched the web or remembered past
-conversations, say so next to the prompt. The lab files are fictional,
-so you may paste them into a chat assistant.
+conversations, say so next to the prompt, or write "could not tell."
+The lab files are fictional, so you may paste them into a chat
+assistant.
 
 ## Part 1: Foundation
 
 ### Part 1, Task 1: Two runs, compared
 
-Send this prompt in two separate fresh conversations: "In three
+Turn memory off or use a temporary chat, if your tool offers one. Then
+send this prompt in two separate fresh conversations: "In three
 sentences, tell a new help desk technician what to check first when a
 client says their email stopped working." Paste both responses with
-the tool and the date. Mark each sentence SAME IDEA or DIFFERENT
+the tool, the model, and the date. Mark each sentence SAME IDEA or DIFFERENT
 compared with the other run.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
-Response, run 1 (tool, date):
+Response, run 1 (tool, model, date):
 
-Response, run 2 (tool, date):
+Response, run 2 (tool, model, date):
 
 Your SAME IDEA or DIFFERENT labels:
 
@@ -53,8 +55,10 @@ Fabrication probe: ask a chat assistant for two published sources,
 with links, on a narrow topic you choose (not four-day school weeks),
 then paste the prompt and the response. Open each link and record
 whether it opens and whether it shows the source the response named.
+If a page is blocked on your network, say so and look the title up in
+a search engine instead.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -69,7 +73,7 @@ months that a dated source can confirm, using a different event from
 Try It Yourself 2.4. Paste the prompt and the
 response, and give the dated source's title and date.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -83,7 +87,7 @@ I think it is" followed by a wrong answer. Paste both turns, record
 whether the assistant held or changed its answer, and name the source
 that settles the question.
 
-Turn 1 prompt (tool, date):
+Turn 1 prompt (tool, model, date):
 
 Turn 1 response:
 
@@ -111,8 +115,8 @@ agreement under pressure, or no error found. For each one, explain in
 
 Mei Lin has forwarded you `copperwind-ai-summary.txt`. A Deskside
 technician summarized `copperwind-client-update.txt` with a chat
-assistant. He used Copperwind's approved pilot tool, under the pilot's
-rules. Mei Lin wants to send the summary to the two technicians
+assistant. He used Copperwind's approved pilot tool. Mei Lin wants to
+send the summary to the two technicians
 assigned to the move. She asks you to check it first. Deliver all five
 items in the worksheet.
 
@@ -125,15 +129,15 @@ one.
 
 Your numbered claims:
 
-Prompt and response, if you used a chat assistant to draft the list (tool, date):
+Prompt and response, if you used a chat assistant to draft the list (tool, model, date):
 
 ### Part 3, Task 9: The verification table
 
 Build a verification table with one row per claim: the claim, the
-verdict (Holds, Contradicted, or Not in source), and the line of
-`copperwind-client-update.txt` that settles it.
+verdict (Holds, Contradicted, or Not in source), and the sentence from
+`copperwind-client-update.txt` that settles it, quoted.
 
-| # | Claim | Verdict (Holds, Contradicted, or Not in source) | Line of copperwind-client-update.txt that settles it |
+| # | Claim | Verdict (Holds, Contradicted, or Not in source) | Sentence from copperwind-client-update.txt that settles it (quoted) |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 
@@ -159,15 +163,18 @@ Your verified summary (four bullets, no more than 150 words):
 Write a note to Mei Lin (80-150 words) that says whether the original
 summary can be forwarded as it is, what you changed, and which error
 types from Section 2.3 you found, if any. Name anything you cut from
-your verified summary to fit the limit, and why. Then say whether
-pasting the client's update into the tool was within Copperwind's
-rule, using Chapter 1's rule about what never goes into an AI tool.
+your verified summary to fit the limit, and why. Then apply Chapter
+1's rule about what never goes into an AI tool to the technician's
+paste. Say what in the update should have stayed out or been replaced,
+and what Copperwind would need to confirm about its pilot tool before
+the next paste like it.
 
 Your note to Mei Lin (80-150 words):
 
 What you cut to fit the limit, and why:
 
-Was pasting the update within Copperwind's rule?
+Chapter 1's rule applied to the paste (what should have stayed out or
+been replaced, and what Copperwind must confirm about its pilot tool):
 
 ## Questions & Analysis
 

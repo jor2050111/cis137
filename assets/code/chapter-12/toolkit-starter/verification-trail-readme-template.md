@@ -20,6 +20,7 @@ write "None" instead of leaving a row blank.
 | Audit Reports (one row each) |  |  |  |
 | Refinement Logs (one row each) |  |  |  |
 | Selection Decision |  |  |  |
+| Final deliverable (the version the stakeholder receives, or the human alternative if a job was declined) |  |  |  |
 
 ## How to retrace one result
 

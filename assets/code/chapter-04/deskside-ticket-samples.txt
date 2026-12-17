@@ -11,10 +11,13 @@ Deskside team can share, with a standard card and a log, so a good
 prompt belongs to the team.
 
 Below are six recent tickets, one for each kind we see most. I changed
-every name, username, phone number, and account number, so these
-copies are safe to paste into the pilot tool. The cards you build
-still need slots in place of those details, because the team will run
-the cards on real tickets.
+every name, username, phone number, and account number, so a slip with
+these copies harms nobody. Still, practice the team's habit: before a
+ticket goes into the pilot tool, replace those details with slots such
+as [client name]. They never go into a tool, even at send time. If a
+reply needs a real name, the technician adds it by hand to the finished
+reply. The cards you build need the same slots, because the team will
+run them on real tickets.
 
 What I need back from you
 -------------------------

@@ -2,7 +2,7 @@
 
 Rename this file `skills-lab-9a-lastname.md` and type your answers under
 each task. Keep the headings. Wherever a task asks for a prompt or a
-response, paste it exactly as it appeared, with the tool you used and
+response, paste it exactly as it appeared, with the tool you used, the model, and
 the date. The lab files are fictional, so you may paste them into a chat
 assistant once your privacy plan allows it.
 
@@ -65,7 +65,7 @@ response. Then run the Accuracy Audit on the response against
 `deskside-pilot-numbers.txt`: list each claim, give each a verdict, and
 report the counts.
 
-Your prompt (tool, date):
+Your prompt (tool, model, date):
 
 Response:
 
@@ -122,7 +122,8 @@ The paragraph where you judged the claim (copy it from your Memo):
 ### Q1
 
 Quote the rating and the number from your `use-evaluation-sheet.md`
-that decided your recommendation. Using `deskside-pilot-numbers.txt`,
+that decided your recommendation, and the line of your Part 2 Task 5
+check that confirmed or challenged it. Using `deskside-pilot-numbers.txt`,
 explain why that factor outweighed the others, and name the result in
 an extended pilot that would flip your recommendation.
 

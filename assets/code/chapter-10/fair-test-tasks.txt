@@ -101,6 +101,8 @@ One more thing
 
 A matrix is only fair if every tool gets the same prompt. Write one
 prompt per task, then send it word for word to every tool you test,
-each in a fresh conversation, on the same day. Thanks.
+each in a fresh conversation, on the same day. For the integration
+column: Deskside works in a web-based ticket system and a cloud office
+suite (email and documents), all in the browser. Thanks.
 
 Mei Lin

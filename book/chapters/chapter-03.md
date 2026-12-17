@@ -45,12 +45,25 @@ You have three kinds of tools for research, and each one fits a different moment
 | Chat assistant | A written answer with no guaranteed source | Treat every claim as a lead and find its source | You need ideas, angles, search terms, or a summary of text you supply |
 | Research tool | A written answer with citations you can open | Open each citation and confirm it says what the answer claims | You need a first pass at a question with sources attached |
 
-A research tool looks like the safe choice, and it is often the best starting point, although its citations still need checking. A research tool can cite a real page that does not support the sentence it is attached to, so the check is to open the page and find the sentence it supports.
+A research tool is often the best starting point, but its citations still need checking. It can cite a real page that does not support the sentence attached to it, so open the page and find the supporting sentence.
 
-!!! note "Tool check (verified October 2026)"
-    Your syllabus names the research tool on the course roster. As of October 2026, most chat assistants on the roster can also search the web when you ask them to, and they show links when they do. A link shown in a chat is still a lead. Open it.
+!!! note "Tool check (verified December 2026)"
+    Your syllabus names the research tool on the course roster. As of December 2026, most chat assistants on the roster can also search the web when you ask them to, and they show links when they do. A link shown in a chat is still a lead. Open it.
 
 ### Asking for Leads, Not Answers
+
+A lead takes one of three paths before anything from it reaches your page:
+
+```mermaid
+flowchart TD
+    accTitle: What happens to a lead
+    accDescr: A chat assistant gives you a lead. You look for the primary source. If you cannot find it, leave the lead out. If you find it and it says the same thing, cite the source. If it says something different, use what the source says or drop the claim.
+    A[A lead from a chat assistant] --> B{Can you open the<br>primary source?}
+    B -- No --> C[Leave it out]
+    B -- Yes --> D{Does the source<br>say the same thing?}
+    D -- Yes --> E[Cite the source,<br>not the assistant]
+    D -- No --> F[Use what the source says,<br>or drop the claim]
+```
 
 Here is a research prompt from a neighborhood nonprofit. The nonprofit, in Phoenix, is writing a handout on summer heat and outdoor workers, and a volunteer is doing the research. Notice what the prompt asks for and what it forbids. Send the prompt without the [Step] lines. They show you the decision behind each part.
 
@@ -65,7 +78,7 @@ Do not give me any statistics.
 One line per lead.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. **Federal workplace safety agency (OSHA):** search its site for "heat illness prevention," "Heat Hazard Recognition," and its employer and worker guidance on water, rest, shade, and acclimatization.
@@ -90,7 +103,7 @@ Record each check the same way: the lead, the page you opened, its publisher, it
 
 **Run:** Send your version of the prompt. Open the site each lead names and look for the page. Mark each lead held, partly held, or did not hold, and write the page title and date for each one that held. Paste the prompt, the response, and your marks into your prompt log.
 
-**Explain:** Compare your count with your prediction. In 1-2 sentences, explain what the leads that failed had in common.
+**Explain:** Compare your count with your prediction. In 1-2 sentences, explain what the leads that failed had in common. If all held, name the one hardest to confirm.
 
 ### Summarizing a Source You Supply
 
@@ -102,7 +115,7 @@ Summarize the email below in three bullet points for the teachers at a charter s
 Email: Beginning Monday, March 2, every visitor must sign in at the front office tablet and wear a printed badge. Parents picking up a student early must show a photo ID the first time. Substitute teachers will receive a badge from the office manager each morning. The tablet will be out of service during the first week of spring break for a software update.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 - Starting Monday, March 2, all visitors must sign in on the front office tablet and wear a printed badge.
@@ -124,7 +137,7 @@ Run the three passes from Chapter 1. Each line traces to a sentence in the email
 
 **Run:** Send the charter school prompt with your notice in place of the email and your audience in place of the teachers. Check each bullet against the notice. Then compare the tool's two questions with your prediction.
 
-**Explain:** Did the tool find your question, a different one, or both? In 1-2 sentences, explain why a gap list is easier to check than a summary.
+**Explain:** Did the tool find your question, a different one, or both? In 1-2 sentences, say which was easier to check against your notice, the bullets or the gap list, and quote the detail that showed you.
 
 ### Fix It 3.1: The Summary That Read Well 🔧
 
@@ -144,7 +157,7 @@ Here is the response it gave (captured from a chat assistant, October 2026):
 Our new online sign-up has registered 214 families in its first month and cut Saturday pickup waits from 40 to 25 minutes. It's English-only for now, so Spanish and Vietnamese readers still need table help; reminder texts arrive in November.
 ```
 
-It reads well, every fact in it came from the update, and it ran 40 words against a 30-word limit. Compare it with the update line by line before you read on.
+It reads well, and it ran 40 words against a 30-word limit. Every number came from the update, but "cut" goes further: the update says only that waits dropped. Compare it with the update line by line before you read on.
 
 **Diagnose:** Before you touch the prompt, name in one sentence what a volunteer would now believe that the update did not say, and whether that matters more than the missed word limit.
 
@@ -156,7 +169,7 @@ Summarize this update in two short sentences, under 30 words total, for the volu
 Update: Our new online sign-up form went live on September 8. In its first month, 214 families registered, up from 160 the month before with paper forms. Average wait time at the Saturday pickup dropped from 40 minutes to 25 minutes. Volunteers at the check-in table now scan a code instead of looking up names in a binder. The form is only in English for now, so families who read Spanish or Vietnamese still need help at the table, and we expect their numbers to stay undercounted until the translations arrive. Two volunteers built the form with a free tool. We will add a reminder text feature in November. Thank you to everyone who tested it.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 The new online sign-up cut Saturday waits from 40 to 25 minutes. Registrations (214) are undercounted because the form is English-only, so Spanish and Vietnamese speakers still need table help.
@@ -164,7 +177,7 @@ The new online sign-up cut Saturday waits from 40 to 25 minutes. Registrations (
 
 What changed: one thing. The prompt now names the fact that must survive and the rule for what to cut, and the 30-word limit stays where it was.
 
-**Verify:** Find the caveat in the new summary: "Registrations (214) are undercounted because the form is English-only." It is there, attached to the number it qualifies. Because the limit did not move, the caveat rule is what brought it back. To make room, the tool dropped the launch date and the paper-form figure, the trade the rule asked for. Now count the words: 30, and the limit was under 30, so it still misses by one. The repair fixed the failure that mattered and missed the smaller one, so you still count. The limit is not the whole cause, either. Sent with no word limit at all, the same update also lost the undercount. Two other notices with caveats, a bus pass program and a text-reminder trial, kept theirs.
+**Verify:** Find the caveat in the new summary: "Registrations (214) are undercounted because the form is English-only." It is there, attached to the number it qualifies. Because the limit did not move, the caveat rule is the likely reason it came back, though one pair of runs cannot prove it. To make room, it dropped the November reminder-text plan that the first summary kept. That is the trade the rule asked for. Now count the words: 30, and the limit was under 30, so it still misses by one. The repair fixed the failure that mattered and missed the smaller one, so you still count. It also kept the word "cut," which still credits the form for the shorter wait. No rule in the prompt covered that, so you fix it by hand: "waits dropped." The limit is not the whole cause, either. Sent with no word limit at all, the same update also lost the undercount. Two other notices with caveats, a bus pass program and a text-reminder trial, kept theirs.
 
 ### Quick Check 3.1 ✅
 
@@ -195,7 +208,7 @@ Facts to use: every Saturday, 8 a.m. to 11 a.m.; volunteers fix flats, brakes, a
 Plain, friendly tone, no exclamation points.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Free Bike Repair Clinic, Every Saturday**
@@ -207,7 +220,7 @@ Bring your bike and we will fix flats, brakes, and chains. Parts are free while 
 Our neighborhood nonprofit believes everyone deserves a reliable ride. Stop by, say hello, and get back on the road with a bike that works the way it should.
 ```
 
-Run the three passes, starting with the first. Did it do what was asked? Partly. All four facts are there, with no exclamation points, but a word counter gives 102 words for the body, well short of the 120 requested. The tool never mentioned the length, so only your own count catches it. Is each claim true? Every fact matches the prompt, and no new names or numbers appear. What did it add? A line saying the nonprofit "believes everyone deserves a reliable ride," plus "Stop by, say hello." Neither is a fact, so neither breaks the rule, but the first one speaks for the nonprofit. The volunteer still decides whether the nonprofit wants that line under its name.
+Run the three passes. Did it do what was asked? Partly. All four facts are there, with no exclamation points, but a word counter gives 102 words for the body, well short of the 120 requested. The tool never mentioned the length, so only your own count catches it. Is each claim true? Every fact matches the prompt, and no new names or numbers appear. What did it add? A line saying the nonprofit "believes everyone deserves a reliable ride," plus "Stop by, say hello." Neither is a fact about the clinic, so neither breaks the rule, but the first one speaks for the nonprofit. The volunteer still decides whether the nonprofit wants that line under its name.
 
 ### Images
 
@@ -223,14 +236,14 @@ Check every generated image for these problems before you use it:
 * **People who look real.** A face that resembles a real person is a risk you do not need. Prefer illustration styles and no recognizable faces.
 * **Logos and brands.** A shape that looks like a company's logo can imply a sponsor you do not have.
 * **Accuracy to the event.** Count the bikes, the tools, and the people. An image of a bike shop is not a parking-lot clinic.
-* **Alt text.** Write a one-sentence description of what the image shows, so a reader using a screen reader gets the same message. The generator does not write it for you.
+* **Alt text.** Write a short description of what the image shows and why it is there, so a reader using a screen reader gets the same message. The generator does not write it for you.
 
 !!! note "Tool check (verified October 2026)"
     Your syllabus names the image generator on the course roster. As of October 2026, several chat assistants on the roster also make images inside the chat, and the free tiers limit how many you can make per day. Check your tool's limit before a lab that needs an image.
 
 ### Audio and Video
 
-Generative tools also produce speech, music, and video. They can narrate a slideshow, translate a short video's audio, or read a document aloud for a listener who cannot see it. The same tools can imitate a person. A **deepfake** is synthetic audio, video, or an image that makes a real person appear to say or do something they never did. What makes a deepfake harmful is a real person shown doing what they never did, without their consent and without telling the audience. Section 3.4 takes up consent and honesty.
+Generative tools also produce speech, music, and video. They can narrate a slideshow, translate a short video's audio, or read a document aloud for a listener who cannot see it. The same tools can imitate a person. A **deepfake** is synthetic or altered audio, video, or an image that passes for real. Most show a real person saying or doing something they never did. The harm comes from doing that without the person's consent and without telling the audience. Section 3.4 takes up consent and honesty.
 
 | Medium | Where it helps | Where it fails | What you check |
 | --- | --- | --- | --- |
@@ -256,7 +269,7 @@ Generative tools also produce speech, music, and video. They can narrate a slide
 
 ## 3.3 Human Versus AI Content
 
-**AI-generated content** is any text, image, audio, or video that an AI tool produced, in whole or in part. People want to know whether something they read was AI-generated, and teachers, editors, and hiring managers want to know most of all. The honest answer is that you usually cannot tell by looking, and this section explains why and what works instead.
+**AI-generated content** is any text, image, audio, or video that an AI tool produced, in whole or in part. People want to know whether something they read was AI-generated, and teachers, editors, and hiring managers want to know most of all. You usually cannot tell by looking. This section explains why, and what works instead.
 
 ### What a Chat Assistant Says When You Ask
 
@@ -268,7 +281,7 @@ Was the passage below written by AI or by a person? Answer AI or person, give yo
 Passage: Every one actively interested in the subject of tires will readily admit that the puncture proof tire is the tire of the future. Inventors are aiming to that end, and it is unfortunately true that the aim of most of them, while high, has not been straight or true. The result has been a confusion of so-called puncture proof tires, the non-utility and impracticability of which are observable at a glance. Steel, iron, wood, cork and chemical compounds have all been brought into use, and in such ludicrous shapes as to make the average puncture proof tire an object of deserved ridicule.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Answer: Person**
@@ -281,9 +294,9 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 [...]
 ```
 
-That is the right answer. Now send the same question about the bike clinic blurb from Section 3.2, which a chat assistant wrote. The passage was the blurb's three paragraphs joined into one, with the title removed:
+That is the right answer. Its reasoning is shaky: it dated an 1898 book to the 20th century. Now send the same question about the bike clinic blurb from Section 3.2, which a chat assistant wrote. The passage was the blurb's three paragraphs joined into one, with the title removed:
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Answer: AI**
@@ -305,7 +318,7 @@ An **AI detector** is a tool that scores a piece of text on how likely it is to 
 * A Stanford team tested seven widely used detectors in 2023. The detectors were nearly perfect on essays by US eighth graders. They flagged more than half of 91 essays by non-native English writers as AI-generated, with an average false positive rate of about 61 percent.
 * A team of European researchers tested 14 detection tools in 2023, including two commercial systems. All 14 scored below 80 percent accuracy, and the authors concluded the tools were "neither accurate nor reliable."
 
-Both studies appear in Further Reading with their dates. A false positive here is not a small error. It is a person accused of something they did not do, and the Stanford study shows the accusations land hardest on people writing in a second language.
+A false positive here is not a small error. It is a person accused of something they did not do, and the Stanford study suggests the false flags fall hardest on people writing in a second language.
 
 ### What Works Instead
 
@@ -335,7 +348,7 @@ As of October 2026, some tools attach **content credentials**, a record embedded
 
 ## 3.4 Ethical Use Principles
 
-You have checked leads and shaped a draft. You have also seen why detectors fail. This section gives you the principles that tie those habits together and the two tools you will hand to anyone who asks how you used AI. Chapter 1 named the role: the **human in the loop**, the person who directs an AI tool, checks its work, and stays responsible for what goes out under their name.
+You have checked leads, shaped a draft, and seen why detectors fail. This section gives you the principles that tie those habits together and the two tools you will hand to anyone who asks how you used AI. Chapter 1 named the role: the **human in the loop**, the person who directs an AI tool, checks its work, and stays responsible for what goes out under their name.
 
 ### Five Principles
 
@@ -357,7 +370,7 @@ A disclosure must say three things: what the AI did, what you did, and what you 
 I run a food truck. I used a chat assistant to brainstorm names for a new breakfast taco and to write a first draft of its menu description. I picked the name myself, rewrote the description, and checked every ingredient against my recipe. Write a disclosure statement about my AI use for the menu page of my website.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **A note on how we use AI**
@@ -373,13 +386,13 @@ Questions about ingredients or allergens? Ask us at the truck or get in touch th
 *Our new breakfast taco's name and description were developed with help from an AI brainstorming tool, then chosen, rewritten, and fact-checked by us against our recipe.*
 ```
 
-The tool offered two versions: a full note and, at the end, a shorter one. The short version meets the three-part rule and adds nothing. The full note adds claims the owner never made. It says everything is "what we make by hand in our kitchen," and it sends customers to a contact page she never mentioned. The tool flagged neither addition, so the owner has to read every line and choose. A tighter prompt removes the choice. Here is the tightened request, sent fresh:
+The tool offered two versions: a full note and, at the end, a shorter one. The short version adds nothing, but it is vague about the AI's part. It calls the tool a brainstorming tool and never says the AI drafted the description. The full note adds claims the owner never made. It says everything is "what we make by hand in our kitchen," and it sends customers to a contact page she never mentioned. The tool flagged neither addition, so the owner has to read every line and choose. A tighter prompt removes the choice. Here is the tightened request, sent fresh:
 
 ```text
 I run a food truck. I used a chat assistant to brainstorm names for a new breakfast taco and to write a first draft of its menu description. I picked the name myself, rewrote the description, and checked every ingredient against my recipe. Write a disclosure statement about my AI use for the menu page of my website. Use two sentences and under 35 words. Say what the AI did, what I did, and what I checked. Do not claim anything I did not tell you.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 I used an AI chat assistant to brainstorm names for this taco and draft its first menu description. I chose the name, rewrote the description myself, and checked every ingredient against my recipe.
@@ -397,7 +410,7 @@ I work the front desk at a family clinic. Before I paste the draft below into a 
 Draft: Hi Marisol, this is the front desk. Dr. Brennan wants to move your follow-up for your blood pressure check to Thursday at 3:15. Please call us back at 602-555-0142 or reply to this text. Your date of birth on file is 4/9/1971, so let us know if that is wrong.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 - **"Marisol"** (first name): identifies the patient. Replace with a placeholder like [Patient].
@@ -414,15 +427,14 @@ The list is good, but the method is not. To get it, the front desk pasted the pa
 
 Run the privacy check yourself, before any paste. Write two columns:
 
-```text
-WENT INTO THE TOOL            STAYED OUT
-the task: make it friendlier  the patient's name
-[Patient]                     the provider's name
-[Provider]                    the condition
-[Day/Time]                    the appointment time
-[Clinic phone]                the date of birth
-                              the phone number
-```
+| Went into the tool | Stayed out |
+| --- | --- |
+| The task: make it friendlier | The patient's name |
+| [Patient] | The provider's name |
+| [Provider] | The condition |
+| [Day/Time] | The appointment time |
+| [Clinic phone] | The date of birth |
+| (nothing more) | The phone number |
 
 The check takes two minutes. When a manager asks what you shared, this list is your answer.
 
@@ -437,7 +449,7 @@ The check takes two minutes. When a manager asks what you shared, this list is y
 
 **Predict:** Think of one piece of work you made with AI help in this course so far, or use the bike clinic blurb from Section 3.2. You will ask a chat assistant to draft a disclosure for it. Predict which of the three parts (what the AI did, what you did, what you checked) its first draft will get wrong or leave out.
 
-**Run:** Run your privacy check first, then send a prompt that describes your use and asks for a disclosure. Mark each sentence of the response AI DID, I DID, I CHECKED, or ADDED BY THE TOOL. Then tighten the prompt the way the food truck owner did, send it fresh, and mark the new draft.
+**Run:** Run your privacy check first, then send a prompt that describes your use and asks for a disclosure. Mark each sentence of the response AI DID, I DID, I CHECKED, or ADDED BY THE TOOL. A sentence that holds more than one gets every mark that fits. Then tighten the prompt the way the food truck owner did, send it fresh, and mark the new draft.
 
 **Explain:** Was your prediction right? In 1-2 sentences, explain why the tool can only describe your checks if you tell it about them.
 
@@ -456,7 +468,7 @@ The check takes two minutes. When a manager asks what you shared, this list is y
 * A chat assistant is a research partner, not a final source. What it gives you is a lead, and you turn a lead into a fact by opening the primary source and recording a citation. A research tool's citations need the same opening, because a real page may not support the sentence it is attached to.
 * Summaries of text you supply are the safest research job. Ask what the source does not say, and name any caveat that must survive, because a model decides on its own what to drop.
 * Creative tools help with text, images, audio, and video, and each fails in a predictable way. Supply the facts, set the limits, and check the result against both. Count words yourself.
-* You cannot reliably tell AI-made content from human-made by style, and neither can a chat assistant or a detector. Published 2023 studies found detectors inaccurate and biased against non-native English writers. Use evidence of process and disclosure instead.
+* You cannot reliably judge whether one person's work is AI-made by its style, and neither can a chat assistant or a detector score. Published 2023 studies found detectors inaccurate and biased against non-native English writers. Use evidence of process and disclosure instead.
 * Five principles guide every use: honesty, attribution, consent, privacy, and harm. A disclosure says what the AI did, what you did, and what you checked, and adds nothing else.
 * A privacy check lists what goes into a tool and what stays out, and you make it before the paste, never after.
 * Under the US Copyright Office's 2025 guidance, prompts alone do not make you the author of AI output, though your own additions can be yours.
@@ -484,43 +496,45 @@ Answer from memory before checking back through the chapter.
 
 ## 3.6 Skills Lab 3A: The Newsletter Packet
 
-**Goal:** Deliver a newsletter item Priya Sharma could send, built with AI help and backed by checked leads, an image you inspected, a disclosure statement, and a privacy check.
+**Goal:** Deliver a newsletter item Priya Sharma could send, built with AI help and backed by checked leads, a checked image or image description, a disclosure statement, and a privacy check.
 
-**Starter files:** Provided files in `assets/code/chapter-03/` from the course data pack: `skills-lab-3a-worksheet.md` (your answer file), `priya-newsletter-brief.txt` (Priya's request), and `newsletter-sources.txt` (three short fictional sources she trusts). The brief gives the topic, the audience, the length, two facts Priya insists on, and one story. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor. Never retype the file contents. Every AI response you need, you generate live in a chat assistant, research tool, or image generator from your course roster and paste into the worksheet.
+**Starter files:** Provided files in `assets/code/chapter-03/` from the course data pack: `skills-lab-3a-worksheet.md` (your answer file), `priya-newsletter-brief.txt` (Priya's request), `newsletter-sources.txt` (three short fictional sources she trusts), and `draft-image-description.txt` (a draft image, described in words). The brief gives the topic, the audience, the length, two facts Priya insists on, and one story. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and open the extracted `cis137` folder, then `assets/code/chapter-03` inside it. Open each file in any text editor. The Chapter 1 README gives steps for any device. Never retype the file contents. Every AI response you need, you generate live in a chat assistant, research tool, or image generator from your course roster and paste into the worksheet.
 
 You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file.
 
-### Part 1: Foundation (Aligns with Objective 3.1)
+### Part 1: Foundation (Aligns with Objectives 3.1 and 3.3)
 
 Work in `skills-lab-3a-worksheet.md`, which has a space for every task below. Read `priya-newsletter-brief.txt` in full, and the AI expectations in your syllabus, before you write a prompt.
 
 1. Before you send any prompt, write your privacy plan in two columns: what may go into a tool and what will stay out of every prompt. Name the principle from Section 3.4 behind each item that stays out. Then decide how you will handle Ruth's story (use it with changes, hold it, or leave it out), and give your reason in two sentences.
-2. Write a prompt that asks a chat assistant for at least five leads on Priya's topic, with no statistics. Each lead names the kind of organization likely to publish reliable information and what to search for on its site. Send the prompt, then paste the prompt and the response with the tool and the date.
-3. Check at least three of the leads against primary sources. For each one, record the lead, the page you opened (title, publisher, and URL), and the page's date. Then mark whether the lead held, partly held, or did not hold, with one line on what you found.
+2. Write a prompt that asks a chat assistant for at least five leads on Priya's topic, with no statistics. Each lead names the kind of organization likely to publish reliable information and what to search for on its site. Send the prompt, then paste the prompt and the response with the tool, the model, and the date.
+3. Check at least three of the leads against primary sources, including every lead you plan to use in the item. For each one, record the lead, the page you opened (title, publisher, and URL), and the page's date. Then mark whether the lead held, partly held, or did not hold, with one line on what you found.
 4. Write a prompt that asks for a three-sentence summary of Source B in `newsletter-sources.txt`. The prompt names the caveat in Source B you judge most likely to be dropped and says it must survive. In one sentence, say why you chose that caveat. Paste Source B into the prompt, send it, and paste the prompt and the response. Then state whether the caveat survived, quoting the line that shows it.
 
 ### Part 2: Application (Aligns with Objectives 3.1 and 3.3)
 
-5. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Priya insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED.
+5. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Priya insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED. The fictional brief and sources can back event details, but a general claim about these scams or what to do needs a published source you opened. Until then, it is NOT SOURCED. Priya's quoted standing advice counts as sourced to the brief.
 6. Revise the draft yourself into the final item, 150 to 200 words with a headline. Fix every CHANGED FROM SOURCE claim, and remove or source every NOT SOURCED claim. Confirm that every caveat in Sources A-C that applies to a claim you kept is still in the item. Keep Priya's second fact word for word, and confirm the first fact's date, time, and place match the brief. Give the final word count, then write two sentences on the biggest change you made and why.
-7. Write an image prompt for the item and generate one image in an image generator from your roster. Paste the image prompt with the tool and the date. Describe the image in two or three sentences, list what you checked (text in the image, faces, logos, and accuracy to the item), and write the alt text.
+7. Write an image prompt for the item. Then take one of two routes. Both run the same checks and earn the same points.
+    * **Image route:** Generate one image in an image generator from your roster. Paste the image prompt with the tool, the model, and the date. Describe the image in two or three sentences, list what you checked (text in the image, faces, logos, and accuracy to the item), and write the alt text. Keep the image file.
+    * **Text route** (no image tool, or you cannot see images): Run the same four checks on the draft image in `draft-image-description.txt`, quoting the line behind each problem. List what you would ask the volunteer to change, and write the alt text the corrected image should carry.
 
 ### Part 3: Extension (Aligns with Objectives 3.2 and 3.3)
 
 Assemble the packet Priya requested, and deliver all three tasks in the worksheet.
 
 8. Write the disclosure line for the bottom of the item, in two or three sentences. Say what the AI tools did, what you did, and what you checked, and add nothing else.
-9. Reconcile your Part 1 Task 1 privacy plan with every prompt you sent in this lab. In two columns, list what went into a tool and what stayed out. Mark any difference from your plan and explain it, and for each item that stayed out, name the principle from Section 3.4 that kept it out.
+9. Reconcile your Part 1 Task 1 privacy plan with every prompt you sent in this lab, including the prompt for Questions & Analysis item 2. In two columns, list what went into a tool and what stayed out. Mark any difference from your plan and explain it, and for each item that stayed out, name the principle from Section 3.4 that kept it out.
 10. Write a cover note to Priya (100 to 150 words). List what the packet contains, and state the decision you made about Ruth's story in Part 1 Task 1 and which principles drove it. Then name one thing Priya should confirm before she sends the item.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Find the lead in your Part 1 Task 3 table that came closest to failing. Quote the lead from your log and what you found when you checked it. Explain what would have reached Priya's readers if you had trusted it, and which step of your check caught it.
-2. Send the Section 3.3 AI-or-person prompt with your final newsletter item as the passage, and paste the prompt and the response in this answer. Using your Part 2 Task 5 marks and your revision notes, explain why the tool's verdict is or is not evidence, and what evidence your disclosure rests on instead.
+1. Find the lead in your Part 1 Task 3 table that came closest to failing. Quote the lead from your log and what you found when you checked it. Explain what would have reached Priya's readers if you had trusted it, and which step of your check caught it or would have caught it.
+2. Send the Section 3.3 AI-or-person prompt with your final newsletter item as the passage, and paste the prompt and the response in this answer. If your privacy plan keeps Ruth's story out of every prompt, remove it from the passage first and say so. Using your Part 2 Task 5 marks and your revision notes, explain why the tool's verdict is or is not evidence, and what evidence your disclosure rests on instead.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-3a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-3a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. If you took the image route, submit the image file too.
 
 ### Rubric: Skills Lab 3A
 
@@ -543,7 +557,7 @@ attached to this lab for the values that apply to you.
 
 3. **Analyze:** A hiring manager runs every cover letter through an AI detector and rejects any letter scored above 50 percent. Analyze who this policy is most likely to harm, using the evidence in Section 3.3, and name one practice that would answer the manager's real concern better.
 
-4. **Evaluate:** A neighborhood nonprofit wants to use an AI tool to turn a longtime volunteer's recorded talk into a short narrated video for its fundraiser, with the narration in the volunteer's cloned voice. The volunteer moved away last year and has not been asked. Decide whether the nonprofit should go ahead, and defend your decision with at least three of the five principles. Name the one change that would most change your answer.
+4. **Evaluate:** A neighborhood nonprofit wants to use an AI tool to turn a longtime volunteer's recorded talk into a short narrated video for its fundraiser, with the narration in the volunteer's cloned voice. The volunteer moved away last year and has not been asked. Decide whether to go ahead, ask first, or use another narrator, and defend your choice with at least three of the five principles. Name the one change that would most change your answer.
 
 ---
 
@@ -560,3 +574,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now check a lead, shape a draft, and disclose what AI did and what you did. Chapter 4 opens Part II by taking the prompt itself apart. You will build prompts from named parts and read every response against the prompt that produced it.
+
+**Still open:** How much AI help can a piece of work hold before "I wrote this" stops being true? Publishers, schools, and courts are still arguing about it. Write down where you draw the line today, and what it would take to move it.

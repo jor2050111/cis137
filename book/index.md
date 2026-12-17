@@ -4,7 +4,9 @@ Welcome to the CIS137 textbook. Learn how AI models work, direct them with promp
 
 ## About This Textbook
 
-This textbook is written for **students in Phoenix College's bachelor's pathway in information technology** and for anyone taking a first AI course. It has no prerequisites. Every chapter teaches from zero, and no programming is assumed. You use AI tools from the first chapter on, so plan to create free accounts on more than one tool. Your syllabus names the current roster, and each chapter says which kind of tool it needs.
+This textbook is written for **students in Phoenix College's bachelor's pathway in information technology** and for anyone taking a first AI course. It has no prerequisites. Every chapter teaches from zero, and no programming is assumed. You use AI tools from the first chapter on, and free versions are enough. Your syllabus names the tools, and each chapter says which kind it needs.
+
+Before Chapter 1, set up your tools and the course data pack on the [Getting Started](getting-started.md) page. It also says what to do [if a tool is not open to you](getting-started.md#if-a-tool-is-not-open-to-you).
 
 CIS137 is the first course in the Foundations of Applied Artificial Intelligence certificate (CIS137, CIS144, CIS218). This book covers CIS137. It points ahead to the next two courses without teaching them.
 
@@ -59,10 +61,10 @@ The tools and their account steps live in callouts inside the chapters, because 
 
 ## Getting Started
 
-Start with [Chapter 1: What Artificial Intelligence Is](chapters/chapter-01.md).
+Set up your tools and files on the [Getting Started](getting-started.md) page. Then begin with [Chapter 1: What Artificial Intelligence Is](chapters/chapter-01.md). To read offline, download the book as a [PDF](https://jor2050111.github.io/docs/cis137/cis137-textbook.pdf) or an [EPUB](https://jor2050111.github.io/docs/cis137/cis137-textbook.epub).
 
 ## Sources & Permissions 📚
 
-This textbook by Jorge Vega, Phoenix College, is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt it for noncommercial use with attribution, under the same license.
+This textbook by Jorge Vega, Phoenix College, is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt it for noncommercial use with attribution, under the same license. The [About This Book](about-this-book.md) page says how to cite it, how its facts stay current, and how to use it in your own course.
 
 The course competencies and outline quoted in this book are the official MCCCD text for [CIS137 Artificial Intelligence Fundamentals](https://aztransmac2.asu.edu/cgi-bin/WebObjects/MCCCD.woa/wa/freeForm2?id=16459059), approved by the MCCCD Governing Board on December 9, 2025.

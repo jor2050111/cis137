@@ -1,11 +1,54 @@
 # CIS137 Textbook: HANDOFF
 
-**Last updated:** 2026-12-09 (independent review of the book and the decks for the early Spring 2027 offering: 16 must-fix items, 125 Major locations, nothing changed in the book yet. Before that: 2026-10-22, evening, tickets-only contributor path, the 96.8 evaluation on 6a33f7b)
+**Last updated:** 2026-12-16, night (the December revision: the December 9 review worked through, vendor and legal facts refreshed, three outside-style reads answered, new front pages, PDF and EPUB editions, a live data pack. Before that: 2026-12-09, the independent review)
 **Repo:** https://github.com/jor2050111/cis137
 **Live site:** https://jor2050111.github.io/cis137/
 **Task list:** cis137-fall27 (`export CLAUDE_CODE_TASK_LIST_ID=cis137-fall27`; the term is HQ Decision "First offering term")
 **HQ:** Project recu4GSoXTE381m4m, Context recQcWyyt9Sj7Gr5r, Task recTFTaVUmjkeeoOP, Decisions D10-D15 (ids in the Stand-down section)
 **Brief:** `docs/starter-prompt.md` (moved from the root once the scaffold matched the family layout)
+
+## What was done (2026-12-16): the December revision
+
+Mr. Vega asked Fable and Opus to fix "anything and all things related to
+CIS137 to get it ready," for his students and for outside OER evaluators,
+with the family's structure left alone.
+
+**Who did what.** Four Opus editors worked one Part each. Three more Opus
+readers then read the result cold (chapters 1 to 6, chapters 7 to 12, and
+the whole book as an adopting professor). Fable ruled, wrote the shared
+pages and the late edits, and ran every check.
+
+**Where the record lives**
+
+* Scores, gates, and limits:
+  `../evaluations/cis137-2026-12-16-evaluation-record.md`
+* Every link with its check:
+  `../evaluations/cis137-2026-12-16-source-audit.csv`
+* Finding by finding: co-professor, `01-teaching/11-cis137-ai-fundamentals/`
+  `independent-review-2026-12-09/fix-ledgers-2026-12-16/`
+* What OER evaluators look for, with sources: co-professor,
+  `01-teaching/11-cis137-ai-fundamentals/oer-evaluation-research-2026-12-16.md`
+
+**New in the book**
+
+* `book/getting-started.md` and `book/about-this-book.md`
+* A "Still open" question at the end of every chapter, and one diagram in
+  each
+* Chapter 11, Section 11.2: "When the Tool Can Act" and "When an Input
+  Gives Orders"
+* `tools/build_downloads.py` (PDF and EPUB). The files live in the
+  github.io repo at `docs/cis137/`. Rebuild and copy them whenever a
+  chapter changes, and rebuild the data pack whenever a packet changes
+* The theme's contrast fix in `shared/stylesheets/brand.css`. The other
+  books get it at their next sync
+
+**Waiting for Mr. Vega:** eight decisions with ready wording in
+co-professor, `01-teaching/11-cis137-ai-fundamentals/cis137-open-decisions.md`.
+The first two (how AI helped make the book, and the license line on sample
+responses) touch this repo. Chapters 10 to 12 still wait for his read.
+
+**Next fact check:** the About page's "What will date first" table. Colorado
+on January 1, 2027, and NIST's draft after February 8, 2027.
 
 ## What was done (2026-12-09): independent review for the early Spring 2027 offering
 

@@ -1,14 +1,6 @@
 # Skills Lab 11A: Four Scenarios for Mei Lin
 
-Rename this file `skills-lab-11a-lastname.md` and type your answers under each task. Keep the headings. Wherever a task asks for a prompt or a response, paste it exactly as it appeared, with the tool you used and the date. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. For Candidates, use your Tool Survey from Chapter 10 if you have one, or list two roster tools with their type and the data policy line you read.
-
-## Your candidates
-
-| Candidate | Type | Data policy line you read (with the date and where) |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-| No AI | A person, by hand | Not applicable |
+Rename this file `skills-lab-11a-lastname.md` and type your answers under each task. Keep the headings. Wherever a task asks for a prompt or a response, paste it exactly as it appeared, with the tool you used, the model, and the date. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. For Candidates, use your Tool Survey from Chapter 10 if you have one, or list two roster tools with their type and the data policy line you read. For this lab, treat your course roster as the approved list in Copperwind's AI Use Policy.
 
 ## Part 1: Foundation
 
@@ -25,7 +17,7 @@ Before you send any prompt, write your privacy plan in two columns: what from th
 
 ### Part 1, Task 2
 
-Fill a `requirements-sheet-template.md` for each of the four scenarios: the inbox triage, the data question, the flyer, and the disputed invoice. Write all seven fields of each before you name any tool. The owner's data question is: how many first replies missed the target of a first reply within 30 minutes over the four weeks, and which category had the most misses?
+Fill a `requirements-sheet-template.md` for each of the four scenarios: the inbox triage, the data question, the flyer, and the disputed invoice. Write all seven fields of each before you name any tool. The owner's data question is: in the 80 sampled tickets, how many first replies missed the target of a first reply within 30 minutes, and which category had the most misses? The answer must also say what the sample cannot tell the owner about all four weeks.
 
 Requirements Sheet 1, the inbox triage (paste the filled sheet):
 
@@ -37,9 +29,9 @@ Requirements Sheet 4, the disputed invoice (paste the filled sheet):
 
 ### Part 1, Task 3
 
-Run the three tests from Section 11.3 on each scenario, with a yes or no and one reason each. For the disputed invoice, decide whether it gets a tool, a tool with a fix, or no AI here, and name the Requirements Sheet fields that decided it.
+Run the three tests from Section 11.3 on each scenario, with yes, no, or not measured yet, and one reason each. For the disputed invoice, decide whether it gets a tool, a tool with a fix, or no AI here, and name the Requirements Sheet fields that decided it.
 
-| Scenario | The input test (yes or no, and why) | The decision test (yes or no, and why) | The cost test (yes or no, and why) |
+| Scenario | The input test (yes or no, and why) | The decision test (yes or no, and why) | The cost test (yes, no, or not measured yet, and why) |
 | --- | --- | --- | --- |
 | Inbox triage |  |  |  |
 | Data question |  |  |  |
@@ -55,6 +47,14 @@ The Requirements Sheet fields that decided it:
 ### Part 2, Task 4
 
 For the triage, the data question, and the flyer, choose a tool from your candidates. Justify each choice in two sentences with scenario alignment, naming the Requirements Sheet line each candidate meets or fails. For the flyer, say which tool does the picture and which does the words.
+
+Your candidates (fill this after your four Requirements Sheets):
+
+| Candidate | Type | Data policy line you read (with the date and where) |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+| No AI | A person, by hand | Not applicable |
 
 | Scenario | The tool you chose | Why, with scenario alignment (two sentences, naming the Requirements Sheet line each candidate meets or fails) |
 | --- | --- | --- |
@@ -86,25 +86,25 @@ Write your key before your first triage run.
 
 ### Part 2, Task 6
 
-Write a Work Order for each of the three scenarios in `work-order-template.md`, all eight fields, and send each in a fresh conversation. Paste every prompt and response with the tool and the date. For the flyer, generate the picture if your roster tool can, and run Chapter 3's image checks (text in the picture, faces, logos, and accuracy) on it.
+Write a Work Order for each of the three scenarios in `work-order-template.md`, all eight fields, and send each in a fresh conversation. Paste every prompt and response with the tool, the model, and the date. For the flyer, generate the picture if your roster tool can, and run Chapter 3's image checks (text in the picture, faces, logos, and accuracy) on it. If you cannot make or see the picture, run the same four checks on your image prompt instead: quote the line that keeps out each problem, or name the line it lacks. Same checks, same points.
 
 Work Order 1, the inbox triage (paste the filled Work Order):
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
 Work Order 2, the data question (paste the filled Work Order):
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
 Work Order 3, the flyer (paste the filled Work Order):
 
-Image prompt (tool, date):
+Image prompt (tool, model, date):
 
-What the picture shows, in two or three sentences, and your image checks (text in the picture, faces, logos, accuracy):
+What the picture shows, in two or three sentences, and your image checks (text in the picture, faces, logos, accuracy). If you checked the image prompt instead, quote the line for each check or name the line it lacks:
 
 The flyer's words, alt text, and disclosure line:
 
@@ -131,15 +131,17 @@ Flyer, Output Checklist (paste the filled checklist for the words, alt text, and
 
 ### Part 3, Task 8
 
-Pilot one of your three scenarios. Run its Work Order three times, each in a fresh conversation, in one tool or in two. Score every run against every acceptance criterion, and time your review of each run in minutes.
+Pilot one of your three scenarios. Run its Work Order three times in one tool, or three times in each of two tools, each in a fresh conversation (memory off, or a temporary chat). Score every run against every acceptance criterion, and time your review of each run in minutes.
 
 The scenario you piloted:
 
-| Run | Tool and date | Score against every acceptance criterion | Review minutes |
+| Run | Tool, model, and date | Score against every acceptance criterion | Review minutes |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 | 2 |  |  |  |
 | 3 |  |  |  |
+
+With two tools, add three rows for the second tool.
 
 Paste each run's prompt and response below the table.
 

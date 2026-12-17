@@ -29,16 +29,21 @@ the company, the two teams and their sizes, support hours, the
 service target, what each team handles, the rules for anything
 Copperwind publishes, and the facts of the Deskside technician
 opening. Every fact carries a number (F1, R1, H1, and so on) so an
-audit can point to it. It is the only source for both audits.
+audit can point to it. It is the only source for both audits. For an
+Audit Report's source field, name it as Mei Lin's Copperwind facts
+sheet, CIS137 data pack copy.
 
 **ai-services-blurb.txt** and **job-posting-draft.txt** each open with
 a short note from Mei Lin and the exact prompt a Copperwind staff
 member sent, then give the response verbatim between "Response
 begins" and "Response ends" markers. Each response is a real capture,
 not written by the course author: the textbook author's test setup
-(not a roster product), run in a fresh conversation. The tool and the
-date are recorded in the textbook author's capture log (Prompts 26 and
-27), which is not in the data pack. The formatting, the bracketed
+(not a roster product), run in a fresh conversation on October 21,
+2026. For an Audit Report's first field, record the tool as "the
+pilot chat assistant" and the capture date as October 21, 2026. Both
+drafts also carry that line above their responses. The full capture
+record is in the textbook author's capture log (Prompts 26 and 27),
+which is not in the data pack. The formatting, the bracketed
 placeholders, and the notes at the end of each response are exactly
 what the tool returned.
 

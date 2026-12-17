@@ -54,7 +54,10 @@ Part 3, Task 13 adds the student's best Work Order prompt to it as a
 card. With `library-readme-template.md` filled in, that starter becomes
 the student's v3 library.
 
-Every template is blank and works for any project, not only this lab.
+Every template is blank and works for any project, not only this lab,
+with one exception. `library-readme-template.md` is written for
+Copperwind's shared library and its two user groups. An own-project
+student renames those groups to fit the project and keeps the rest.
 The only AI responses in the pack are the three captured sample
 outputs inside `toolkit-starter/prompt-library-v2-starter.md`. The pack
 ships no response a student is asked to produce. Students generate

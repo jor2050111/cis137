@@ -2,7 +2,8 @@
 
 Starter files for Skills Lab 2A: Fact-Check the Client Summary.
 Students open these in any text editor and never retype their
-contents.
+contents. The Chapter 1 README has steps for unzipping the pack and
+editing the worksheet on any device.
 
 ## Contents
 
@@ -31,10 +32,9 @@ summary is checked against. It is the only source for Part 3.
 the prompt a Deskside technician sent, then gives the chat assistant's
 response verbatim, between "Response begins" and "Response ends"
 markers. The response is a real capture, not written by the course
-author: a chat assistant from the course roster, run in a fresh
-conversation. Prompt 20 in
-`docs/execution-logs/chapter-02-responses.md` in the textbook
-repository records the tool and the date. Its formatting, including
+author. It came from the textbook author's test setup (not a roster
+product), run in a fresh conversation on October 21, 2026. The header of the summary file
+gives the tool and the date. Its formatting, including
 the hyphen bullets and bold labels, is exactly what the tool returned.
 
 ## Source and license

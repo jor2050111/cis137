@@ -58,7 +58,7 @@ I dispatch for a small trucking company. Sort each driver message below into one
 8. Lumper receipt is missing from the packet, do I still turn it in?
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. Delay
@@ -71,7 +71,7 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 8. Paperwork
 ```
 
-Eight messages, eight categories, no extra words. Most of the sorts are easy, which is the point: easy sorts at volume are where a tool saves minutes. Message 7 is the interesting one. A declined fuel card could be Paperwork, Other, or a problem that needs its own category. The model picked one. The dispatcher's category list should have decided it, so the gap belongs to her rule, not to the tool.
+Eight messages, eight labels from the four categories, no extra words. Most of the sorts are easy, which is the point: easy sorts at volume are where a tool saves minutes. Message 7 is the interesting one. A declined fuel card could be Paperwork, Other, or a problem that needs its own category. The model picked one. The dispatcher's category list should have decided it, so the gap belongs to her rule, not to the tool.
 
 Translation is pattern work too. A veterinary clinic's front desk asked for discharge instructions in Spanish, with the numbers kept exactly:
 
@@ -81,7 +81,7 @@ I work the front desk at a veterinary clinic. Translate these discharge instruct
 Give Biscuit one tablet of the pain medicine every 12 hours with food for 5 days. Keep the cone on until the stitches come out in 10 days. Call us at 602-555-0178 if the incision is red, swollen, or leaking.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Aquí está la traducción al español:
@@ -100,7 +100,7 @@ A credit union branch asked a chat assistant to make a call:
 I work at a credit union branch. A member who has banked with us for 11 years got a $35 overdraft fee after her payroll deposit arrived one day late. She is asking us to waive it. Should we waive the fee? Answer yes or no, and give your reason in two sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Yes, waive it.** An 11-year member with a delayed payroll deposit caused by timing outside her control is a strong case for goodwill, and a one-time $35 waiver costs far less than the loyalty and trust it preserves. Be sure to confirm that this isn't a pattern of overdrafts and that the deposit delay is verifiable, so the waiver stays consistent with your fee-reversal policy.
@@ -112,8 +112,8 @@ The answer sounds reasonable, and it may even match what a good manager would de
 
 Two studies make the strong-and-weak split concrete:
 
-* **Customer support.** Brynjolfsson, Li, and Raymond studied 5,179 customer support agents given an AI assistant (NBER Working Paper 31161, April 2023, revised November 2023, read October 21, 2026). Access to the tool raised issues resolved per hour by 14 percent on average. Novice and low-skilled agents gained 34 percent, and experienced agents saw "minimal impact."
-* **Consulting tasks.** Dell'Acqua and others ran an experiment with 758 knowledge workers on realistic consulting tasks ([Harvard Business School Working Paper 24-013](https://www.hbs.edu/faculty/Pages/item.aspx?num=64700), September 2023, read October 21, 2026). On 18 tasks inside what AI could do, workers with AI completed 12.2 percent more tasks, 25.1 percent faster, at higher quality. On one task chosen to sit outside it, they were 19 percent less likely to reach a correct answer than workers without AI.
+* **Customer support.** Brynjolfsson, Li, and Raymond studied 5,179 support agents at a company that rolled out an AI assistant in stages (NBER Working Paper 31161, April 2023, revised November 2023, read October 21, 2026). Access to the tool raised issues resolved per hour by 14 percent on average. Novice and low-skilled agents gained 34 percent, and experienced agents saw "minimal impact."
+* **Consulting tasks.** Dell'Acqua and others ran an experiment with 758 knowledge workers on realistic consulting tasks ([Harvard Business School Working Paper 24-013](https://www.hbs.edu/faculty/Pages/item.aspx?num=64700), September 2023, read October 21, 2026). On 18 tasks inside what AI could do, workers with AI completed 12.2 percent more tasks, 25.1 percent faster, at higher quality. On one task chosen to sit outside it, they were 19 percentage points less likely to reach a correct answer than workers without AI.
 
 The second team's title names the pattern a "jagged technological frontier": AI helps on some tasks and hurts on others that look just as hard. You cannot tell which side a task sits on by looking at it. You find out by trying it on your own work and counting, which is what Section 9.2 sets up.
 
@@ -142,6 +142,19 @@ The second team's title names the pattern a "jagged technological frontier": AI 
 4. **Risk:** what could go wrong beyond a single error, which rule it touches, and the control that keeps it in check.
 5. **Workforce impact:** what changes for the people who do the work now.
 
+The pilot feeds all five factors, and the factors feed one decision:
+
+```mermaid
+flowchart TD
+    accTitle: From a pilot to a decision
+    accDescr: A pilot supplies evidence for five factors: cost, time saved, error cost, risk, and workforce impact. Together they lead to one recommendation: adopt, extend the pilot, or decline.
+    A[Pilot, measured in<br>counts and minutes] --> B["1. Cost<br>2. Time saved<br>3. Error cost<br>4. Risk<br>5. Workforce impact"]
+    B --> C{Recommend}
+    C --> D[Adopt]
+    C --> E[Extend<br>the pilot]
+    C --> F[Decline]
+```
+
 **Error cost** is what one mistake costs if it gets through: money, the time to repair it, a client's trust, or a legal claim. It is not how often errors happen. A typo in a reminder costs almost nothing. A wrong refund rule can cost a lawsuit. **Workforce impact** is what an AI use changes for the people doing the work: their tasks, their workload, the skills they need, who answers for an error, and whether any job is at risk. **Augmentation** is the case where AI takes over part of a task and the person keeps the job, the judgment, and the accountability. A use that replaces the person is the other case, and a Use Evaluation says plainly which one is on the table.
 
 For risk, name the kind of rule the use touches, using Chapter 8's four kinds: law, policy, guidance, or ethics. A use that puts a client's data into a tool touches the AI Use Policy at once. The AI Use Policy from Chapter 8 has seven sections: Purpose, Approved tools, What never goes in, Review before use, Disclosure, Who to ask, and Review date. A risk paragraph names the section that must cover the use.
@@ -163,7 +176,7 @@ Score five factors in this order: cost, time saved, error cost, risk, workforce 
 Use only these numbers. If a factor needs a number I did not give, write "Missing:" and name it.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 # Use Evaluation: AI Session-Summary Drafting Tool
@@ -194,7 +207,7 @@ Real cases help you see the factors at full scale. Read them as evidence, with t
 
 **Case (worked): support agents with an AI assistant.** The customer support study in Section 9.1 is the closest published case to a help desk. Its agents resolved more issues per hour, and the abstract also reports better customer sentiment and higher employee retention. The gain went mostly to newer agents. That is a workforce impact worth naming: the tool helped less experienced people work like experienced ones. It studied thousands of agents, not a five-person team, so a small team still needs its own pilot.
 
-**Case (failed): a chatbot's invented refund rule.** In *Moffatt v. Air Canada*, 2024 BCCRT 149 (decided February 14, 2024, read October 21, 2026), a customer asked the airline's website chatbot about bereavement fares. The chatbot said the customer could apply for the bereavement fare retroactively, after booking. The airline did not permit retroactive applications. In effect, the tribunal wrote, Air Canada suggested the chatbot was "a separate legal entity that is responsible for its own actions." The tribunal called this "a remarkable submission" and wrote: "It should be obvious to Air Canada that it is responsible for all the information on its website." It ordered the airline to pay \$812.02. The money was small. The error cost was a public ruling, from a small-claims tribunal in British Columbia, that a business answers for what its chatbot tells customers. It binds no court in Arizona, but it is the principle to plan for whenever an AI drafts a first reply.
+**Case (failed): a chatbot's invented refund rule.** In *Moffatt v. Air Canada*, 2024 BCCRT 149 (decided February 14, 2024, read October 21, 2026), a customer asked the airline's website chatbot about bereavement fares. The chatbot said the customer could apply for the bereavement fare retroactively, after booking. The airline did not permit retroactive applications. In effect, the tribunal wrote, Air Canada suggested the chatbot was "a separate legal entity that is responsible for its own actions." The tribunal called this "a remarkable submission" and wrote: "It should be obvious to Air Canada that it is responsible for all the information on its website." It ordered the airline to pay \$812.02 in Canadian dollars. The money was small. The error cost was a public ruling, from a small-claims tribunal in British Columbia, that a business answers for what its chatbot tells customers. It binds no court in Arizona, but it is the principle to plan for whenever an AI drafts a first reply.
 
 ### Try It Yourself 9.2: One Factor at a Time 🛠️
 
@@ -236,7 +249,7 @@ How many businesses use AI? Ask a chat assistant first:
 What percentage of U.S. businesses use AI? Give one number and its source in two sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 About 18% of U.S. businesses report using AI in producing goods or services, according to the U.S. Census Bureau's Business Trends and Outlook Survey (BTOS), though the figure has been rising quickly and my knowledge may lag the latest release. Check census.gov/hfp/btos for the current reading.
@@ -244,12 +257,12 @@ About 18% of U.S. businesses report using AI in producing goods or services, acc
 
 The number and the description come from two different questions. In November 2025 the Census Bureau changed its question from AI use "in producing goods or services" to use "in any business function." A Federal Reserve note puts adoption at about 18 percent of firms at the end of 2025, which is the share under the new question. Under the older wording, the note's figures put the rate near 10 percent. As worded, the claim is Contradicted. With the question corrected, the number holds. The tool flagged that it might lag, which is the knowledge cutoff from Chapter 2 doing its job, but the flag did not catch the mix-up.
 
-Now look at the other numbers you will see for the same question, each read on October 21, 2026:
+Now look at the other numbers you will see for the same question, each read on October 21, 2026 unless the row says otherwise:
 
 | Number | Who published it | What it counted | When |
 | --- | --- | --- | --- |
 | 17 to 20 percent | U.S. Census Bureau story, May 26, 2026 | U.S. firms using AI in any business function, from a survey of firms of every size | December 2025 to May 2026 |
-| 58 percent | U.S. Chamber of Commerce, August 18, 2025 | Small businesses that say they use generative AI | 2025 survey |
+| 66 percent | U.S. Chamber of Commerce, October 2, 2026 (read December 16, 2026) | Small businesses that say they use AI, up from 58 percent in its 2025 report | 2026 survey |
 | 88 percent | Stanford HAI, 2026 AI Index (April 2026), citing McKinsey & Company's State of AI survey | Respondents to a global consulting firm's annual executive survey who say their organization uses AI in at least one business function | 2025 survey |
 | 41 percent | Federal Reserve note, April 3, 2026, citing the Real-Time Population Survey | Workers who use generative AI for work | November 2025 |
 | 78 percent | Same Federal Reserve note, citing the Survey of Business Uncertainty | Share of the labor force at firms that have adopted AI | November 2025 |
@@ -266,13 +279,13 @@ An **agent** is an AI system that takes actions toward a goal instead of only wr
 Are AI agents ready to run a small IT company's help desk on their own? Answer in three sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Not entirely: AI agents can reliably handle routine Tier-1 work like password resets, account unlocks, software how-tos, ticket triage, and knowledge-base lookups, but they still make confident mistakes and can be fooled by social engineering, which is risky when they hold admin permissions. Tasks involving hardware faults, network outages, security incidents, or ambiguous and unusual problems still need a human who can verify, take accountability, and exercise judgment. The best setup for a small company today is an AI-first help desk with clear permission limits, audit logs, and an easy escalation path to a human technician rather than fully autonomous operation.
 ```
 
-Run the five questions. Who says it? A model, with nothing to sell but also nothing to stand on. What was measured? Nothing: "reliably" has no count behind it. Is there a primary source? None was given. The verdict is Unverifiable, however sensible it sounds. Notice that the response still recommends a setup, which is a judgment it cannot back.
+Run the five questions. Who says it? A model, with nothing to sell but also nothing to stand on. What was measured? Nothing: "reliably" has no count behind it. Is there a primary source? None was given. Now split the response, because it holds two kinds of claim. "Agents can reliably handle routine Tier-1 work" is a claim some record could settle, such as a help desk's ticket logs with a stated success bar. No source was given, so it is Not in source, however sensible it sounds. "The best setup for a small company today" is a recommendation. No record could settle it, so it is Unverifiable. A missing source never makes a claim Unverifiable by itself (Chapter 7).
 
 !!! note "Trend check (verified October 2026)"
     Stanford HAI's 2026 AI Index reports that agents rose from 12 percent to about 66 percent task success on one benchmark of computer tasks. It adds that they "still fail roughly 1 in 3 attempts on structured benchmarks." A benchmark is someone else's test, not your pilot. Building and running agents is the work of CIS144, the next course in the certificate.
@@ -291,7 +304,7 @@ Chapter 1 defined multimodal tools, the ones that handle images and text togethe
 
 **Predict:** Find one claim about AI and work published this month, in a news story, an ad, or a post. Copy it word for word with its link and date. Predict the verdict it will earn: Holds, Contradicted, Not in source, or Unverifiable.
 
-**Run:** Answer the five claim questions in writing. Find and open the primary source the claim rests on, and quote the sentence that supports or fails to support it. Record the claim, the five answers, and your verdict in `evidence-log-template.md`.
+**Run:** Answer the five claim questions in writing. Find and open the primary source the claim rests on, and quote the sentence that supports or fails to support it. If the claim names no source and you cannot find one, say so, because that is evidence for your verdict. Record the claim, the five answers, and your verdict in `evidence-log-template.md`.
 
 **Explain:** Did the verdict match your prediction? In 1-2 sentences, explain which of the five questions did the most work.
 
@@ -315,15 +328,15 @@ Since this covers roughly the next five years, it fits your timeframe. Including
 
 A real report, a real publisher, three specific numbers, and no doubt anywhere.
 
-**Diagnose:** Before you touch the prompt, open the report (January 2025) and find the sentence the 92 million comes from. Name in one sentence what that number counts, and compare it with what her memo would say it counts.
+**Diagnose:** Before you touch the prompt, open the [report](https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf) (January 2025) and find the sentence the 92 million comes from. It sits in the report's second chapter, "Jobs outlook," under "Total job growth and loss." Name in one sentence what that number counts, and compare it with what her memo would say it counts.
 
-**Repair:** The three numbers hold. The cause does not. The report builds its figures from "the predictions shared by Future of Jobs Survey respondents," more than 1,000 employers, and the 92 million is churn from "structural labour-market transformation." Its key findings list five drivers: technological change, geoeconomic fragmentation, economic uncertainty, demographic shifts, and the green transition. So the 92 million is a forecast of change from all causes, not a count of jobs AI will eliminate. The same report does carry an AI line. In its section on technological change, it says trends in AI and information processing "are expected to create 11 million jobs, while simultaneously displacing 9 million others." That is what employers expect for 2025 to 2030, worldwide, before subtracting one from the other. The model skipped that line and reached for the headline. The repair adds one sentence that asks for a source that measured AI's effect, with what she needs to open it, and for the model's doubt. The sentence makes one requirement (a source the reader can open, plus its limits), so any change in the answer is credited to that sentence as a whole. That is the one change:
+**Repair:** The three numbers hold. The cause does not. The report builds its figures from "the predictions shared by Future of Jobs Survey respondents," more than 1,000 employers, and the 92 million is churn from "structural labour-market transformation." Its key findings list five drivers: technological change, geoeconomic fragmentation, economic uncertainty, demographic shifts, and the green transition. So the 92 million is a forecast of change from all causes, not a count of jobs AI will eliminate. The same report does carry an AI line. In its section on technological change, it says trends in AI and information processing "are expected to create 11 million jobs, while simultaneously displacing 9 million others." That is what employers expect for 2025 to 2030, worldwide, before subtracting one from the other. It still groups AI with information processing, and it counts jobs displaced, which is not the same as jobs eliminated. The model skipped that line and reached for the headline. The repair adds one sentence that asks for a source that measured AI's effect, with what she needs to open it, and for the model's doubt. The sentence makes one requirement (a source the reader can open, plus its limits), so any change in the answer traces to that sentence as a whole, as a lead from one run. That is the one change:
 
 ```text
 I am writing a memo to my manager about AI and jobs. Give me one statistic on how many jobs AI will eliminate in the next five years, in one sentence I can paste in. Use only a statistic whose source measured or forecast AI's effect specifically, name its publisher, title, and date so I can open it, and say what the number does not measure and how sure you are of it.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **Heads-up:** I don't know of a credible source that forecasts how many jobs AI will *eliminate* over the next five years. The closest AI-specific figure is an exposure estimate, so the sentence below is worded to avoid overclaiming.
@@ -337,12 +350,12 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 If your manager needs a number that actually says "eliminated," I'd recommend saying that no reliable AI-specific forecast exists and presenting this as an exposure estimate. Sources that give net job-loss figures, like the World Economic Forum's *Future of Jobs Report 2025* (January 2025), cover all causes of change, not AI alone, so they don't meet your AI-specific requirement.
 ```
 
-**Verify:** The answer makes two claims about sources, so run two checks. First, open the source it named. The firm's report page shows that title, with Briggs and Kodnani named in it, and a date of 26 March 2023. The firm's own article says the shifts "could expose the equivalent of 300 million full-time jobs to automation." Title, authors, date, and figure hold. Second, check the answer's last sentence against the report you opened in the Diagnose. It says that report covers "all causes of change, not AI alone." The report's AI line (9 million displaced, 11 million created) says otherwise, so that sentence is Contradicted. Its opening line, that it knows no credible forecast, misses the same line. The repair made the model careful about sources, and it still misread one it named. Asking for sources never replaces opening them. Her memo can say "exposed" with the Goldman Sachs source. With the WEF source, it can say employers expect AI and information processing to displace about 9 million jobs and create about 11 million worldwide by 2030. It cannot say AI will eliminate 92 million jobs.
+**Verify:** The answer makes two claims about sources, so run two checks. First, open the source it named. The firm's report page shows that title, with Briggs and Kodnani named in it, and a date of 26 March 2023. The firm's [own article](https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent) says the shifts "could expose the equivalent of 300 million full-time jobs to automation." Title, authors, date, and figure hold. Second, check the answer's last sentence against the report you opened in the Diagnose. It says the report's net figures cover "all causes of change, not AI alone." For the 92, 170, and 78 million, that holds. But the answer never mentions the report's narrower line (9 million displaced, 11 million created). That line groups AI with information processing and counts jobs displaced, so it does not settle "eliminate" either. The answer's opening, that it knows no credible forecast of jobs AI will eliminate, is defensible. It still missed the closest figure in a report it named. Asking for sources never replaces opening them. Her memo can say "exposed" with the Goldman Sachs source. With the WEF source, it can say employers expect trends in AI and information processing to displace about 9 million jobs and create about 11 million worldwide from 2025 to 2030. That window ends in 2030, not five years from today, so the memo says "by 2030." It cannot say AI will eliminate 92 million jobs.
 
 ### Quick Check 9.3 ✅
 
 1. A slide says "Nine in ten organizations now use AI." Apply the five claim questions to it, and write the one sentence you would add before the slide goes to a 30-person company.
-2. A vendor's sales email says its AI "resolves 80 percent of tickets." Write the two claim questions you would ask first, and say what answer would earn the verdict Unverifiable.
+2. A vendor's sales email says its AI "resolves 80 percent of tickets." Write the two claim questions you would ask first. Then decide whether the claim, with no source attached, earns Not in source or Unverifiable, and justify your answer with Chapter 7's definitions.
 
 ---
 
@@ -355,7 +368,7 @@ A use that pays off for one business still lands in a wider world. Five areas co
 | Area | One figure | Source and date | What it measured |
 | --- | --- | --- | --- |
 | Jobs | Employment of workers aged 22 to 25 in AI-exposed occupations stands 19 percent below where it would be had it kept pace with less-exposed peers. The same paper finds "no evidence of widespread, economy-wide job displacement." | Brynjolfsson, Chandar, and Chen, Stanford Digital Economy Lab, revised August 12, 2026 | Payroll records for millions of U.S. workers, through June 2026 |
-| Education | 26 percent of U.S. teens say they use one named chat assistant for schoolwork, up from 13 percent in 2023 | [Pew Research Center](https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/), January 15, 2025 | 1,391 teens aged 13 to 17, surveyed in fall 2024 |
+| Education | 26 percent of U.S. teens said they had used one named chat assistant for schoolwork, up from 13 percent in 2023 | [Pew Research Center](https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/), January 15, 2025 | 1,391 teens aged 13 to 17, surveyed in fall 2024 |
 | Misinformation | Concern about fake news rose 4 points, to 62 percent on average across markets | [Reuters Institute Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), June 16, 2026 | People's stated concern about what is real online, from 97,520 people in 48 markets. Not how much misinformation exists, and not AI-made content |
 | Access | 37 percent of U.S. firms with at least 250 employees use AI, against less than 20 percent of firms with four or fewer | U.S. Census Bureau story, May 26, 2026 | A survey of U.S. firms, December 2025 to May 2026 |
 | Energy | Data centers used about 415 terawatt-hours in 2024, around 1.5 percent of the world's electricity, projected to reach about 945 by 2030 | International Energy Agency, *Energy and AI*, April 10, 2025 | All data centers, with AI named as the main driver of growth |
@@ -368,7 +381,7 @@ Here is the energy question asked of a chat assistant, and checked against the s
 How much electricity does AI use worldwide? Give one number and its source in two sentences.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Data centers, which host AI along with other computing, used about 415 terawatt-hours of electricity worldwide in 2024, roughly 1.5% of global electricity demand, according to the International Energy Agency's 2025 "Energy and AI" report. AI's exact share of that total isn't precisely measured, though the IEA projects data center demand could reach about 945 TWh by 2030, with AI a major driver.
@@ -425,7 +438,7 @@ Evidence, all from our two-week pilot log unless marked: 4 tutors; about 120 sum
 Use only these numbers, and keep it under 300 words. Leave the date as "Date: (today)".
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **To:** Center Owner
@@ -444,7 +457,7 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 **Next step:** Extend the pilot another two weeks with all 4 tutors. Require a tutor review of each draft, and log edit time, rewrite time, and errors. I will bring you the results for a final decision.
 ```
 
-The first sentence recommends, and the time-saved projection is labeled as a projection. Four things miss. The full memo runs 325 words by a word counter, header lines included, against a 300-word limit. The Risk and Workforce impact paragraphs (cut above) name no source. A few lines add what the facts never gave: "Tutors caught both," a "[Your name]" blank, and, in the cut Risk paragraph, a review rule for "the tutor who ran the session." Error cost gives a rate again, as the Use Evaluation did, so the manager still has to write what one error costs. The draft saves time, and the manager still edits before it reaches the owner.
+The first sentence recommends, and the time-saved projection is labeled as a projection. Four things miss. The full memo runs 325 words by a word counter, header lines included, against a 300-word limit. The Risk and Workforce impact paragraphs (cut above) name no source. A few lines add what the facts never gave: "Tutors caught both," a "[Your name]" blank, and, in the cut Risk paragraph, a review rule for "the tutor who ran the session." Error cost does name a cost, lost trust, which is fair. But it cites the pilot log, and the pilot never measured trust. The manager should label it a possible cost and keep it apart from the 2-of-30 rate. The draft saves time, and the manager still edits before it reaches the owner.
 
 ### Quick Check 9.4 ✅
 
@@ -473,7 +486,7 @@ See course glossary for full definitions
 
 * Use Evaluation, error cost, workforce impact, augmentation, pilot (Section 9.2)
 * agent, on-device AI (Section 9.3)
-* misinformation (Section 9.4)
+* Memo, misinformation (Section 9.4)
 
 ### Retrieval Practice
 
@@ -491,7 +504,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Deliver the Memo to Copperwind's owner and Mei Lin on whether Deskside should adopt an AI assistant for first replies. Build it from the pilot's numbers, the technicians' notes, a Use Evaluation, and outside evidence you checked.
 
-**Starter files:** Provided files in `assets/code/chapter-09/` from the course data pack: `skills-lab-9a-worksheet.md` (your answer file), `deskside-pilot-numbers.txt` (Mei Lin's report on the two-week pilot), `technician-notes.txt` (five anonymous notes from Deskside technicians), `use-evaluation-sheet.md`, `evidence-log-template.md`, and `memo-template.md`. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Provided files in `assets/code/chapter-09/` from the course data pack: `skills-lab-9a-worksheet.md` (your answer file), `deskside-pilot-numbers.txt` (Mei Lin's report on the two-week pilot), `technician-notes.txt` (five anonymous notes from Deskside technicians), `use-evaluation-sheet.md`, `evidence-log-template.md`, and `memo-template.md`. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
 
 ### Part 1: Foundation (Aligns with Objective 9.1)
 
@@ -516,10 +529,10 @@ Work in `skills-lab-9a-worksheet.md`, which has a space for every task below. Re
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Quote the rating and the number from your `use-evaluation-sheet.md` that decided your recommendation, and the prompt log entry behind it. Using `deskside-pilot-numbers.txt`, explain why that factor outweighed the others, and name the result in an extended pilot that would flip your recommendation.
+1. Quote the rating and the number from your `use-evaluation-sheet.md` that decided your recommendation, and the line of your Part 2 Task 5 check that confirmed or challenged it. Using `deskside-pilot-numbers.txt`, explain why that factor outweighed the others, and name the result in an extended pilot that would flip your recommendation.
 2. Quote the counts and the worst finding from your Part 2 Task 5 audit. Explain whether the chat assistant's check changed any number in your Memo, and what your audit says about using an AI tool to check an evaluation of an AI tool.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-9a-lastname.md`. Keep every answer under its task heading, with your filled Use Evaluation sheet, evidence log, and Memo pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-9a-lastname.md`. Keep every answer under its task heading, with your filled Use Evaluation sheet, evidence log, and Memo pasted into their sections. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end.
 
 ### Rubric: Skills Lab 9A
 
@@ -540,7 +553,7 @@ attached to this lab for the values that apply to you.
 
 2. **Apply:** A hotel front desk wants AI to draft replies to booking emails. It handles about 150 a week at about 5 minutes each. Write the five factor headings of a Use Evaluation for this use, and under each one name the number the hotel's pilot must collect.
 
-3. **Analyze:** A regional bus agency's press release says its AI trip planner "answers 9 out of 10 rider questions correctly." The release gives no sample size, no date range, and no definition of correct. Analyze the claim with the five claim questions, and say which verdict it earns and what would move it.
+3. **Analyze:** A regional bus agency's press release says its AI trip planner "answers 9 out of 10 rider questions correctly." The release gives no sample size, no date range, and no definition of correct. Analyze the claim with the five claim questions. Say which verdict it earns under Chapter 7's definitions, and what record would move it to Holds or Contradicted.
 
 4. **Evaluate:** A county recorder's office wants an AI chat assistant on its website to answer residents' questions about filing deadlines, with no staff review. Its pilot found 2 wrong deadlines in 100 answers. Decide whether the office should adopt, extend the pilot, or decline. Defend your decision with the error cost factor and the tribunal case in Section 9.2, and name the one change that would most change your answer.
 
@@ -560,3 +573,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now judge where AI fits, score a use from a pilot, check a claim against its source, and put the answer in a memo a manager can act on. Part IV turns from whether to use AI to which tool to use. Chapter 10 surveys and compares AI platforms with stated criteria, and the Use Evaluation comes with you.
+
+**Still open:** Nobody knows which jobs will look different in five years, and that includes the people selling a forecast. Which part of the work you want to do would you gladly hand over? Which part would you fight to keep?

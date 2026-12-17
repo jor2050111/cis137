@@ -32,7 +32,8 @@ Inventory
 
  A. Ticket routing. Our ticketing system reads the subject line
     against a table we wrote: if it contains "VPN" or "Wi-Fi," the
-    ticket goes to Network Ops, otherwise to Deskside.
+    ticket goes to Network Ops to fix, otherwise to Deskside. (Deskside
+    still sends the first reply on every ticket.)
 
  B. The camera at our warehouse door. It reads the license plate on
     every delivery truck and logs the arrival time, including plates
@@ -55,6 +56,11 @@ Inventory
 
  H. The server monitoring dashboard. It sends an alert when any
     server's disk passes 90 percent full.
+
+One more thing. Last week a vendor's sales rep told me their new AI
+help desk tool "will answer every client ticket on its own by next
+year." I would like your read on that claim before anyone pitches it
+to me again.
 
 Thanks,
 Mei Lin

@@ -63,19 +63,27 @@ The shared framework lives in `docs/blooms-taxonomy-reference.md`
 Language and tool rules the core delegates to the course guide.
 
 * **Code fence identifiers:** `text` for every prompt, every sample
-  response, every transcript excerpt, and every diagram. The book has
-  no executable code, so no `python`, `html`, `bash`, or other
-  language fence appears in a chapter. The structure checker fails on
-  one.
+  response, and every transcript excerpt. The book has no executable
+  code, so no `python`, `html`, `bash`, or other language fence appears
+  in a chapter. The structure checker fails on one.
+* **Diagrams:** one `mermaid` fence per chapter, the way CIS105 does
+  it. Each opens with `accTitle` and `accDescr`, and the text beside it
+  says the same thing. Draw it top-down and no more than three boxes
+  wide, so a phone can show it. Put two answers in one box before you
+  add a fourth column. A `text` fence may hold a step list that reads
+  in order, never boxes or columns.
+* **The open question:** each chapter ends with one "**Still open:**"
+  paragraph, after Looking Ahead (or the Course Conclusion). It asks
+  something the field has not settled, and it has no answer key.
 * **Prompt and response layout:** a worked example shows the prompt in
   one `text` fence, then a one-line label ("Sample response (captured
-  from a chat assistant, October 2026). Your output will differ:"),
+  from a chat assistant, October 2026). Your output may differ:"),
   then the response in a second `text` fence. Trim a long response
   with `[...]` on its own line. Flagship examples carry `[Step k: ...]`
   decision labels inside the prompt fence.
 * **Real output only:** every sample response and every Fix It output
-  is captured from a real run of a tool on the roster. Record the
-  tool, the date, and the full response in
+  is captured from a real run. Record the
+  tool, the model, the date, and the full response in
   `docs/execution-logs/chapter-NN-responses.md`. Never invent, edit,
   or "improve" a response. If a response is too long, trim it and mark
   the cut.

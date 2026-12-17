@@ -11,7 +11,8 @@ Date:
 Subject:
 
 (Recommendation, in the first sentence: adopt, extend the pilot, or
-decline. One more sentence may give the main reason.)
+decline. Chapter 11 adds a fourth: no AI here. One more sentence may
+give the main reason.)
 
 Cost: (the number and its source)
 

@@ -20,8 +20,8 @@ The response is below, exactly as it came back, including its
 formatting and its notes at the end. Audit it against
 copperwind-facts-sheet.txt before anyone posts it.
 
-Tool: the pilot chat assistant (the README says where the tool and
-date are recorded).
+Tool: the pilot chat assistant. Captured: October 21, 2026, in a fresh
+conversation.
 
 ----- Response begins -----
 # Deskside Technician (Full-Time)

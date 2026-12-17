@@ -30,7 +30,7 @@ Copy this block once for each version, in order.
 * Builds on version:
 * Diagnosis (the criterion that failed, and the strategy you chose to
   fix it):
-* Tool and date:
+* Tool, model, and date:
 * Prompt (full text):
 
 * Response (pasted exactly):

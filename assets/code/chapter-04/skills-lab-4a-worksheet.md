@@ -2,9 +2,12 @@
 
 Rename this file `skills-lab-4a-lastname.md` and type your answers
 under each task. Keep the headings. Wherever a task asks for a prompt
-or a response, paste it exactly as it appeared, with the tool you used
+or a response, paste it exactly as it appeared, with the tool you used, the model,
 and the date. The tickets in `deskside-ticket-samples.txt` are
-fictional, so you may paste them into a chat assistant.
+fictional, but practice the work habit anyway: replace each ticket's
+names and private details with slots before it goes into a tool. For
+every fresh conversation, turn off memory or use a temporary chat, and
+note it if your tool has neither.
 
 ## Part 1: Foundation
 
@@ -14,12 +17,12 @@ Read `deskside-ticket-samples.txt` in full before you write a prompt.
 
 Before you send any prompt, write your privacy plan in two columns. In
 the first, list what a prompt card may carry. In the second, list each
-kind of detail in the tickets that must stay out of every card, and
-the slot that replaces it (such as `[client name]`). Name the rule
+kind of detail in the tickets that must stay out of every card and
+every prompt, and the slot that replaces it (such as `[client name]`). Name the rule
 from Chapter 1, or the principle from Chapter 3, behind each item that
 stays out.
 
-| May go on a prompt card | Stays out of every card (the slot that replaces it, and the rule or principle behind it) |
+| May go on a prompt card | Stays out of every card and prompt (the slot that replaces it, and the rule or principle behind it) |
 | --- | --- |
 |  |  |
 |  |  |
@@ -45,11 +48,12 @@ Ticket you chose:
 
 ### Part 1, Task 3: The five-part prompt, sent
 
-Assemble the five lines into one prompt, paste the ticket in place of
-its slot, and send it. Paste the prompt and the response with the tool
-and the date.
+Assemble the five lines into one prompt. Paste the ticket in place of
+its slot, with its names and private details replaced as your plan
+says, and send it. Paste the prompt and the response with
+the tool, the model, and the date.
 
-Prompt (tool, date):
+Prompt (tool, model, date):
 
 Response:
 
@@ -81,15 +85,15 @@ it.
 
 Job:
 
-Prompt as your chosen type (tool, date):
+Prompt as your chosen type (tool, model, date):
 
 Response:
 
-Prompt as the runner-up type (tool, date):
+Prompt as the runner-up type (tool, model, date):
 
 Response:
 
-If neither type was a question, the job sent as a question (tool, date):
+If neither type was a question, the job sent as a question (tool, model, date):
 
 Response:
 
@@ -117,7 +121,7 @@ rule every answer must follow. Then ask two Deskside questions drawn
 from the tickets, in the same conversation. Paste all three turns, and
 record whether each rule held on both answers.
 
-Turn 1, your standing instructions (tool, date):
+Turn 1, your standing instructions (tool, model, date):
 
 Response 1:
 
@@ -144,8 +148,10 @@ Build library v1: three to five prompt cards in the
 `prompt-card-template.md` format, covering at least three of the six
 ticket types in `deskside-ticket-samples.txt`. Every card labels its
 five parts and uses slots in place of private details. At least one
-card is few-shot, with two examples you wrote yourself. Leave
-Strategies used blank, because Chapter 5 fills it.
+card is few-shot, with two examples you wrote yourself. Pick a ticket
+type where a good reply asks for missing facts or confirms the next
+step, so your examples need no troubleshooting steps you would have to
+invent. Leave Strategies used blank, because Chapter 5 fills it.
 
 Copy the eight fields of `prompt-card-template.md` once for each card.
 
@@ -157,7 +163,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 #### Card 2
@@ -168,7 +174,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 #### Card 3
@@ -179,7 +185,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 #### Card 4 (optional)
@@ -190,7 +196,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 #### Card 5 (optional)
@@ -201,7 +207,7 @@ Copy the eight fields of `prompt-card-template.md` once for each card.
 * Example input:
 * Good output looks like (two or three criteria):
 * Strategies used (Chapter 5):
-* Last run (tool, date):
+* Last run (tool, model, date):
 * Notes (what to watch, what it gets wrong):
 
 Which card is few-shot:
@@ -217,7 +223,7 @@ Repeat this block for each card.
 
 #### Card 1 run
 
-Prompt as sent (tool, date):
+Prompt as sent (tool, model, date):
 
 Response:
 
@@ -229,7 +235,7 @@ Response:
 
 #### Card 2 run
 
-Prompt as sent (tool, date):
+Prompt as sent (tool, model, date):
 
 Response:
 
@@ -241,7 +247,7 @@ Response:
 
 #### Card 3 run
 
-Prompt as sent (tool, date):
+Prompt as sent (tool, model, date):
 
 Response:
 

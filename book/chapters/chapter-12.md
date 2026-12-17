@@ -55,7 +55,7 @@ I'm a student worker on the help desk of a university housing office. Our help r
 Fill in a Requirements Sheet for this problem, with these fields in this order: The problem (one sentence); Who is affected; Inputs (what goes in, what never goes in); Output required (shape, length, audience); Must-pass criteria; Constraints (cost, privacy, time, accessibility); The no-AI option (what doing it without AI costs). Do not name any tool.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -77,7 +77,7 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 - Cheaper middle options exist, such as shared inbox rules, filters on keywords like "Wi-Fi" or "password," or a request form with a required category dropdown. These need no AI and avoid sending resident data anywhere, so they should be compared against the AI option.
 ```
 
-The draft named no tool and kept all seven fields in order. Its best line is the last one: inbox rules or a request form with a required category "need no AI and avoid sending resident data anywhere." That is the no-AI option doing its job, and the student will test it. The draft also proposed things nobody gave it. It suggested "at least 50 past emails" and "90% or higher agreement." This course keeps counts, so if she keeps that criterion it becomes "at least 45 of 50 labels match my supervisor's." It said resident information falls under student-records law "such as FERPA." Chapter 8 showed what FERPA covers, but whether these emails are education records is for the university's privacy office to rule. The draft itself says that office must approve any tool before real emails go in. A drafted sheet is a list of proposals. You keep, rewrite, or cut each one, and the sheet you keep is yours.
+The draft named no tool and kept all seven fields in order. Its best line is the last one: inbox rules or a request form with a required category "need no AI and avoid sending resident data anywhere." That is the no-AI option doing its job, and the student will test it. A hosted form still stores answers somewhere, so she checks where. The draft also proposed things nobody gave it. It suggested "at least 50 past emails" and "90% or higher agreement." This course keeps counts, so if she keeps that criterion it becomes "at least 45 of 50 labels match my supervisor's." It said resident information falls under student-records law "such as FERPA." Chapter 8 showed what FERPA covers, but whether these emails are education records is for the university's privacy office to rule. The draft itself says that office must approve any tool before real emails go in. A drafted sheet is a list of proposals. You keep, rewrite, or cut each one, and the sheet you keep is yours.
 
 ### Try It Yourself 12.1: Your Scenario, Your Definition of Done 🛠️
 
@@ -117,7 +117,7 @@ Constraints: Never print a password or a command. If a step needs a fact I did n
 Review plan: The office manager checks every step against these inputs before the first rotation.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 QUARTERLY SHARED ADMIN PASSWORD ROTATION RUNBOOK
@@ -156,14 +156,27 @@ Four pass, one partly passes, and one fails. The three ASK lines (steps 3, 12, a
 
 ### The Verification Trail
 
-A result nobody can retrace is a claim, not evidence. The **Verification Trail** is the project's evidence pack a colleague can retrace. It holds the Requirements Sheet, the Work Orders, the prompt log, the Audit Reports, the Refinement Logs, and the Selection Decision. Its README says where each lives and what was checked by a person. The test is simple. Could a colleague start from your headline number and reach the run behind it without asking you a question?
+A result nobody can retrace is a claim, not evidence. The **Verification Trail** is the project's evidence pack a colleague can retrace. It holds the Requirements Sheet, the Work Orders, the prompt log, the Audit Reports, the Refinement Logs, and the Selection Decision. It ends with the final deliverable, the version the stakeholder receives after your edits and checks. Its README says where each lives and what was checked by a person. The test is simple. Could a colleague start from your headline number and reach the run behind it without asking you a question?
+
+Read the trail backward, from the number on your slide to the run that produced it:
+
+```mermaid
+flowchart TD
+    accTitle: Tracing a headline number back to its run
+    accDescr: Start from the headline number in the presentation. The Selection Decision says where the number was used. The Audit Report shows the counts behind it. The prompt log holds the exact run. The Work Order and the Requirements Sheet show what the run was asked to do.
+    A[Headline number] --> B[Selection Decision]
+    B --> C[Audit Report:<br>the counts]
+    C --> D[Prompt log:<br>the exact run]
+    D --> E[Work Order]
+    E --> F[Requirements Sheet]
+```
 
 The README carries the most weight, because it records what a person checked. Here is how two rows of the office manager's README could read after her check:
 
 | Piece | File name and where it lives | What it holds | What a person checked (who, when, against what) |
 | --- | --- | --- | --- |
 | Work Order 1 | `work-order-1-runbook.md`, in the project folder | The runbook Work Order and its scored first run | The office manager checked all 16 steps against the inputs: four checks pass, one partly, and the 250-word limit fails at 263 words |
-| Prompt log | `prompt-log.md`, entries 1-2, in the project folder | The prompt and the response, pasted exactly, with the tool and the date | The office manager confirmed each entry matches what she sent and received |
+| Prompt log | `prompt-log.md`, entries 1-2, in the project folder | The prompt and the response, pasted exactly, with the tool, the model, and the date | The office manager confirmed each entry matches what she sent and received |
 
 Her README also has a "What nobody checked" line: whether the contractor's sign-in test works the same way on each of the four devices. Saying where the checking stopped makes the rest of the trail easier to trust.
 
@@ -171,7 +184,7 @@ Her README also has a "What nobody checked" line: whether the contractor's sign-
 
 **Predict:** Choose one job in your project that an AI tool could do. Predict which acceptance criterion its first run will fail.
 
-**Run:** Fill `toolkit-lastname/work-order-template.md` for that job and send its fields as the prompt in a fresh conversation, leaving the Log field out of the prompt. Score each acceptance criterion Pass, Partly, or Fail, with a quote or a count as evidence. Paste the prompt, the response, and your scores into your prompt log. Then open `toolkit-lastname/verification-trail-readme-template.md` and fill the Work Order's row, including what you checked. Work Order 1 and the first row of your Verification Trail README are the artifacts.
+**Run:** Fill `toolkit-lastname/work-order-template.md` for that job, with only inputs the privacy rule in Section 12.1 allows. Send its fields as the prompt in a fresh conversation, leaving the Log field out. Score each acceptance criterion Pass, Partly, or Fail, with a quote or a count as evidence. Paste the prompt, the response, and your scores into your prompt log. Then open `toolkit-lastname/verification-trail-readme-template.md` and fill the Work Order's row, including what you checked. Work Order 1 and the first row of your Verification Trail README are the artifacts.
 
 **Explain:** Was your prediction right? In 1-2 sentences, explain which criterion a colleague would find hardest to check from your log alone, and what you would add so they could.
 
@@ -185,7 +198,7 @@ Her README also has a "What nobody checked" line: whether the contractor's sign-
 
 ## 12.3 Present It: Evidence and Limits
 
-The presentation is where a good project can undo itself. One line rounder than the log, and the person who decides stops trusting the rest. **The Presentation outline** keeps the talk tied to the trail. It has six parts, in this order:
+The presentation is where a good project can undo itself. One line rounder than the log, and the person who decides stops trusting the rest. The **Presentation outline** keeps the talk tied to the trail. It has six parts, in this order:
 
 1. **Audience:** who will hear it, what they decide, and what they already know.
 2. **The recommendation first:** what you recommend, in one or two sentences.
@@ -206,7 +219,7 @@ I work on the help desk of a university housing office. Tomorrow I recommend to 
 List the five questions my supervisor is most likely to ask. One line each, no answers.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 1. Is a sample of 24 emails, run twice, big enough to trust an accuracy of roughly 88–92%?
@@ -217,6 +230,8 @@ Sample response (captured from a chat assistant, October 2026). Your output will
 ```
 
 These are fair questions. Now place each one against the trail. Question 1 turns her counts into "roughly 88–92%," which she never wrote. She answers in counts and puts the small sample under The limits. Question 5 is answered if her ask names what the extra month will measure. Questions 2, 3, and 4 are "Not answered yet." Her log never says how the 24 emails were chosen. It has no by-hand time for those same 24 emails. And the privacy office has not yet approved real emails going in. She can time a by-hand sort before the talk. The other two go under The limits, stated plainly.
+
+Question 4 also exposes a lapse. Her own sheet required the privacy office's approval before real emails went in, and she ran 24 masked real emails first. Masking is not approval. She should have piloted on made-up emails until the office ruled, and her outline names the lapse under The limits.
 
 ### Fix It 12.1: The Results Slide 🔧
 
@@ -246,11 +261,11 @@ Two notes for tomorrow:
 If you want a shorter version: "AI sorted help emails at 88-92% accuracy in 10 minutes per batch."
 ```
 
-It reads well, it sounds sure, and every number in it comes from somewhere. Only the headline goes on the slide.
+It reads well, it sounds sure, and every number in it starts from the log. Only the headline goes on the slide.
 
 **Diagnose:** Put the headline beside the log excerpt. For each number and each claim in the headline, find the log line it rests on. Which pieces have a line that says the same thing, and which do not?
 
-**Repair:** Three pieces have no line behind them. "88-92% accuracy" turns two counts into a percentage, and it hides the 1 email the tool flagged unsure. "The one confusion to watch" is wrong, because Run 2 also put an Account email in Other. And "in ~10 minutes" leaves out the 15 minutes of removing names first. The tool's own notes say so, but the notes never reach the slide. The repair adds one sentence after "Make it punchy and confident." That sentence makes one requirement (the log is the only source), so any change in the headline is credited to it. That is the one change:
+**Repair:** Three pieces have no line that says the same thing. "88-92% accuracy" turns two counts into a percentage, and it hides the 1 email the tool flagged unsure. "The one confusion to watch" is wrong, because Run 2 also put an Account email in Other. And "in ~10 minutes" leaves out the 15 minutes of removing names first. The tool's own notes say so, but the notes never reach the slide. The repair adds one sentence after "Make it punchy and confident." That sentence makes one requirement (the log is the only source), so a change in the headline points to it. That is the one change:
 
 ```text
 Build the headline only from the counts and times in the log, stated exactly as the log gives them, with no percentage and no word the log does not support.
@@ -258,7 +273,7 @@ Build the headline only from the counts and times in the log, stated exactly as 
 
 The log excerpt below it stayed the same.
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 **21 and 22 of 24 help emails labeled correctly in two runs, about 10 minutes per run**
@@ -279,7 +294,7 @@ A plumbing contractor's dispatcher ran a three-week pilot of an AI tool that dra
 * It has the six parts in order, with the recommendation first.
 * Every evidence line traces to the facts above, with none added, and counts stay counts.
 * The limits name at least the two things the pilot did not measure.
-* The ask is one action, with who decides.
+* The ask is one action, with who takes it.
 * Each expected question says whether the evidence answers it.
 
 Paste your prompt and the response into your prompt log, and score each criterion pass or fail with a quote or a count. Then fill `toolkit-lastname/presentation-outline-template.md` for the dispatcher, fixing every failure. That filled outline is the artifact, and it is the model for your project's outline.
@@ -299,7 +314,7 @@ Recommendation: extend the pilot one month, with a dispatcher checking every tex
 Use only these facts. Keep counts as counts, with no percentages. Under The limits, name what the log cannot support. Under Questions you expect, say for each one whether the evidence answers it.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -326,7 +341,7 @@ What the log cannot support:
 [...]
 ```
 
-The limits are the strongest part. Both unmeasured items are there, and "60 of roughly 450" is arithmetic the outline shows (about 150 a week over three weeks). The one sum it added, "\$40 a month for our 2 dispatchers," holds. Two lines go past the facts. The Audience line says the owner is "not a technical person" and cares about "three things," and the facts said nothing about the owner. And "Is customer information protected? **Yes, for the pilot.**" claims more than the log shows. The log says what went into the tool. It says nothing about what the vendor keeps, because nobody read the data policy. The honest answer is "Partly." The full response runs 644 words, which a five-minute talk can use as notes but not as a script.
+The limits are the strongest part. Both unmeasured items are there, and "60 of roughly 450" is arithmetic the outline shows (about 150 a week over three weeks). The one sum it added, "\$40 a month for our 2 dispatchers," holds. Two lines go past the facts. The Audience line says the owner is "not a technical person" and cares about "three things," and the facts said nothing about the owner. And "Is customer information protected? **Yes, for the pilot.**" claims more than the log shows. The log says what went into the tool. It says nothing about what the vendor keeps, because nobody read the data policy. The honest answer is "Partly." Read aloud, its 644 words would fill the whole five minutes, so it works as notes, not a script.
 
 ### Quick Check 12.3 ✅
 
@@ -347,7 +362,7 @@ A reflection answers three questions: what AI did well, what it got wrong, and w
 Write a 120-word reflection for my AI project: I used an AI tool to sort help emails for a university housing office's help desk. Cover what the AI did well, what it got wrong, and what I would do differently.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 For this project, I used an AI tool to sort incoming help emails for a university housing office's help desk. The AI performed well at identifying common categories, such as maintenance requests, roommate conflicts, and billing questions, and it processed large batches far faster than I could by hand. However, it struggled with emails that combined multiple issues or used vague, emotional language, and it sometimes marked urgent safety concerns as routine. It also misread housing-specific terms like "RA" and "move-in window." Next time, I would give the AI clearer category definitions and examples, add an urgent-priority flag, and have a staff member review uncertain or high-risk messages. Testing on a small sample first would help me catch errors early.
@@ -369,13 +384,13 @@ Masking check: on my first pass I missed one room number in email 17. My supervi
 Time per run, including my check: about 10 minutes. Removing names and room numbers first: about 15 minutes.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 The AI sorted emails more accurately than the inbox's keyword rules. It got 21 of 24 correct in Run 1 and 22 of 24 in Run 2, compared with 17 of 24 for the keywords, which sent seven emails to Other. In Run 1 it flagged one email as unsure. However, it made mistakes: it labeled Wi-Fi emails as Hardware in both runs (three times total), and in Run 2 it labeled an Account email as Other. Run 2 flagged nothing unsure despite two errors. Next time, I would keep my supervisor checking every label, and I would review the masking more carefully, since I missed a room number in email 17 on my first pass (caught by my supervisor).
 ```
 
-Every count holds, including the total of three Wi-Fi emails labeled Hardware (two in Run 1, one in Run 2), and it runs exactly 120 words. Its sharpest line is one she might have missed: "Run 2 flagged nothing unsure despite two errors." That is a weakness of current AI worth naming in any presentation. The tool sorted 24 emails with 21 and then 22 right, and it can be wrong without warning. The last sentence is different in kind. "What I would do differently" is a decision, and the log cannot make it. The draft's choices are sensible, but she keeps them only if she means them. A full reflection also says what changed for the people doing the work. Here, sorting time turned into masking, checking, and logging time, and a person still checks every label: her supervisor during the pilot, and the student worker on shift after it.
+Every count holds, including three Wi-Fi-as-Hardware labels across the runs (two in Run 1, one in Run 2), which may be fewer than three different emails. It runs exactly 120 words. Its sharpest line is one she might have missed: "Run 2 flagged nothing unsure despite two errors." That is a weakness of current AI worth naming in any presentation. The tool sorted 24 emails with 21 and then 22 right, and it can be wrong without warning. The last sentence is different in kind. "What I would do differently" is a decision, and the log cannot make it. The draft's choices are sensible, but not hers. She uses the draft to check her counts and writes the reflection herself. A full reflection also says what changed for the people doing the work. Here, sorting time turned into masking, checking, and logging time, and a person still checks every label: her supervisor during the pilot, and the student worker on shift after it.
 
 ### The Ethics Statement
 
@@ -402,7 +417,7 @@ Facts:
 * The student worker on shift checks every label before an email is forwarded. My supervisor approves the process.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -419,7 +434,7 @@ I did not run a paired prompt test, so I have not checked for differences in how
 The student worker on shift checks every label before an email is forwarded, so a person reviews each tool decision. My supervisor approves the process, and I am responsible for the prompt, the category definitions, and the data preparation.
 ```
 
-Most of it is faithful, and the Bias section names the gap honestly, which is what the section asks when no test was run. Three lines need her attention. "So no identifying details were processed" claims more than the facts: she removed names and room numbers, and an email can carry other identifiers, such as a phone number. Ownership says who wrote what but names no license, because she never gave it the tool's terms of use. And the last clause of Accountability, "I am responsible for the prompt, the category definitions, and the data preparation," is not in her facts. It may be true. It is still hers to write, because accountability is the one section a tool cannot answer for.
+Most of it is faithful, and the Bias section names the gap honestly, which is what the section asks when no test was run. Three lines need her attention. "So no identifying details were processed" claims more than the facts: she removed names and room numbers, and an email can carry other identifiers, such as a phone number. Ownership says who wrote what but names no license, because she never gave it the tool's terms of use. Its last line also turns "I wrote" into "is mine," though the university, her employer, may claim work done on the job. And the last clause of Accountability, "I am responsible for the prompt, the category definitions, and the data preparation," is not in her facts. It may be true. It is still hers to write, because accountability is the one section a tool cannot answer for. She writes the statement she hands in herself, and its Privacy section names the early run.
 
 **Case: who answers when an AI tool is wrong.** In *Mata v. Avianca, Inc.*, No. 22-cv-1461 (S.D.N.Y. June 22, 2023, read October 21, 2026), two lawyers and their firm filed a court paper that cited opinions that did not exist. Its fake quotes and citations came from an AI chat tool. They kept standing by the fake opinions after the court questioned them. The judge wrote that "there is nothing inherently improper about using a reliable artificial intelligence tool for assistance." He also wrote that "existing rules impose a gatekeeping role on attorneys to ensure the accuracy of their filings." The court imposed a \$5,000 penalty and ordered letters to the client and to each judge falsely named as the author of a fake opinion. It is one federal trial court's order in one case. The rule it relied on first, Rule 11 of the Federal Rules of Civil Procedure, is about signing court papers, not about AI. That is the point for your Accountability section: it names a person or a role, never the tool. At Copperwind, it names the technician who sends each reply and the operations manager who signs the AI Use Policy.
 
@@ -445,7 +460,7 @@ The **Toolkit** is your personal AI toolkit, with a README. It holds the Tool Su
 | Use Evaluation and Selection Decision | Chapters 9 and 11 | Someone asks whether to adopt |
 | Ethics Statement | Chapter 12 | A project is about to be shared or used |
 
-The `toolkit-starter/` folder in this chapter's data pack holds a clean copy of every template, including the Refinement Log your library cards use and a starter prompt library. You copied it to `toolkit-lastname` in Try It Yourself 12.1, and every fill since then went into that copy. The starter stays clean for the next project. Your Comparison Matrices feed the Last tested line of each Tool Survey card. The README's most practical line is "Which tools I will use next week." On a home lab, that line might read: "A general assistant from my Tool Survey drafts the test plan for my VPN change. I check it with the Output Checklist."
+The `toolkit-starter/` folder in this chapter's data pack holds a clean copy of every template, including the Refinement Log your library cards use and a starter prompt library. You copied it to `toolkit-lastname` in Try It Yourself 12.1, and every fill since then went into that copy. The starter stays clean for the next project. Your Comparison Matrices feed the Last tested line of each Tool Survey card. The README also says when you re-test each tool. Its most practical line is "Which tools I will use next week." On a home lab, that line might read: "A general assistant from my Tool Survey drafts the test plan for my VPN change. I check it with the Output Checklist."
 
 ### Try It Yourself 12.5: Next Week's Tools 🛠️
 
@@ -453,7 +468,7 @@ The `toolkit-starter/` folder in this chapter's data pack holds a clean copy of 
 
 **Run:** Open `toolkit-lastname/toolkit-readme-template.md`. Fill the "Which tools I will use next week" table: each tool from your survey, the job, and the Toolkit file you will open first. Then fill "What never goes into a tool" with two examples from your own work. Those README lines are the artifact.
 
-**Explain:** Check your prediction against your survey cards. In 1-2 sentences, name a tool you left off the table and the field on its card that ruled it out, and say whether that was the field you predicted.
+**Explain:** Check your prediction against your survey cards. In 1-2 sentences, name a tool you left off the table and the field on its card that ruled it out, or say why every tool stayed. Say whether that was the field you predicted.
 
 ### Quick Check 12.4 ✅
 
@@ -480,6 +495,7 @@ See course glossary for full definitions
 
 * capstone, stakeholder (Section 12.1)
 * Verification Trail (Section 12.2)
+* Presentation outline (Section 12.3)
 * Ethics Statement, Toolkit (Section 12.4)
 
 ### Retrieval Practice
@@ -498,7 +514,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Deliver an AI solution for one scenario, the Copperwind capstone or your own IT project, with its Verification Trail, a presentation to its stakeholder, an Ethics Statement, and the Toolkit you keep.
 
-**Starter files:** Provided files in `assets/code/chapter-12/` from the course data pack: `skills-lab-12a-worksheet.md` (your answer file). The briefs are `capstone-brief-copperwind.txt` (Mei Lin's brief for the year-ahead recommendation) and `capstone-brief-own-project.txt` (what qualifies, the privacy rule, and the same artifacts for your own IT project). The `toolkit-starter/` folder holds one clean copy of every Toolkit template, including this chapter's four (`verification-trail-readme-template.md`, `ethics-statement-template.md`, `presentation-outline-template.md`, and `toolkit-readme-template.md`), plus a starter prompt library. Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The Copperwind files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. Files from your own project follow the privacy rule in its brief. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
+**Starter files:** Provided files in `assets/code/chapter-12/` from the course data pack: `skills-lab-12a-worksheet.md` (your answer file). The briefs are `capstone-brief-copperwind.txt` (Mei Lin's brief for the year-ahead recommendation) and `capstone-brief-own-project.txt` (what qualifies, the privacy rule, and the same artifacts for your own IT project). The `toolkit-starter/` folder holds one clean copy of every Toolkit template, including this chapter's four (`verification-trail-readme-template.md`, `ethics-statement-template.md`, `presentation-outline-template.md`, and `toolkit-readme-template.md`), plus a starter prompt library. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The Copperwind files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. Files from your own project follow the privacy rule in its brief. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file.
 
 ### Part 1: Foundation (Aligns with Objective 12.1)
 
@@ -506,32 +522,32 @@ Work in `skills-lab-12a-worksheet.md`, which has a space for every task below.
 
 1. Copy `toolkit-starter/` into a folder named `toolkit-lastname`, if you have not already, and do every fill in this lab in that copy. Choose your option and read its brief in full. If you choose your own IT project, write the three lines its brief asks for: the job, the stakeholder by role, and what will never go into a tool. Get your instructor's approval before you start Part 2.
 2. Before you send any prompt, write your privacy plan in two columns: what may go into a tool, and what stays out of every prompt. Give the reason for each item that stays out.
-3. Fill `toolkit-lastname/requirements-sheet-template.md` for your project, naming no tool. Write each must-pass criterion so a person can check it with a count or a yes or no.
-4. Fill `toolkit-lastname/tool-survey-card-template.md` for each tool you will consider, at least two, with every line that can change dated.
+3. Fill `toolkit-lastname/requirements-sheet-template.md`, naming no tool, with each must-pass criterion checkable with a count or a yes or no. For the Copperwind option, fill one sheet per job you run or decide, Job E included. For your own project, one sheet covers the project's job.
+4. Fill `toolkit-lastname/tool-survey-card-template.md` for each tool you will consider, at least two, with every line that can change dated. Write Last tested as "not yet" until your runs. If a second tool is not open to you, follow [If a Tool Is Not Open to You](../getting-started.md#if-a-tool-is-not-open-to-you).
 
 ### Part 2: Application (Aligns with Objectives 12.1 and 12.2)
 
-5. Write and run at least two Work Orders from `toolkit-lastname/work-order-template.md`. For the Copperwind option, choose two of Jobs A-D in the brief. Run each Work Order in a fresh conversation at least twice, and score each run against its acceptance criteria with counts.
+5. Write and run at least two Work Orders from `toolkit-lastname/work-order-template.md`. For the Copperwind option, choose two of Jobs A-D in the brief. Run each Work Order in a fresh conversation (memory off, or a temporary chat) at least twice, and score each run against its acceptance criteria with counts. Then update the Last tested line of each card you ran.
 6. Check each Work Order's best result with the checklist its acceptance criteria name. For any output that states facts, run the Accuracy Audit and fill `toolkit-lastname/audit-report-template.md`. When a run fails a criterion, change one thing, run again, and record it in `toolkit-lastname/refinement-log-template.md`.
 7. Fill `toolkit-lastname/selection-decision-template.md` for each job, with a Decision of adopt, extend the pilot, decline, or no AI here. For the Copperwind option, decide Job E without putting it into any tool, and give your reasons. For your own project, name the part of the job that stays with a person, and why.
-8. Fill `toolkit-lastname/verification-trail-readme-template.md` for your project: every piece, where it lives, and what a person checked. Complete "How to retrace one result" and "What nobody checked."
+8. Finish the deliverable your stakeholder receives. For the Copperwind option, that is the written recommendation with the five parts Mei Lin's brief lists, the pilot plan included. For your own project, it is the runbook, plan, or checklist after your edits and checks. Then fill `toolkit-lastname/verification-trail-readme-template.md`: every piece, the final deliverable included, where it lives, and what a person checked. Complete "How to retrace one result" and "What nobody checked."
 
 ### Part 3: Extension (Aligns with Objectives 12.1, 12.2, and 12.3)
 
-9. Fill `toolkit-lastname/presentation-outline-template.md` for your stakeholder (Mei Lin, for the Copperwind option), with every evidence line naming its Verification Trail file and log entry. Give the presentation in the format your instructor sets.
-10. Test one claim from your presentation against your log, the way Fix It 12.1 did. Quote the claim and the log lines behind it, mark it Holds or not, and rewrite it from the counts if it fails.
-11. Write a reflection of at most 200 words from your log. Name two things AI did well and two it got wrong, each with its log entry, one thing that changed for the people who do the work, and what you would do differently.
-12. Write your Ethics Statement in `toolkit-lastname/ethics-statement-template.md`, all five sections, naming the file or log entry behind each claim.
+9. Fill `toolkit-lastname/presentation-outline-template.md` for your stakeholder (Mei Lin, for the Copperwind option), with every evidence line naming its Verification Trail file and log entry.
+10. Before you present, test one claim from your outline against your log, the way Fix It 12.1 did. Quote the claim and the log lines behind it, and mark it Holds or not. If it fails, rewrite it from the counts and correct the outline.
+11. Write a reflection yourself, of at most 200 words, from your log. Name two things AI did well and two it got wrong, each with its log entry. If your log holds fewer than two misses, name each one and a limit you did not test. Add one thing that changed for the people who do the work, and what you would do differently.
+12. Write your Ethics Statement yourself in `toolkit-lastname/ethics-statement-template.md`, all five sections, naming the file or log entry behind each claim. Then give the presentation in the format your instructor sets, from the corrected outline, with the final deliverable and the Ethics Statement in hand.
 13. Assemble your Toolkit in `toolkit-lastname`. Save your best Work Order prompt as a prompt card from `prompt-card-template.md`, and add it to `prompt-library-v2-starter.md` so your library holds it. Then fill `toolkit-readme-template.md`, including "Which tools I will use next week."
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Quote the presentation claim you tested in Part 3 Task 10 and the prompt log entries behind it. Explain whether it held, and how the result changed The limits in your outline.
-2. Quote the Decision line you are least sure of from your Selection Decisions, and the run counts behind it from your log. Judge whether that decision should stand, and name the Ethics Statement section that bears on it most.
+1. Quote the outline claim you tested in Part 3 Task 10 and the prompt log entries behind it. Explain whether it held, and how the result changed The limits in your outline.
+2. Quote the Decision line you are least sure of from your Selection Decisions, and the run counts behind it from your log. For a job you kept out of every tool, quote the logged reason instead. Judge whether that decision should stand, and name the Ethics Statement section that bears on it most.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-12a-lastname.md`. Keep every answer under its task heading, with your filled templates pasted into their sections. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Submit your Toolkit folder, `toolkit-lastname`, as a second deliverable (as a zip file if your course site asks for one).
+**Submission:** Submit your completed worksheet as one file named `skills-lab-12a-lastname.md`. Keep every answer under its task heading, with your filled templates pasted into their sections. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Submit your Toolkit folder, `toolkit-lastname`, as a second deliverable (as a zip file if your course site asks for one).
 
 ### Rubric: Skills Lab 12A
 
@@ -582,3 +598,5 @@ The Toolkit carries the five habits of the human in the loop:
 Mei Lin will walk into the owner's office with a recommendation she can defend, because every line traces to a run someone checked.
 
 The certificate goes further from here. CIS144 focuses on agentic systems and AI-driven data analytics: tools that take actions and work with data. CIS218 focuses on designing, integrating, and deploying AI solutions. Both build on the seat you now hold. A tool that acts on its own still needs someone to write the order, set the checks, and answer for the result.
+
+**Still open:** Go back to the answer you wrote at the end of Chapter 1. What would you change now? Then write one more line: what do you still not know about AI that bothers you, and what will you do about it first?

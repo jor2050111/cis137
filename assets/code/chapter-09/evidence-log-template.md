@@ -11,6 +11,20 @@ the court or tribunal that wrote the decision.
 | 2 |  |  |  |  |  |  |  |
 | 3 |  |  |  |  |  |  |  |
 
+## Lines instead of a table
+
+If a table is hard to edit with your screen reader or text editor,
+copy this block once per source and fill it in instead. You may use
+either layout.
+
+* Source (publisher, title, URL):
+* Date published:
+* Date you read it:
+* Primary source? (yes or no):
+* What it measured (who, how many, when):
+* What it found (quote the sentence):
+* How it applies to our case:
+
 ## One claim, checked
 
 * The claim, word for word, with where you found it and the date:

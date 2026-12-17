@@ -19,7 +19,7 @@ problem the library solves.*
 
 ## What is in it
 
-| Card name | Job | Who uses it (Deskside or outreach) | Last run (tool, date) | Status (in use, testing, or retired) |
+| Card name | Job | Who uses it (Deskside or outreach) | Last run (tool, model, date) | Status (in use, testing, or retired) |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 |  |  |  |  |  |
@@ -56,8 +56,8 @@ team's own work.*
 
 ## How to log a run
 
-*Where a teammate records the prompt, the tool, the date, the
-response, and the check.*
+*Where a teammate records the prompt, the tool, the model, the
+date, the response, and the check.*
 
 ## How to propose a change
 

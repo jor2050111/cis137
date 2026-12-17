@@ -55,7 +55,7 @@ The first strategy carries the most weight: the more the model knows, the less i
 Write a social media post for our landscaping company about our fall services.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 🍂 **Fall is the perfect time to give your lawn some love!** 🍂
@@ -82,7 +82,7 @@ The tool left a placeholder for the phone number, which helps. It still wrote a 
 Write a social media post for our landscaping company about our fall services. Facts: (1) fall overseeding with winter rye for Bermuda lawns, booking now for October 15 through November 15, (2) irrigation timer resets for cooler weather, (3) we are a two-person crew, so book early, (4) call or text 480-555-0186 to book.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 🍂 Fall is the perfect time to get your lawn ready! 🍂
@@ -106,7 +106,7 @@ Facts: (1) fall overseeding with winter rye for Bermuda lawns, booking now for O
 Do not add prices, discounts, or services that are not listed.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Fall is the perfect time to get your lawn and irrigation ready, Mesa neighbors! We're now booking winter rye overseeding for Bermuda lawns, with openings October 15 through November 15. We'll also reset your irrigation timer for cooler weather so your yard gets just the water it needs. We're a two-person crew, so book early to get a spot. Call or text 480-555-0186 to schedule.
@@ -122,7 +122,7 @@ Some jobs need a house style that is hard to describe and easy to show. A public
 Our public library branch sends short text-message reminders about events. Write the reminder for this event: a seed library swap, Thursday at 6 p.m. in the community room, free, and people should bring seeds in labeled envelopes.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Seed Swap this Thursday at 6 PM in the Community Room! Bring seeds in labeled envelopes to share and take new ones home. Free for all. See you there!
@@ -139,7 +139,7 @@ Sat 10am | Toddler Story Time | Children's area | Free, no sign-up
 Write the reminder for this event in the same style: a seed library swap, Thursday at 6 p.m. in the community room, free, and people should bring seeds in labeled envelopes.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Thu 6pm | Seed Library Swap | Community room | Free, bring seeds in labeled envelopes
@@ -197,7 +197,7 @@ See you Thursday!
 [Robotics Club]
 ```
 
-Every fact in the draft is right. Now picture pasting it into a group text.
+Every fact she gave is in the draft, plus one rule she never gave. Now picture pasting it into a group text.
 
 **Diagnose:** Before you touch the prompt, list everything the secretary must delete or retype before this message fits a group text. Then decide which of the five parts of a prompt would have told the tool where the message was going.
 
@@ -207,7 +207,7 @@ Every fact in the draft is right. Now picture pasting it into a group text.
 Let the members of our college robotics club know that Thursday's build night moved from 5 p.m. to 6:30 p.m. It is in the same room, and everyone should bring safety glasses. Format: one plain-text message for our club's group text, under 30 words, with no subject line and no bold or other formatting. Reply with the message only.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Robotics club: Thursday's build night moved from 5 p.m. to 6:30 p.m. Same room as before. Please bring your safety glasses. See you there!
@@ -219,7 +219,7 @@ What changed: one thing. The prompt gained a Format part, and the request above 
 
 ### Try It Yourself 5.2: Shape It for Where It Goes 🛠️
 
-**Predict:** Choose a message you send often that lands somewhere with a fixed shape, such as a group text, a form field, a spreadsheet row, or a calendar invite. Predict the shape a chat assistant will choose if your prompt has no Format part.
+**Predict:** Choose a message you send often that lands somewhere with a fixed shape, such as a group text, a form field, a spreadsheet row, or a calendar invite, with nothing private in it. Predict the shape a chat assistant will choose if your prompt has no Format part.
 
 **Run:** Send your request without a Format part, then add only a Format part and send it fresh. Copy `prompt-card-template.md` and fill four fields for the version that worked: Name, Job, Prompt (with `[Format]` labeled), and Good output looks like. Make at least one of your two or three criteria about shape.
 
@@ -242,7 +242,7 @@ C. U12 Rockets, Field 1, starting 6:30 p.m.
 Which requests can we approve as written? Check each request against each rule, one rule at a time, and show each check on its own line. Then give the final answer.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -263,7 +263,7 @@ Request A is the trap. It starts well before 6:30, and only the end time breaks 
 
 ### Quick Check 5.2 ✅
 
-1. You need the officers' names and email addresses from a page of meeting notes, pasted into a spreadsheet with three columns. Write the Format part of the prompt.
+1. You need each officer's name, role, and email address from a page of meeting notes, pasted into a spreadsheet with one column for each. Write the Format part of the prompt.
 2. Analyze what the youth sports response's written checks let you verify that a one-line answer would not, and name the one thing the checks cannot prove.
 3. A volunteer wants one prompt that reads 40 survey comments, finds themes, and writes a board memo. Break the job into stages with decomposition, and name what you check after each stage.
 
@@ -281,7 +281,7 @@ Chapter 4's Role part names who the model plays. A **persona** is a Role describ
 You are a veterinary technician who has spent ten years calming nervous pet owners. Explain to a pet owner what will happen at her dog's first dental cleaning next week. She is anxious and has said she does not want medical jargon. Use only these facts: she drops the dog off at 8 a.m. and picks him up after 3 p.m., the dog is under anesthesia during the cleaning, a technician watches his heart rate and breathing the whole time, and he may be sleepy for the rest of the evening. Write four to six short sentences, spoken directly to her.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 You'll drop him off at 8 a.m., and then our team takes it from there. During the cleaning he'll be under anesthesia, which just means he'll be asleep and won't feel or remember anything. A technician stays with him the whole time, watching his heart rate and breathing, so someone is always keeping an eye on him. You can pick him up after 3 p.m. He may be sleepy for the rest of the evening, so plan on a quiet night at home with him. It's completely normal to feel nervous, and he'll be in good hands.
@@ -297,7 +297,7 @@ The persona likely bought the calm voice and the plain words, such as "which jus
 A client at our veterinary clinic picked up her cat after a spay surgery this morning. She texted the front desk to ask: "Can my cat eat dinner tonight?" Write a two-sentence reply from the front desk.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Yes, she can have a small meal tonight, about half of her normal portion of her regular food, since anesthesia can leave cats a bit nauseous and a full meal may upset her stomach. Make sure fresh water is available, and please call us if she vomits, refuses food for more than 24 hours, or seems unusually lethargic.
@@ -311,7 +311,7 @@ A client at our veterinary clinic picked up her cat after a spay surgery this mo
 After-care sheet: Keep the cone on for 10 days. Keep your cat indoors and limit jumping for 10 days. Check the incision every day, and call us if you see redness, swelling, or discharge.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Our after-care sheet doesn't say anything about feeding after surgery, so we can't confirm whether your cat can have dinner tonight. Please call the clinic at 602-555-0117 and we'll get you an answer right away.
@@ -321,7 +321,7 @@ The first reply said yes. The grounded reply said the sheet is silent and sent h
 
 ### Try It Yourself 5.3: Fill the Grounding Gaps 🛠️
 
-**Predict:** A book club wants to reserve a library meeting room every Tuesday for three months. Predict what the grounded prompt below will say once you fill its gaps: a yes, a no, or "the policy does not say."
+**Predict:** A book club wants to reserve a library meeting room every Tuesday for three months. Once you fill the gaps, predict what the grounded prompt below will say to two questions: can the club book all three months today, and are weekly standing bookings allowed? Answer each with a yes, a no, or "the policy does not say."
 
 **Run:** Fill the three gaps from the grounding rules in this section, then send the prompt. Save your filled prompt as a prompt card in your library, with Strategies used filled in.
 
@@ -355,7 +355,7 @@ Sometimes you do not know what the model needs until it asks. Strategy 8 tells i
 I am the president of a community college coding club. I need a half-page flyer to recruit new members. Before you write anything, ask me up to three questions whose answers would change the flyer the most. Ask them all at once, then stop and wait for my answers.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 [...]
@@ -375,7 +375,7 @@ A **negative constraint** tells the model what not to do. A **guardrail** is a n
 ### Quick Check 5.3 ✅
 
 1. A hardware store wants a chat assistant to answer return questions from its posted return policy. Write the grounding sentence and the line that tells the model what to say when the policy is silent.
-2. The veterinary technician response said "he won't feel or remember anything." Decide whether the clinic could send it as written, and write the one guardrail that would prevent claims like it.
+2. A pet groomer's draft reply to a client says, "Your dog won't feel a thing during the nail trim, and we'll have him ready by noon." The groomer supplied neither fact. Decide whether the groomer could send it as written, and write one guardrail that would prevent both additions.
 
 ---
 
@@ -401,13 +401,26 @@ The checklist grows out of Chapter 1's three passes. Checks 1 and 2 are the firs
 
 **Run:** Send the prompt in a fresh conversation. Fill a copy of `output-checklist.md` for the response, with Yes, Partly, or No on each check and the line you quoted to decide it.
 
-**Explain:** Compare your marks with your prediction. In 1-2 sentences, explain why check 3 could not pass when the prompt supplied no facts.
+**Explain:** Compare your marks with your prediction. In 1-2 sentences, explain how you marked check 3 when the prompt supplied no facts, and why. A run that returns only a template with blanks may make no claim at all, so say so if yours did.
 
-Compare your marks with the October run in Section 5.1. Its six services and its free estimate fail check 4, and its claims fail check 3, because the prompt supplied nothing to trace them to. The fully specified run passes checks 1, 2, 3, and 5. It passes check 4 only Partly, because "so your yard gets just the water it needs" is a claim nobody supplied.
+Compare your marks with the October run in Section 5.1. Its six services and its free estimate fail check 4, and its claims fail check 3, because the prompt supplied nothing to trace them to. The fully specified run passes checks 1, 2, and 5. It passes checks 3 and 4 only Partly, on one line. "So your yard gets just the water it needs" is a claim nobody supplied, so it cannot be traced, and it is also an addition. One untraced claim can cost a mark on both checks.
 
 ### The Repair Method
 
 When a prompt fails, repair it in three moves. Diagnose with the Prompt Strategy Checklist, change one thing, and compare the scores. One change per run is the rule that lets you say what helped. Change two things and the score can rise while you learn nothing about why. Chapter 6's refinement loop builds that rule into a full method with versions and a log.
+
+The three moves, as a picture:
+
+```mermaid
+flowchart TD
+    accTitle: The repair method
+    accDescr: Diagnose the failed prompt with the Prompt Strategy Checklist, change one thing, and compare the scores. If the score went up, keep the change. If it did not, undo the change and diagnose again.
+    A[Diagnose with the<br>Prompt Strategy Checklist] --> B[Change one thing]
+    B --> C{Did the<br>score go up?}
+    C -- Yes --> D[Keep the change]
+    C -- No --> E[Undo it]
+    E --> A
+```
 
 Here is a Deskside prompt from Copperwind, written before the team had a library:
 
@@ -417,7 +430,7 @@ You are a Deskside support technician at Copperwind IT Services, a managed IT se
 Ticket: Our front office printer says "offline" again and nobody can print invoices. We already turned it off and on. Can someone help today? - Lorena, office manager
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Lorena,
@@ -445,7 +458,7 @@ Answer only from the Deskside team's steps below.
 Deskside steps for a printer that shows offline: (1) Check that the printer's network cable is plugged in, or that its screen shows a Wi-Fi connection. (2) On one office computer, open the printer list, remove the printer, and add it again. (3) If it still shows offline, reply to this ticket, and a technician will connect remotely during business hours.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Lorena,
@@ -461,13 +474,13 @@ Thanks, and we'll get you back to printing invoices soon!
 [...]
 ```
 
-The steps now match the team's procedure, and the remote session moved to "during business hours," as the source says. Check 3 passes. Check 4 passes only Partly, on one line: "we'll get you back to printing invoices soon!" The ticket asked for today, and the model still answered the ticket's wish, in softer words. Grounding fixed the procedure but did not stop the promise. So the next run adds one guardrail sentence after the grounding line and changes nothing else:
+The steps now match the team's procedure, and the remote session moved to "during business hours," as the source says. Check 3 passes. Check 4 passes only Partly, on one line: "we'll get you back to printing invoices soon!" The ticket asked for today, and the model still answered the ticket's wish, in softer words. Grounding fixed the procedure but did not stop the promise. This prompt met two of strategy 7's three tests. It never said what to do when the steps are silent, and the ticket asked about today. A guardrail that names the promise is the smallest fix, so the next run adds one sentence after the grounding line and changes nothing else:
 
 ```text
 Do not promise a time, and do not add steps that are not in them.
 ```
 
-Sample response (captured from a chat assistant, October 2026). Your output will differ:
+Sample response (captured from a chat assistant, October 2026). Your output may differ:
 
 ```text
 Hi Lorena,
@@ -480,13 +493,13 @@ Thanks,
 Copperwind IT Services Deskside Support
 ```
 
-All five checks pass, and the closing promise is gone. Because each run changed one thing, you can attribute each gain. Grounding replaced the invented procedure with the team's steps, and the guardrail removed the promise. One caution from Chapter 2 still applies. Two runs of one prompt differ by chance, so run a card more than once before the whole team relies on it.
+All five checks pass, and the closing promise is gone. Because each run changed one thing, you can attribute each gain. Grounding replaced the invented procedure with the team's steps, and the guardrail removed the promise. One caution from Chapter 2 still applies. Two runs of one prompt can differ by chance, so run a card more than once before the whole team relies on it.
 
 ### The Repair Sheet and Library v2
 
-The packet file `prompt-repair-sheet.md` records each repair in five fields: the weak prompt, the checklist diagnosis, the one change, the repaired prompt, and the result against the Output Checklist. One sheet block per run keeps the evidence together.
+The packet file `prompt-repair-sheet.md` holds one block per run. Each block records the weak prompt and its score, the checklist diagnosis, the one change, the repaired prompt with the tool, the model, and the date, and the new score with the result. One block per run keeps the evidence together.
 
-Chapter 4 ended with library v1: three to five Deskside cards in the prompt card format. Its Strategies used field stayed empty for this chapter to fill. Library v2 is the same library with that field filled on every card, so a teammate can see why each prompt works. Use your own library if you built one, or the starter `prompt-library-v1-starter.md`, which holds three finished Deskside cards. The printer card's line would read:
+Chapter 4 ended with library v1: three to five Deskside cards in the prompt card format. Its Strategies used field stayed empty for this chapter to fill. Library v2 is that library with the field filled on every card, so a teammate can see why each prompt works, plus the new cards you repair in this chapter. Use your own library if you built one, or the starter `prompt-library-v1-starter.md`, which holds three finished Deskside cards. If you saved the printer prompt above as a card, its line would read:
 
 ```text
 * Strategies used (Chapter 5): grounding (the Deskside printer steps, answer only from them), negative constraints and guardrails (no promised time)
@@ -500,15 +513,15 @@ Chapter 4 ended with library v1: three to five Deskside cards in the prompt card
 Write a reply to this ticket: I can't see the shared billing mailbox in my email since yesterday. - billing clerk at a client office
 ```
 
-The team knows two facts the prompt leaves out. Copperwind adds shared mailbox access only after the client's office manager approves it in writing. New access can take up to an hour to appear. Predict which of the nine strategies the prompt most needs.
+The team knows two facts the prompt leaves out. Copperwind adds someone to a shared mailbox only after their manager approves it in writing. New access can take up to an hour to appear. Predict which of the nine strategies the prompt most needs.
 
-**Run:** Send the prompt as written and score the response with the Output Checklist. Diagnose with the Prompt Strategy Checklist, make one change, and send the repaired prompt fresh. Score it, and fill one block of `prompt-repair-sheet.md`. Then write the repaired prompt as a prompt card with Strategies used filled. That card is the first card of your library v2.
+**Run:** Send the prompt as written and score the response with the Output Checklist. Diagnose with the Prompt Strategy Checklist, make one change, and send the repaired prompt fresh. Score it, and fill one block of `prompt-repair-sheet.md`. Then write the repaired prompt as a prompt card with Strategies used filled. That card can join your library v2.
 
 **Explain:** Was your prediction the change you made? In 1-2 sentences, attribute the difference between your two scores to your change, and say what run would make you more confident.
 
 ### Quick Check 5.4 ✅
 
-1. Score the first Deskside printer response on checks 3 and 4, quoting one line for each mark.
+1. A teammate's run of the grounded printer prompt tells Lorena to restart her router first, then says a technician will connect remotely during business hours. Score it on checks 3 and 4 against the Deskside steps, and name the line that decides each mark.
 2. A teammate repaired a prompt by adding grounding, a word limit, and a persona at once, and the score rose from two checks to five. Analyze what the repair sheet can and cannot conclude about why, and describe the runs that would settle it.
 
 ---
@@ -550,7 +563,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Repair three weak Copperwind marketing prompts with the Prompt Strategy Checklist, score every run with the Output Checklist, and hand Mei Lin a v2 prompt library with evidence of which strategy paid off.
 
-**Starter files:** Provided files in `assets/code/chapter-05/` from the course data pack. The lab uses `skills-lab-5a-worksheet.md` (your answer file) and `copperwind-marketing-prompts.txt` (Mei Lin's request, the three weak prompts, and the facts they may use). It also uses `prompt-strategy-checklist.md`, `output-checklist.md`, `prompt-repair-sheet.md`, `prompt-card-template.md`, and `prompt-library-v1-starter.md` (three finished Deskside cards). Download the data pack from Canvas, extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype the file contents. The files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet. Send each run in a fresh conversation, so one run cannot shape the next.
+**Starter files:** Provided files in `assets/code/chapter-05/` from the course data pack. The lab uses `skills-lab-5a-worksheet.md` (your answer file) and `copperwind-marketing-prompts.txt` (Mei Lin's request, the three weak prompts, and the facts they may use). It also uses `prompt-strategy-checklist.md`, `output-checklist.md`, `prompt-repair-sheet.md`, `prompt-card-template.md`, and `prompt-library-v1-starter.md` (three finished Deskside cards). Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype the file contents. The files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. Every AI response you need, you generate live in a chat assistant from your course roster and paste into the worksheet. Send each run in a fresh conversation, so one run cannot shape the next. Turn off memory or use a temporary chat, and note it if your tool has neither.
 
 You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file. If you built your own library in Chapter 4, you may use it in place of the starter.
 
@@ -559,21 +572,21 @@ You first met Copperwind in Chapter 1. This lab gives you everything it needs, s
 Work in `skills-lab-5a-worksheet.md`, which has a space for every task below. Read `copperwind-marketing-prompts.txt` in full before you write a prompt.
 
 1. Before you send any prompt, write your privacy plan in two lines: what from the file may go into a tool, and what will stay out of every prompt. Mei Lin's file includes one internal note. Decide whether it goes into a prompt, and give your reason in one sentence.
-2. Send Weak Prompt 1 exactly as written. Paste the prompt and the response with the tool and the date. Score the response with the Output Checklist: Yes, Partly, or No on each check, with the line you quoted to decide it.
+2. Send Weak Prompt 1 exactly as written. Paste the prompt and the response with the tool, the model, and the date. Score the response with the Output Checklist: Yes, Partly, or No on each check, with the line you quoted to decide it.
 3. Choose the one strategy from the Prompt Strategy Checklist that would fix the response's worst failure, and add it using only facts from the file. Change nothing else, send the repaired prompt, and paste it with the response. Score it with the Output Checklist, and fill a `prompt-repair-sheet.md` block for the run.
 
 ### Part 2: Application (Aligns with Objectives 5.1 and 5.2)
 
 4. For Weak Prompts 2 and 3, run each as written, paste it, and score it. Diagnose each one with the Prompt Strategy Checklist, marking every one of the nine strategies Used, Missing, or Not needed. Name the missing strategy behind the worst failure, and say why in one sentence.
 5. Repair Weak Prompts 2 and 3 one change at a time. After each change, send the prompt fresh, paste the prompt and the response, score it, and fill a repair-sheet block. Stop when a run passes all five checks or after three changes, and say which happened.
-6. List every claim in your final backup-service email. Mark each one against the facts in the file as Holds, Contradicted, or Not in source (Chapter 2's verdicts). Fix any claim that is not Holds by hand, and say what you changed.
+6. List every claim in your final backup-service email. Mark each one against the file: Holds (it says the same), Contradicted (it says otherwise), or Not in source (it is silent, but a record could settle it). A claim no record could settle, such as how a reader will feel, is **Unverifiable**, a fourth verdict this chapter adds. Fix any claim that is not Holds by hand, and say what you changed.
 
 ### Part 3: Extension (Aligns with Objectives 5.2 and 5.3)
 
 Mei Lin wants library v2 and the evidence behind it. Deliver all three tasks in the worksheet.
 
-7. Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled.
-8. Choose one starter card and one strategy it lacks. Run the card as written and then with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
+7. Build library v2. Fill the Strategies used field on each of the three starter cards (or your own v1 cards). Add your three final marketing prompts as new cards in the prompt card format, with every field filled. You may add your Try It Yourself 5.5 card too.
+8. Choose one starter card and one strategy it lacks. Replace any name in its example input first. Then run the card as written and again with that one strategy added, each in a fresh conversation. Score both runs with the Output Checklist, and attribute the difference in two or three sentences.
 9. Write a note to Mei Lin (120 to 180 words). Name the strategy that paid off most across your repairs, and give the evidence: the scores before and after, and one quoted line from each run. Then name one card in your library the Deskside team should not use yet, and say what would make it ready.
 
 ### Questions & Analysis 🤔
@@ -581,9 +594,9 @@ Mei Lin wants library v2 and the evidence behind it. Deliver all three tasks in 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
 1. Find the single change in your repair-sheet blocks that raised a score the most. Quote the before and after lines from your log that show the gain, and attribute it to the strategy. Then name one other cause from Chapter 2 that could explain a change between two runs, and describe the run that would rule it out.
-2. Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why.
+2. Find the claim in your Part 2 Task 6 list that came closest to reaching Mei Lin unnoticed. Quote it from your log, name the Output Checklist check that caught it, and name the strategy that should have prevented it. If no strategy could have prevented it, argue why. If every claim held, quote the claim that was hardest to trace and explain what made it hard.
 
-**Submission:** Submit your completed worksheet as one file named `skills-lab-5a-lastname.md`, with your library v2 pasted into Part 3 Task 7. Keep every answer under its task heading. Include every prompt you sent, the tool and date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Save a separate copy of library v2 for your own use.
+**Submission:** Submit your completed worksheet as one file named `skills-lab-5a-lastname.md`, with your library v2 pasted into Part 3 Task 7. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. Save a separate copy of library v2 for your own use.
 
 ### Rubric: Skills Lab 5A
 
@@ -612,7 +625,7 @@ attached to this lab for the values that apply to you.
 
 ## Further Reading 📖
 
-* [Language Models Are Few-Shot Learners (Brown et al., 2020)](https://arxiv.org/abs/2005.14165): The paper that showed a large model could take on a new task from a few examples in the prompt, with no extra training. Read the abstract for where the term few-shot comes from.
+* [Language Models Are Few-Shot Learners (Brown et al., 2020)](https://arxiv.org/abs/2005.14165): The paper that showed a large model could take on a new task from a few examples in the prompt, with no extra training. Its Figure 2.1 shows the few-shot setup this book uses, examples placed in the prompt.
 * [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903): A study showing that example prompts with written reasoning steps improved large models on arithmetic, commonsense, and symbolic reasoning tasks.
 * [Large Language Models Are Zero-Shot Reasoners (Kojima et al., 2022)](https://arxiv.org/abs/2205.11916): The source of the 17.7 to 78.7 percent result in Section 5.2, from one added sentence: "Let's think step by step."
 * [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (Schulhoff et al., 2024)](https://arxiv.org/abs/2406.06608): A survey that sorts 58 text prompting techniques and defines the field's vocabulary. Use it to look up a strategy by its research name.
@@ -623,3 +636,5 @@ attached to this lab for the values that apply to you.
 ## Looking Ahead ⏩
 
 You can now strengthen a prompt with named strategies and prove a change helped with a checklist. Chapter 6 turns the repair method into a loop. You will write your criteria before the first run, version every prompt, and finish the library a colleague can pick up and use.
+
+**Still open:** People found most of these strategies by trying things, and a strategy that helps one model can do nothing for the next. How would you find out that one of yours had stopped working?

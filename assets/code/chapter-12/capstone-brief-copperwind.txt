@@ -20,8 +20,9 @@ What the recommendation must contain
 ------------------------------------
 
   1. The jobs. For each job you looked at, one of four decisions:
-     adopt, extend the pilot, decline, or no AI here. At least one job
-     must be "no AI here," with the reason.
+     adopt, extend the pilot, decline, or no AI here. Give
+     the reason for each one, and say so plainly if a job should get
+     no AI at all.
   2. The tools. For each job that gets a tool, which type of tool and
      why, from your Tool Survey cards. Name a tool only if you tested
      it yourself.
@@ -182,9 +183,11 @@ What you hand me
 
 These are the same artifacts as the own-project option:
 
-  * A Requirements Sheet, written before you name a tool.
+  * A Requirements Sheet for each job you run or decide, Job E
+    included, written before you name a tool.
   * A Tool Survey card for each tool you consider.
   * At least two Work Orders, each with its runs and a scored result.
+  * The written recommendation itself, with the five parts above.
   * A Verification Trail with its README.
   * A Presentation outline, and the presentation itself in the format
     your instructor sets.
@@ -197,8 +200,8 @@ How I want it
 
 Present it to me in the format your instructor sets. Lead with the
 recommendation. Every number you show me has to come from your
-Verification Trail, and tell me plainly what the trail cannot
-support. Hand me the Ethics Statement with it, because the owner will
+Verification Trail, so check your claims against it before you
+present, and tell me plainly what the trail cannot support. Hand me the Ethics Statement with it, because the owner will
 ask who answers if something goes wrong.
 
 Thanks,

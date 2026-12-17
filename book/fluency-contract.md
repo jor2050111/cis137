@@ -32,9 +32,19 @@ it before Chapter 1. Your instructor will point back to it all term.
 
 Every Skills Lab has three parts. Part 3 always produces something a manager could act on: a memo, a comparison matrix, a policy, a pilot plan. The two Questions & Analysis items ask you to cite your own log as evidence. The [Skills Lab Rubric](skills-lab-rubric.md) grades the result. Its Mastery level describes work a colleague could build on without asking you a question. That level is the human in the loop.
 
+The rubric uses the same words for every lab in every course. Here is where the five habits show up in it:
+
+| Habit | What your work shows | Where it counts most |
+| --- | --- | --- |
+| Keep a log | Every prompt and response pasted exactly, with the tool, the model, and the date | Documentation Quality |
+| Verify before you trust | A verdict and a named source for each claim you kept | Technical Accuracy and Efficiency |
+| Protect what is not yours to share | A privacy check made before the first prompt, and nothing private in the log | Technical Accuracy and Efficiency |
+| Choose by criteria | Criteria written before the run, and counts after it | Output Quality |
+| Know when to say no | A limit you state, or a "no AI here" with its reason | Analysis, Interpretation, and Response to QUESTION(s) |
+
 ## How the contract reads the course competencies
 
-The six official competencies stay exactly as the district wrote them (see the home page). This course reads each one at the level IT professionals expect of a bachelor's student:
+The six official competencies stay exactly as the district wrote them (see the home page). This course reads each one at the level an IT team could use:
 
 * Evaluate responses for accuracy: with a repeatable method and a written finding, not a hunch.
 * Differentiate the types of AI: well enough to say which type a business problem needs.
@@ -42,6 +52,16 @@ The six official competencies stay exactly as the district wrote them (see the h
 * Analyze the state of AI and its impact: from sourced evidence, including the impact on work.
 * Apply ethical guidelines: by name, to a decision, in a policy someone else can follow.
 * Select AI solutions: with criteria, a pilot, and a recommendation you can defend.
+
+## When it feels uncomfortable
+
+Parts of this course will feel unsettled, because the subject is. A setting you find on Monday may move by Friday. A prompt that passed every check last month may fail one today. The law you quote may be amended before you finish the memo. Nobody has all of this figured out, including the people who build it.
+
+You may also find that you know less than you expected, or that the evidence does not support something you were sure of. Both are good places to start. Say what you do not know, write down how you would find out, and keep going.
+
+So do not aim to feel finished. Aim to be a little dissatisfied: with a claim nobody checked, with a task that wastes an hour, with an answer that sounds better than it is. Then change one thing about it and log what happened.
+
+Each chapter closes with a question that is still open. It has no answer key. Write down what you think, and expect to change your mind.
 
 ## Who this course is for
 
