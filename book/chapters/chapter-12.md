@@ -291,7 +291,7 @@ A plumbing contractor's dispatcher ran a three-week pilot of an AI tool that dra
 
 **Run:** Get a chat assistant to draft the Presentation outline for the dispatcher's five-minute talk to the owner, who decides whether to keep paying. Write your own prompt. A good result meets these criteria:
 
-* It has the six parts in order, with the recommendation first.
+* It has the six parts in order, and the recommendation is the first thing the owner hears.
 * Every evidence line traces to the facts above, with none added, and counts stay counts.
 * The limits name at least the two things the pilot did not measure.
 * The ask is one action, with who takes it.

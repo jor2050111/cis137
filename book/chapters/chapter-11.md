@@ -306,7 +306,7 @@ Sample response (captured from a chat assistant, October 2026). Your output may 
 - **Needs your answer:** Technician A asks whether the pilot tool stays after this quarter.
 ```
 
-All five criteria pass. The four parts are there, and 158, two, and 30 minutes match the notes. The policy question carries "owner not named," nothing is added, and the summary runs 114 words. One placement is a judgment call. The unowned policy question sits under Actions, but someone has to assign it, and that someone is probably Mei Lin. A reader could defend either bullet. The tool also left out the next stand-up time, a fair cut for this reader.
+All five criteria pass. The four parts are there, and 158, two, and 30 minutes match the notes. The policy question carries "owner not named," nothing is added, and the summary runs 110 words. One placement is a judgment call. The unowned policy question sits under Actions, but someone has to assign it, and that someone is probably Mei Lin. A reader could defend either bullet. The tool also left out the next stand-up time, a fair cut for this reader.
 
 ### The Data Question
 
@@ -457,7 +457,7 @@ Here is where the five scenarios stand after this section's runs:
 | Scenario | The sheet line that decided it | Tool, by type | Measured result |
 | --- | --- | --- | --- |
 | Inbox triage | Must-pass: Deskside's urgency rule | A general assistant on the approved list | 8 of 8 categories and 8 of 8 urgency, one run |
-| Stand-up summary | Must-pass: no owner invented | A general assistant | 5 of 5 criteria, 114 words |
+| Stand-up summary | Must-pass: no owner invented | A general assistant | 5 of 5 criteria, 110 words |
 | Data question | Must-pass: every total matches the file | A general assistant, or no AI if review takes longer than writing (the cost test is close) | 6 of 6 totals hold |
 | Flyer | Output required: readable by a screen reader, facts exact | An image generator for the picture only, and the document for the words | The first image prompt asked for 5 lines of drawn text |
 | Plumbing warranty claim | Inputs: photos and a payment record | None | No AI here, with two yes answers and the cost test not measured |
