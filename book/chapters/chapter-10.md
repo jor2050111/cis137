@@ -389,7 +389,7 @@ Starting Monday, December 7, 2026, every staff email account will use two-step s
 
 A matrix is true on the day you ran it. Vendors change their plans, prices, data terms, and models without asking you, sometimes monthly. A card that was right in March can mislead a colleague in October. The Tool Survey is a living index, so it needs two habits: dates on every fact, and a rule for when to test again.
 
-Even names move. A vendor can rename a product, and its old plans page can redirect to the new name. A card written before the change points a colleague at a name the vendor no longer uses. The callout below has a case from October 2026.
+Even names move. A vendor can rename a product, and its old plans page can redirect to the new name. A card written before the change points a colleague at a name the vendor no longer uses. The callout below has a case from July 2026.
 
 !!! note "Tool check (verified December 2026)"
     Tiers and data defaults, read on December 16, 2026, from each vendor's own pages (U.S. prices). Settings can differ by account, so read your own plan's settings too.
