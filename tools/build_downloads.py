@@ -173,6 +173,10 @@ class Book:
                       svg[:svg.index(">")])
         svg = (f'{head} width="{width}" height="{height}"'
                + svg[svg.index(">"):].replace("<br>", "<br/>"))
+        # Mermaid puts <p> inside <span> in its labels. Browsers forgive it,
+        # but EPUB readers parse strictly and epubcheck calls it an error.
+        svg = svg.replace("<p>", '<span style="display: block">')
+        svg = svg.replace("</p>", "</span>")
         if "xmlns=" not in head:
             svg = svg.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"',
                               1)
