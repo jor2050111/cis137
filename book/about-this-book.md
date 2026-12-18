@@ -31,7 +31,7 @@ AI tools, prices, and laws change while a course is running. This book handles t
 
 * The lessons teach skills that outlast a product. Product names and settings sit in **Tool check** boxes, and each box carries the month it was verified.
 * Every claim about a law, a study, or a number names its source, so you can open it yourself.
-* Sample AI responses were captured from a live tool and printed as they came back. Each one carries its month. Yours may differ.
+* Sample AI responses were captured from a live tool and printed as they came back. Each one carries its month. Yours may differ. One edit came later: in December 2026 the invented people in the scenarios got new names, and the samples that repeat those names were updated to match. No other captured wording changed.
 * The boxes are rechecked before each term the course runs.
 
 ### What will date first

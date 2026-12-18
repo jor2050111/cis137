@@ -18,7 +18,9 @@ the move. Check it first.
 Course note: in the scenario, this came from Copperwind's pilot tool.
 The response itself is a real one, captured October 21, 2026, on the
 textbook author's test setup, a command-line chat assistant with no
-web search and no memory, in a fresh conversation.
+web search and no memory, in a fresh conversation. One invented name
+in it was updated in December 2026 to match the client update. No
+other wording changed.
 
 ----- Response begins -----
 
