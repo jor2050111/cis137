@@ -9,7 +9,7 @@ in any text editor and never retype their contents.
 | File | Type | Used in |
 | ---- | ---- | ------- |
 | `skills-lab-6a-worksheet.md` | Markdown worksheet (the submission file) | All lab parts |
-| `priya-newsletter-brief-2.txt` | Plain text request from Priya Sharma | All lab parts |
+| `noa-newsletter-brief-2.txt` | Plain text request from Noa Sharma | All lab parts |
 | `criteria-sheet-template.md` | Markdown sheet for criteria written before the first run | Try It Yourself 6.1, lab Part 1 |
 | `refinement-log-template.md` | Markdown log, one row per version | Try It Yourself 6.2 and 6.3, lab Parts 1-2 |
 | `two-tool-comparison-sheet.md` | Markdown sheet for one prompt run in two tools | Try It Yourself 6.4, lab Part 3 |
@@ -25,7 +25,7 @@ before their first prompt, and both Questions & Analysis items.
 Students type answers under each task, rename the file
 `skills-lab-6a-lastname.md`, and submit that one file.
 
-**priya-newsletter-brief-2.txt** is Priya Sharma's request for one
+**noa-newsletter-brief-2.txt** is Noa Sharma's request for one
 newsletter item on two-step sign-in. It states the topic, the audience,
 the length and shape, two facts she insists on, one caveat that must
 survive, a rule against unsourced numbers, and the three things she

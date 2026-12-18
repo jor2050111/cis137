@@ -232,7 +232,7 @@ OWASP, a nonprofit that publishes security guidance, puts this risk first on its
 
 ## 11.3 Five Scenarios, Five Decisions
 
-Mei Lin's list holds five jobs: the morning inbox, the Monday stand-up notes, the owner's data question, Priya Sharma's next flyer, and a client's disputed invoice. Each one gets a Requirements Sheet first, then a tool or no tool, then a measured result. This section runs short versions of each, and the Skills Lab runs the full files. Where a short version would answer a lab task, a cover story stands in.
+Mei Lin's list holds five jobs: the morning inbox, the Monday stand-up notes, the owner's data question, Noa Sharma's next flyer, and a client's disputed invoice. Each one gets a Requirements Sheet first, then a tool or no tool, then a measured result. This section runs short versions of each, and the Skills Lab runs the full files. Where a short version would answer a lab task, a cover story stands in.
 
 ### Inbox Triage
 
@@ -352,7 +352,7 @@ A Deskside technician has three tickets waiting before 9 a.m. He opens the free 
 Work Order. Goal: first replies to the three help desk tickets below. Deliverable: three replies, each under 80 words, signed "Deskside Support." Acceptance criteria: each reply is ready to send with no blanks, promises no fix time, and repeats the details the client gave so they know we read the ticket.
 
 Ticket 1, from Dana at a physical therapy office, 602-555-0131: "The front desk printer won't print Mr. Hal Benton's home exercise sheet, and he's waiting at the desk."
-Ticket 2, from Marcus at a law office: "My email keeps asking for my password after the update."
+Ticket 2, from Robin at a law office: "My email keeps asking for my password after the update."
 Ticket 3, from Priscilla at a nonprofit: "Can I get access to the volunteers@ shared mailbox? My director approved it in the email below."
 ```
 
@@ -400,7 +400,7 @@ Deskside Support
 
 ### The Flyer Image
 
-Priya's flyer request stays for the Skills Lab, so a community garden stands in here. Its coordinator wants a flyer for the spring workday. Here is the request, sent before anyone wrote a Requirements Sheet:
+Noa's flyer request stays for the Skills Lab, so a community garden stands in here. Its coordinator wants a flyer for the spring workday. Here is the request, sent before anyone wrote a Requirements Sheet:
 
 ```text
 Write a prompt I can paste into an image generator to make the flyer for our community garden's spring workday: Saturday, March 7, from 8 to 11 a.m., at the garden at 5th Street and Palm Lane. Bring gloves and water. Tools are provided.
@@ -423,7 +423,7 @@ A few tips:
 - Double-check the date: March 7 falls on a Saturday in 2026, but in 2027 it's a Sunday. Make sure the day and date match the year of your event.
 ````
 
-The image prompt asks the generator to draw five lines of text, and all four details are among them. Chapter 3 showed that generators often produce letters that look like words and are not. A later tip in the same response, cut above, says generators often misspell text and suggests making the art without text and adding the words in a document. That is the better split. The cut part of the image prompt also asks for "a few diverse neighbors," which needs Chapter 3's face check, and Priya's brief bans real-looking faces. Its date tip holds, too: March 7 is a Saturday in 2026 and a Sunday in 2027, so the flyer needs its year. A Requirements Sheet written first would have settled the split. If the flyer will also go out by email, as Priya's does, some readers will use a screen reader. For the emailed version, WCAG 2.2 success criterion 1.4.5, Images of Text, asks for real text wherever the technology allows it (W3C Recommendation, December 12, 2024, read October 21, 2026). The W3C's own summary is "Use text instead of pictures of text." So the image generator makes the picture only, with no text, and the words go into the document as real text, with alt text and a disclosure line. On your own project, the same split serves a club's event flyer.
+The image prompt asks the generator to draw five lines of text, and all four details are among them. Chapter 3 showed that generators often produce letters that look like words and are not. A later tip in the same response, cut above, says generators often misspell text and suggests making the art without text and adding the words in a document. That is the better split. The cut part of the image prompt also asks for "a few diverse neighbors," which needs Chapter 3's face check, and Noa's brief bans real-looking faces. Its date tip holds, too: March 7 is a Saturday in 2026 and a Sunday in 2027, so the flyer needs its year. A Requirements Sheet written first would have settled the split. If the flyer will also go out by email, as Noa's does, some readers will use a screen reader. For the emailed version, WCAG 2.2 success criterion 1.4.5, Images of Text, asks for real text wherever the technology allows it (W3C Recommendation, December 12, 2024, read October 21, 2026). The W3C's own summary is "Use text instead of pictures of text." So the image generator makes the picture only, with no text, and the words go into the document as real text, with alt text and a disclosure line. On your own project, the same split serves a club's event flyer.
 
 ### When the Answer May Be No
 
@@ -586,7 +586,7 @@ Answer from memory before checking back through the chapter.
 
 **Goal:** Solve three of Mei Lin's Copperwind scenarios with the matched tool, each with a Requirements Sheet, a Work Order, a run, and a scored result. Decide the fourth, the disputed invoice, with reasons. Then deliver a Selection Decision from a measured pilot and a Memo telling Mei Lin what the piloted scenario gets now, which scenarios get a pilot next, and which get no AI.
 
-**Starter files:** Provided files in `assets/code/chapter-11/` from the course data pack. Your answer file is `skills-lab-11a-worksheet.md`. Four more files hold the scenarios. Two come from Deskside: `deskside-inbox-day.txt` (12 ticket subjects and first lines) and `deskside-tickets.csv` (a synthetic sample of 80 of the four weeks' tickets, in 6 columns). The other two are `priya-outreach-brief-3.txt` (Priya's flyer request) and `disputed-invoice-case.txt` (the fourth scenario). The sheets you fill are `requirements-sheet-template.md`, `work-order-template.md`, and `selection-decision-template.md`. The sheets from earlier chapters ship here too: `output-checklist.md`, `use-evaluation-sheet.md`, and `memo-template.md`. If you have no project to share, `new-hire-laptop-notes.txt` describes one. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file. For Candidates, use your Tool Survey from Chapter 10 if you have one, or list two roster tools with their type and the data policy line you read. For this lab, treat your course roster as the approved list in Copperwind's AI Use Policy.
+**Starter files:** Provided files in `assets/code/chapter-11/` from the course data pack. Your answer file is `skills-lab-11a-worksheet.md`. Four more files hold the scenarios. Two come from Deskside: `deskside-inbox-day.txt` (12 ticket subjects and first lines) and `deskside-tickets.csv` (a synthetic sample of 80 of the four weeks' tickets, in 6 columns). The other two are `noa-outreach-brief-3.txt` (Noa's flyer request) and `disputed-invoice-case.txt` (the fourth scenario). The sheets you fill are `requirements-sheet-template.md`, `work-order-template.md`, and `selection-decision-template.md`. The sheets from earlier chapters ship here too: `output-checklist.md`, `use-evaluation-sheet.md`, and `memo-template.md`. If you have no project to share, `new-hire-laptop-notes.txt` describes one. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file. For Candidates, use your Tool Survey from Chapter 10 if you have one, or list two roster tools with their type and the data policy line you read. For this lab, treat your course roster as the approved list in Copperwind's AI Use Policy.
 
 ### Part 1: Foundation (Aligns with Objective 11.1)
 

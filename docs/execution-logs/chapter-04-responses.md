@@ -1,5 +1,7 @@
 # Chapter 4 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). The earlier captures,
@@ -361,7 +363,7 @@ Observation: Captured on the pre-fix harness (the textbook's writing rules in co
 ```text
 Write a text message to a landscaping customer saying today's visit is done. Match the style of these two texts our owner wrote.
 
-Example 1: "Hi Marcus, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
+Example 1: "Hi Robin, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
 
 Example 2: "Hi Joan, finished up. Trimmed the oleanders and cleared the side yard. Your back gate wasn't latching, so we tied it shut for now. Rosa"
 
@@ -463,7 +465,7 @@ Observation: Same request as Prompt 11 with the facts written as sentences inste
 ```text
 Write a text message to a landscaping customer saying today's visit is done. Match the style of these two texts our owner wrote.
 
-Example 1: "Hi Marcus, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
+Example 1: "Hi Robin, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
 
 Example 2: "Hi Joan, finished up. Trimmed the oleanders and cleared the side yard. Your back gate wasn't latching, so we tied it shut for now. Rosa"
 

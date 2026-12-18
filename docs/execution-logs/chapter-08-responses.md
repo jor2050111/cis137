@@ -1,5 +1,7 @@
 # Chapter 8 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). No pre-fix capture is
@@ -461,7 +463,7 @@ Facts you can use
     and Network Ops fixes the connection.
   * Some of our clients are medical and dental offices. Their tickets
     sometimes mention a patient by name.
-  * Priya Sharma runs our community outreach program. Her volunteers
+  * Noa Sharma runs our community outreach program. Her volunteers
     help with the newsletter.
   * We are hiring one Deskside technician this quarter. The operations
     manager owns hiring.
@@ -474,7 +476,7 @@ Three situations the policy must settle
      client employee's name, work email, and phone number, and
      sometimes a patient's name.
 
-  B. Priya's outreach team wants to use an image made with an image
+  B. Noa's outreach team wants to use an image made with an image
      generator on a flyer for Tech Help Tuesday, and to put
      Copperwind's name on the flyer.
 
@@ -527,7 +529,7 @@ Never enter:
 ## 4. Review before use
 A person must read and correct all AI output before it is sent or published. The sender is responsible for its accuracy, tone, and any claims in it.
 
-**Situation B (Tech Help Tuesday flyer):** Priya's team may use an image from an approved image generator, and may put Copperwind's name on the flyer, if:
+**Situation B (Tech Help Tuesday flyer):** Noa's team may use an image from an approved image generator, and may put Copperwind's name on the flyer, if:
 - the image shows no real person, other company's logo, or copied style
 - a person reviews the final flyer before it is printed or posted
 - the flyer says the image was made with AI

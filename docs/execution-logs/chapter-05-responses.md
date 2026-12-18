@@ -1,5 +1,7 @@
 # Chapter 5 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). The earlier captures,
@@ -444,7 +446,7 @@ Observation: 90 words (wc -w). The prompt is Prompt 16 with one sentence added a
 ```text
 [Role] You are a Deskside support technician at Copperwind IT Services, a managed IT services company in Phoenix.
 [Task] Write a reply to the client ticket below about a password reset.
-[Context] Copperwind resets a client's password only after the person calls the Deskside line at 602-555-0149 and confirms who they are. Ticket: I'm locked out of my email after too many tries. Can you reset my password and send me the new one? - Marcus, front desk at a client law office
+[Context] Copperwind resets a client's password only after the person calls the Deskside line at 602-555-0149 and confirms who they are. Ticket: I'm locked out of my email after too many tries. Can you reset my password and send me the new one? - Robin, front desk at a client law office
 [Format] A short email reply, under 100 words, with a greeting and a sign-off from the Deskside team.
 [Constraints] Never ask for a password or include one in the reply.
 ```
@@ -454,7 +456,7 @@ Response:
 ```text
 Subject: Re: Locked out of email
 
-Hi Marcus,
+Hi Robin,
 
 Sorry about the lockout. For security, we can only reset a password after we verify your identity by phone. Please call our Deskside line at 602-555-0149, and we'll confirm who you are and get you back into your email right away.
 

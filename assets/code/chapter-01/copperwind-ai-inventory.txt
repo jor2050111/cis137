@@ -14,7 +14,7 @@ type, and I need that sorted before I can pick a pilot.
 About us, so your notes are accurate: Copperwind IT Services is a
 managed IT services provider in Phoenix. About 30 employees. Two
 support teams, Deskside and Network Ops, with 8 technicians between
-them. Roughly 40 client companies across the Valley. Priya Sharma runs
+them. Roughly 40 client companies across the Valley. Noa Sharma runs
 our community outreach program and has asked whether AI could help
 with the program newsletter.
 

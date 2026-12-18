@@ -1,5 +1,7 @@
 # Chapter 6 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). The earlier captures,
@@ -388,7 +390,7 @@ Response:
 
 Observation: Six questions, as limited. Questions 1, 3, 4, and 5 are about the card (what goes in the ticket slot, what counts as approval, a wrong mailbox name, approval from the wrong person). Questions 2 and 6 belong in the library README (which tool and setup, what to do with the reply). The card text in the prompt matches card 3 in `prompt-library-v2-starter.md` as drafted at capture time, with "Notes: (blank)" and a shortened Last run line. The chapter step labels were added to the chapter copy only, at sentence boundaries. The prompt was sent without them. After the 2026-10-21 review this capture was replaced in the chapter by Prompt 18, which used the card exactly as it ships. This one stays in the log.
 
-## Prompt 16 (Skills Lab 6A feasibility check: a plausible student version 1 from priya-newsletter-brief-2.txt, fresh conversation. Not used in the chapter or the packet.)
+## Prompt 16 (Skills Lab 6A feasibility check: a plausible student version 1 from noa-newsletter-brief-2.txt, fresh conversation. Not used in the chapter or the packet.)
 
 ```text
 You write for a community newsletter from an IT services company. Write a 120 to 160 word item, with a short headline, about two-step sign-in for email accounts: you sign in with your password, and then you type a short code from your phone. The readers are neighbors and small-business owners, many over 60, and some read English as a second language, so use plain words and short sentences. Invite them to the next free Tech Help Tuesday: Tuesday, December 15, 2026, from 10 a.m. to noon, in the community room at the neighborhood library branch. Bring the phone you use every day. Include this sentence word for word: "No one from Copperwind will ever ask you for your password or for a sign-in code."
@@ -420,7 +422,7 @@ Want help turning this on? Join our next free Tech Help Tuesday.
 Please bring the phone you use every day. We will help you, one step at a time. No question is too small.
 ```
 
-Observation: 172 words by wc -w including both bold headlines, and 166 without the first headline, over the 120 to 160 limit. The backup-code caveat is missing. It adds claims that are not in the brief ("It takes only a few extra seconds each time. Many people find it easy after the first few days."), though no numeral or statistic. Priya's promise sentence appears word for word. The bullet list has three items, written with hyphen markers and bold labels. So a plain version 1 fails at least two criteria a student would write from the brief (length and the caveat), and the lab's loop has real work to do. Not used in the chapter or the packet.
+Observation: 172 words by wc -w including both bold headlines, and 166 without the first headline, over the 120 to 160 limit. The backup-code caveat is missing. It adds claims that are not in the brief ("It takes only a few extra seconds each time. Many people find it easy after the first few days."), though no numeral or statistic. Noa's promise sentence appears word for word. The bullet list has three items, written with hyphen markers and bold labels. So a plain version 1 fails at least two criteria a student would write from the brief (length and the caveat), and the lab's loop has real work to do. Not used in the chapter or the packet.
 
 ## Prompt 17 (Section 6.2: re-run of landscaping version 3 (identical to Prompt 3), fresh conversation with tools/capture_sample.sh, for the good enough line's re-run)
 

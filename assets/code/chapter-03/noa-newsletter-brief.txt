@@ -1,7 +1,7 @@
 Copperwind Community Newsletter: Request for One Item
 =====================================================
 
-From: Priya Sharma, Community Outreach
+From: Noa Sharma, Community Outreach
 To: the AI adoption assistant (you)
 Subject: The voice-clone scam item for the November newsletter
 
@@ -69,4 +69,4 @@ The sources I trust are in newsletter-sources.txt. Anything else you
 use, check it against the organization that published it.
 
 Thanks,
-Priya
+Noa

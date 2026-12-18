@@ -1,5 +1,7 @@
 # Chapter 2 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). The earlier captures,
@@ -511,7 +513,7 @@ One open question: the new office has a small server closet, but the
 landlord has not installed the cooling unit yet. Please tell us
 whether we should hold off on putting any equipment in that closet.
 
-If you cannot reach me on move day, call Marcus Bell, our facilities
+If you cannot reach me on move day, call Jules Bell, our facilities
 coordinator.
 
 Thanks,
@@ -524,7 +526,7 @@ Response:
 ```text
 - **Move day is Saturday, Nov 14:** Movers reach the Tempe office at 7:00 a.m. Dana wants two technicians at the new Chandler office from 9:00 a.m. to reconnect everything for a normal open on Monday, Nov 16. The old Tempe server stays until Nov 30, then needs a wipe and recycle.
 - **Scope:** 18 staff, 22 workstations (18 desks, 2 reception, 2 conference room) and 3 printers. Copperwind handles two printers, and the leasing company handles the leased one. Four remote staff need VPN access to the new office, set up and tested before Nov 16.
-- **Key dates:** Internet install is Thursday, Nov 12 (8 a.m.–noon). The phone port is Friday, Nov 13 at 5 p.m., and the main line forwards to Dana's cell over the weekend. Move-day labor is capped at $2,400, so call Dana before any extra work. If Dana can't be reached on move day, call Marcus Bell, the facilities coordinator.
+- **Key dates:** Internet install is Thursday, Nov 12 (8 a.m.–noon). The phone port is Friday, Nov 13 at 5 p.m., and the main line forwards to Dana's cell over the weekend. Move-day labor is capped at $2,400, so call Dana before any extra work. If Dana can't be reached on move day, call Jules Bell, the facilities coordinator.
 - **Risks and open question:** The move shifts to Saturday, Nov 21 if the city's electrical inspection isn't signed off by Tuesday, Nov 10. That would also reschedule the internet install and phone port. Dana will confirm by Wednesday, Nov 11 at noon. The new server closet has no cooling unit yet, so Dana needs our advice on whether to hold off putting equipment in it.
 ```
 

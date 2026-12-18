@@ -290,7 +290,7 @@ fixed here and used verbatim in every chapter, packet, and worksheet.
   standard card and a log, so a technician's good prompt does not live
   only in that technician's chat history. Chapter 5's marketing
   prompts serve Copperwind's small services page and a client email
-  about its new backup service (unnamed). Chapter 6 refines Priya
+  about its new backup service (unnamed). Chapter 6 refines Noa
   Sharma's outreach newsletter prompt from a fresh brief.
 
 ---
@@ -619,7 +619,7 @@ its own, with no answers inside.
   the Monday Deskside stand-up notes, answer a data question for the
   owner from a synthetic ticket table (`deskside-tickets.csv`, at
   least 50 rows and 5 columns, built by a seeded generator in
-  `assets/code/_generators/`), draft a flyer image prompt for Priya
+  `assets/code/_generators/`), draft a flyer image prompt for Noa
   Sharma's next outreach session (the prompt and the disclosure, never
   an image in the book), and a client's disputed invoice with payment
   details, where the answer is no AI. Everything from Parts I-III
@@ -785,7 +785,7 @@ invented.
 | -- | ---------------- | ----------- | --------------------- | ---------------- |
 | 1 | Sort the AI Copperwind already runs (TIY 1.5, Lab Part 3) | full | a vague prompt that asks for everything | none |
 | 2 | Fact-check an AI summary of a Copperwind client update against the source file | full | a confident response with an invented citation | Ch 1 |
-| 3 | A research brief and one image for Priya Sharma's outreach newsletter, with disclosure | full | a summary that drops the one caveat its source carried | Ch 1 |
+| 3 | A research brief and one image for Noa Sharma's outreach newsletter, with disclosure | full | a summary that drops the one caveat its source carried | Ch 1 |
 | 4 | A first prompt library for the Deskside reply inbox | full | a question where an instruction was needed (an explanation instead of a draft) | Ch 2, Ch 1 |
 | 5 | Repair three weak Copperwind marketing prompts with a checklist | completion | a missing format constraint (the right content in the wrong shape) | Ch 3, Ch 1 |
 | 6 | Refine the outreach newsletter prompt across versions with a log | completion | a revision that changed two things at once | Ch 4, Ch 2 |

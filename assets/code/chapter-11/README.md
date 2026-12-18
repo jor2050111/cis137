@@ -16,7 +16,7 @@ in any text editor and never retype their contents.
 | `monday-standup-notes.txt` | Plain text, the Deskside Monday stand-up notes | Try It Yourself 11.3 |
 | `deskside-inbox-day.txt` | Plain text, 12 ticket subjects and first lines from one morning | Lab Parts 1 and 2 |
 | `deskside-tickets.csv` | Comma-separated table, a synthetic sample of 80 of the four weeks' tickets, 6 columns | Lab Parts 1 and 2 |
-| `priya-outreach-brief-3.txt` | Plain text, Priya Sharma's flyer request | Lab Parts 1 and 2 |
+| `noa-outreach-brief-3.txt` | Plain text, Noa Sharma's flyer request | Lab Parts 1 and 2 |
 | `disputed-invoice-case.txt` | Plain text, the fourth scenario: a client's disputed invoice with Mei Lin's note | Lab Parts 1 and 3 |
 | `output-checklist.md` | Markdown checklist (copied from the Chapter 5 pack) | Lab Part 2 |
 | `use-evaluation-sheet.md` | Markdown sheet (copied from the Chapter 9 pack) | Lab Part 3 |
@@ -69,7 +69,7 @@ missed most across all four weeks. It is built by
 rebuilds byte for byte. It holds no client names, requester names, or
 account details.
 
-**priya-outreach-brief-3.txt** is Priya's request for one flyer: the
+**noa-outreach-brief-3.txt** is Noa's request for one flyer: the
 session topic, the audience, two facts she insists on, what the
 picture should do, and the disclosure line.
 

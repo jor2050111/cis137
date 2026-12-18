@@ -4,7 +4,7 @@ A volunteer at a neighborhood food bank needs a flyer by Friday. A charter schoo
 
 Chapter 2 showed you why a model can be fluent and wrong at the same time. This chapter puts that knowledge to work. You will use artificial intelligence (AI) the way practitioners use it most, to research and to make things. You will also learn the habits that keep your name on work you can defend. Check every lead. Say when AI helped, and keep private things out of the tool.
 
-You will finish the chapter with four pieces of work: a research brief whose leads you checked, a creative piece you shaped yourself, a disclosure statement, and a privacy check. Copperwind's outreach lead, Priya Sharma, needs all four for her next newsletter item, and the Skills Lab hands you her request.
+You will finish the chapter with four pieces of work: a research brief whose leads you checked, a creative piece you shaped yourself, a disclosure statement, and a privacy check. Copperwind's outreach lead, Noa Sharma, needs all four for her next newsletter item, and the Skills Lab hands you her request.
 
 ## Module Overview 🧭
 
@@ -496,42 +496,42 @@ Answer from memory before checking back through the chapter.
 
 ## 3.6 Skills Lab 3A: The Newsletter Packet
 
-**Goal:** Deliver a newsletter item Priya Sharma could send, built with AI help and backed by checked leads, a checked image or image description, a disclosure statement, and a privacy check.
+**Goal:** Deliver a newsletter item Noa Sharma could send, built with AI help and backed by checked leads, a checked image or image description, a disclosure statement, and a privacy check.
 
-**Starter files:** Provided files in `assets/code/chapter-03/` from the course data pack: `skills-lab-3a-worksheet.md` (your answer file), `priya-newsletter-brief.txt` (Priya's request), `newsletter-sources.txt` (three short fictional sources she trusts), and `draft-image-description.txt` (a draft image, described in words). The brief gives the topic, the audience, the length, two facts Priya insists on, and one story. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and open the extracted `cis137` folder, then `assets/code/chapter-03` inside it. Open each file in any text editor. The Chapter 1 README gives steps for any device. Never retype the file contents. Every AI response you need, you generate live in a chat assistant, research tool, or image generator from your course roster and paste into the worksheet.
+**Starter files:** Provided files in `assets/code/chapter-03/` from the course data pack: `skills-lab-3a-worksheet.md` (your answer file), `noa-newsletter-brief.txt` (Noa's request), `newsletter-sources.txt` (three short fictional sources she trusts), and `draft-image-description.txt` (a draft image, described in words). The brief gives the topic, the audience, the length, two facts Noa insists on, and one story. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and open the extracted `cis137` folder, then `assets/code/chapter-03` inside it. Open each file in any text editor. The Chapter 1 README gives steps for any device. Never retype the file contents. Every AI response you need, you generate live in a chat assistant, research tool, or image generator from your course roster and paste into the worksheet.
 
 You first met Copperwind in Chapter 1. This lab gives you everything it needs, so you do not need any earlier file.
 
 ### Part 1: Foundation (Aligns with Objectives 3.1 and 3.3)
 
-Work in `skills-lab-3a-worksheet.md`, which has a space for every task below. Read `priya-newsletter-brief.txt` in full, and the AI expectations in your syllabus, before you write a prompt.
+Work in `skills-lab-3a-worksheet.md`, which has a space for every task below. Read `noa-newsletter-brief.txt` in full, and the AI expectations in your syllabus, before you write a prompt.
 
 1. Before you send any prompt, write your privacy plan in two columns: what may go into a tool and what will stay out of every prompt. Name the principle from Section 3.4 behind each item that stays out. Then decide how you will handle Ruth's story (use it with changes, hold it, or leave it out), and give your reason in two sentences.
-2. Write a prompt that asks a chat assistant for at least five leads on Priya's topic, with no statistics. Each lead names the kind of organization likely to publish reliable information and what to search for on its site. Send the prompt, then paste the prompt and the response with the tool, the model, and the date.
+2. Write a prompt that asks a chat assistant for at least five leads on Noa's topic, with no statistics. Each lead names the kind of organization likely to publish reliable information and what to search for on its site. Send the prompt, then paste the prompt and the response with the tool, the model, and the date.
 3. Check at least three of the leads against primary sources, including every lead you plan to use in the item. For each one, record the lead, the page you opened (title, publisher, and URL), and the page's date. Then mark whether the lead held, partly held, or did not hold, with one line on what you found.
 4. Write a prompt that asks for a three-sentence summary of Source B in `newsletter-sources.txt`. The prompt names the caveat in Source B you judge most likely to be dropped and says it must survive. In one sentence, say why you chose that caveat. Paste Source B into the prompt, send it, and paste the prompt and the response. Then state whether the caveat survived, quoting the line that shows it.
 
 ### Part 2: Application (Aligns with Objectives 3.1 and 3.3)
 
-5. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Priya insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED. The fictional brief and sources can back event details, but a general claim about these scams or what to do needs a published source you opened. Until then, it is NOT SOURCED. Priya's quoted standing advice counts as sourced to the brief.
-6. Revise the draft yourself into the final item, 150 to 200 words with a headline. Fix every CHANGED FROM SOURCE claim, and remove or source every NOT SOURCED claim. Confirm that every caveat in Sources A-C that applies to a claim you kept is still in the item. Keep Priya's second fact word for word, and confirm the first fact's date, time, and place match the brief. Give the final word count, then write two sentences on the biggest change you made and why.
+5. Write a prompt that asks a chat assistant to draft the newsletter item. Supply only facts from the brief, the three sources, and the leads you checked in Part 1, following your privacy plan. Include the brief's length, audience, and both facts Noa insists on. Send it, then paste the prompt and the response. Mark every claim in the response with where it came from (the brief, Source A, B, or C, or a lead you checked). Mark it CHANGED FROM SOURCE if it bends what the source said, or NOT SOURCED. The fictional brief and sources can back event details, but a general claim about these scams or what to do needs a published source you opened. Until then, it is NOT SOURCED. Noa's quoted standing advice counts as sourced to the brief.
+6. Revise the draft yourself into the final item, 150 to 200 words with a headline. Fix every CHANGED FROM SOURCE claim, and remove or source every NOT SOURCED claim. Confirm that every caveat in Sources A-C that applies to a claim you kept is still in the item. Keep Noa's second fact word for word, and confirm the first fact's date, time, and place match the brief. Give the final word count, then write two sentences on the biggest change you made and why.
 7. Write an image prompt for the item. Then take one of two routes. Both run the same checks and earn the same points.
     * **Image route:** Generate one image in an image generator from your roster. Paste the image prompt with the tool, the model, and the date. Describe the image in two or three sentences, list what you checked (text in the image, faces, logos, and accuracy to the item), and write the alt text. Keep the image file.
     * **Text route** (no image tool, or you cannot see images): Run the same four checks on the draft image in `draft-image-description.txt`, quoting the line behind each problem. List what you would ask the volunteer to change, and write the alt text the corrected image should carry.
 
 ### Part 3: Extension (Aligns with Objectives 3.2 and 3.3)
 
-Assemble the packet Priya requested, and deliver all three tasks in the worksheet.
+Assemble the packet Noa requested, and deliver all three tasks in the worksheet.
 
 8. Write the disclosure line for the bottom of the item, in two or three sentences. Say what the AI tools did, what you did, and what you checked, and add nothing else.
 9. Reconcile your Part 1 Task 1 privacy plan with every prompt you sent in this lab, including the prompt for Questions & Analysis item 2. In two columns, list what went into a tool and what stayed out. Mark any difference from your plan and explain it, and for each item that stayed out, name the principle from Section 3.4 that kept it out.
-10. Write a cover note to Priya (100 to 150 words). List what the packet contains, and state the decision you made about Ruth's story in Part 1 Task 1 and which principles drove it. Then name one thing Priya should confirm before she sends the item.
+10. Write a cover note to Noa (100 to 150 words). List what the packet contains, and state the decision you made about Ruth's story in Part 1 Task 1 and which principles drove it. Then name one thing Noa should confirm before she sends the item.
 
 ### Questions & Analysis 🤔
 
 Answer both questions in the worksheet's final section. These answers carry significant rubric weight.
 
-1. Find the lead in your Part 1 Task 3 table that came closest to failing. Quote the lead from your log and what you found when you checked it. Explain what would have reached Priya's readers if you had trusted it, and which step of your check caught it or would have caught it.
+1. Find the lead in your Part 1 Task 3 table that came closest to failing. Quote the lead from your log and what you found when you checked it. Explain what would have reached Noa's readers if you had trusted it, and which step of your check caught it or would have caught it.
 2. Send the Section 3.3 AI-or-person prompt with your final newsletter item as the passage, and paste the prompt and the response in this answer. If your privacy plan keeps Ruth's story out of every prompt, remove it from the passage first and say so. Using your Part 2 Task 5 marks and your revision notes, explain why the tool's verdict is or is not evidence, and what evidence your disclosure rests on instead.
 
 **Submission:** Submit your completed worksheet as one file named `skills-lab-3a-lastname.md`. Keep every answer under its task heading. Include every prompt you sent with the tool, the model, and the date, and every response you received, pasted exactly, with your Questions & Analysis answers clearly labeled at the end. If you took the image route, submit the image file too.

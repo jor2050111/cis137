@@ -567,7 +567,7 @@ chapter instead of retrofitting them. Summary:
   Phoenix MSP: about 30 employees, Deskside and Network Ops teams, 8
   canonical technicians, roughly 40 clients) is deciding how to use
   generative AI across its teams, and it has hired you as its AI
-  adoption assistant. Mei Lin leads the effort. Priya Sharma is the
+  adoption assistant. Mei Lin leads the effort. Noa Sharma is the
   outreach voice. Never invent conflicting facts. Each chapter's
   spine block ships its own starter file in `assets/code/chapter-NN/`
   so no chapter depends on another chapter's saved work. Callbacks

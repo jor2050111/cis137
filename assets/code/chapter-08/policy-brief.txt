@@ -50,7 +50,7 @@ Facts you can use
     and Network Ops fixes the connection.
   * Some of our clients are medical and physical therapy offices. Their tickets
     sometimes mention a patient by name.
-  * Priya Sharma runs our community outreach program. Her volunteers
+  * Noa Sharma runs our community outreach program. Her volunteers
     help with the newsletter.
   * We are hiring one Deskside technician this quarter. The operations
     manager owns hiring.
@@ -63,7 +63,7 @@ Three situations the policy must settle
      client employee's name, work email, and phone number, and
      sometimes a patient's name.
 
-  B. Priya's outreach team wants to use an image made with an image
+  B. Noa's outreach team wants to use an image made with an image
      generator on a flyer for Tech Help Tuesday, and to put
      Copperwind's name on the flyer.
 

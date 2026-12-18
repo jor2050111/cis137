@@ -282,7 +282,7 @@ Write a text message to a landscaping customer saying today's visit is done.
 [Step 2: show the shape and voice with finished examples]
 Match the style of these two texts our owner wrote.
 
-Example 1: "Hi Marcus, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
+Example 1: "Hi Robin, all done for today. Mowed, edged, and blew off the patio. Heads up: one sprinkler head by the mailbox is cracked. Want us to swap it next visit? Rosa"
 
 Example 2: "Hi Joan, finished up. Trimmed the oleanders and cleared the side yard. Your back gate wasn't latching, so we tied it shut for now. Rosa"
 [Step 3: hand over the new case's facts, apart from the examples]

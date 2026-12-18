@@ -1,5 +1,7 @@
 # Chapter 10 captured responses
 
+> Names note, 2026-12-18: a scripted sweep changed the invented names in this log to match the book. HANDOFF.md lists them under that date. No other captured wording changed.
+
 > **Provenance note (2026-10-21).** Every response in this log was captured on
 > the clean harness fixed at 19:28 on 2026-10-21 (an empty working
 > directory, no settings, no instruction files). No capture in this log
@@ -308,7 +310,7 @@ All checks below ran on 2026-10-21 (America/Phoenix, late evening), from the pag
     * Microsoft, "Privacy FAQ for Microsoft Copilot" (support.microsoft.com): "Except for certain categories of users or users who have opted out, Microsoft uses data from Bing, MSN, Copilot, and interactions with ads on Microsoft for AI training"; "By default, we store conversation activity for 18 months"; "AI model training applies to our consumer Copilot experience. It excludes users of Copilot with organizational Entra ID accounts, and any Microsoft 365 consumer users or Copilot conversations integrated within Microsoft 365 consumer apps".
     * Anthropic, pricing (claude.com/pricing): "Free ... $0 Free for everyone"; "Pro ... $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly." Privacy Center, "Is my data used for model training?" (March 16, 2026): "We will use your chats and coding sessions (including to improve our models) if: You choose to allow us to use your chats and coding sessions to improve Claude"; the page does not state the default.
     * Perplexity (perplexity.ai/pro) and NotebookLM (notebooklm.google/plans): no readable plan text by curl, WebFetch, or the browser. notebooklm.google/plans returned 301 to https://notebook.google/plans, whose page title read "Gemini Notebook | Premium AI Research & Brainstorming Tool". The chapter's section 10.4 opening reports only that the plans page redirected to a page under a new product name, without naming either. The callout tells students to read these two pages themselves.
-* Copperwind facts used: the $30-per-user quote and 5 Deskside technicians (Part III facts, docs/part-structure.md), so $150 a month. The Deskside printer steps are copied verbatim from chapter 5 (Section 5.4, The Repair Method, the Deskside printer prompt). The standing promise is copied verbatim from chapter 6's `priya-newsletter-brief-2.txt`. Support hours Monday to Friday, 7 a.m. to 6 p.m. (Part II facts).
+* Copperwind facts used: the $30-per-user quote and 5 Deskside technicians (Part III facts, docs/part-structure.md), so $150 a month. The Deskside printer steps are copied verbatim from chapter 5 (Section 5.4, The Repair Method, the Deskside printer prompt). The standing promise is copied verbatim from chapter 6's `noa-newsletter-brief-2.txt`. Support hours Monday to Friday, 7 a.m. to 6 p.m. (Part II facts).
 * Cover stories in prose (museum gift shop, small accounting firm, university housing office, city animal shelter, car dealership service desk, plumbing contractor, community garden) are fictional and unnamed. The accounting firm's "3 contradicted dates" and the shelter's unlabeled button are fictional illustrations, not cases.
 * Date arithmetic for Prompt 8: March 4 to October 21, 2026 is 7 months and 17 days; March 12 to October 21 is 7 months and 9 days.
 

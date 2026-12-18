@@ -4,7 +4,7 @@ The owner of a small landscaping company, whom you may have met in Chapter 4, as
 
 Chapter 4 named the five parts of a prompt, and Chapter 5 gave you the Prompt Strategy Checklist and the Output Checklist. This chapter turns those tools into a method. You will use artificial intelligence (AI) the way a careful practitioner improves anything: decide what good looks like before the first try, change one thing at a time, and write down what happened. A first draft that misses is normal. A tenth draft you cannot explain is the real problem.
 
-You will write criteria before you run a prompt, then run the refinement loop and keep a Refinement Log. You will learn when a follow-up in the same conversation fits and when a fresh run does. Then you will test one prompt in two tools and decide when a prompt is good enough. You will finish by documenting the result so a colleague can use it. At Copperwind, that last step completes the shared prompt library Mei Lin asked for. Deskside technicians will use it, and so will the outreach volunteers of Priya Sharma, who writes for Copperwind's community newsletter. Priya's newsletter prompt is the card that finishes the library.
+You will write criteria before you run a prompt, then run the refinement loop and keep a Refinement Log. You will learn when a follow-up in the same conversation fits and when a fresh run does. Then you will test one prompt in two tools and decide when a prompt is good enough. You will finish by documenting the result so a colleague can use it. At Copperwind, that last step completes the shared prompt library Mei Lin asked for. Deskside technicians will use it, and so will the outreach volunteers of Noa Sharma, who writes for Copperwind's community newsletter. Noa's newsletter prompt is the card that finishes the library.
 
 ## Module Overview 🧭
 
@@ -438,7 +438,7 @@ A prompt you reuse has two kinds of text: the parts that stay fixed and the part
 
 ### What Library v3 Holds
 
-Deskside technicians and Priya's outreach volunteers will both run cards from it, so v3 is Copperwind's shared prompt library, with two kinds of user. A card alone is not enough for either group. Prompt library v3 holds three things:
+Deskside technicians and Noa's outreach volunteers will both run cards from it, so v3 is Copperwind's shared prompt library, with two kinds of user. A card alone is not enough for either group. Prompt library v3 holds three things:
 
 * **The cards,** each with its Strategies used line filled
 * **A Refinement Log for each card** you refined, so a colleague can see what was tried and why
@@ -548,23 +548,23 @@ Answer from memory before checking back through the chapter.
 
 ## 6.6 Skills Lab 6A: The Finished Prompt Library
 
-**Goal:** Refine Priya Sharma's newsletter prompt against written criteria across at least three logged versions, and compare the final version in two tools. Then deliver prompt library v3, Copperwind's shared prompt library, with a README that Mei Lin's Deskside technicians and Priya's outreach volunteers can follow.
+**Goal:** Refine Noa Sharma's newsletter prompt against written criteria across at least three logged versions, and compare the final version in two tools. Then deliver prompt library v3, Copperwind's shared prompt library, with a README that Mei Lin's Deskside technicians and Noa's outreach volunteers can follow.
 
-**Starter files:** Provided files in `assets/code/chapter-06/` from the course data pack: `skills-lab-6a-worksheet.md` (your answer file) and `priya-newsletter-brief-2.txt` (Priya's request). The sheets you fill are `criteria-sheet-template.md`, `refinement-log-template.md`, and `two-tool-comparison-sheet.md`. The formats are `prompt-card-template.md` and `library-readme-template.md`, and `prompt-library-v2-starter.md` holds three finished Deskside cards. Use your own library if you built one in Chapter 5, or the starter. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file. For every fresh conversation, turn off memory or use a temporary chat, and note it if your tool has neither.
+**Starter files:** Provided files in `assets/code/chapter-06/` from the course data pack: `skills-lab-6a-worksheet.md` (your answer file) and `noa-newsletter-brief-2.txt` (Noa's request). The sheets you fill are `criteria-sheet-template.md`, `refinement-log-template.md`, and `two-tool-comparison-sheet.md`. The formats are `prompt-card-template.md` and `library-readme-template.md`, and `prompt-library-v2-starter.md` holds three finished Deskside cards. Use your own library if you built one in Chapter 5, or the starter. Download the [course data pack](https://jor2050111.github.io/data-packs/cis137-data-pack.zip), extract it, and work at the extracted `cis137` root. Open each file in any text editor and never retype its contents. The lab files are fictional, so you may paste them into a chat assistant once your privacy plan allows it. You first met Copperwind in Chapter 1, and this lab gives you everything it needs, so you do not need any earlier file. For every fresh conversation, turn off memory or use a temporary chat, and note it if your tool has neither.
 
 ### Part 1: Foundation (Aligns with Objective 6.1)
 
-Work in `skills-lab-6a-worksheet.md`, which has a space for every task below. Read `priya-newsletter-brief-2.txt` in full before you write anything.
+Work in `skills-lab-6a-worksheet.md`, which has a space for every task below. Read `noa-newsletter-brief-2.txt` in full before you write anything.
 
 1. Before you send any prompt, write your privacy plan in two columns: what from the brief may go into a tool, and what stays out of every prompt. Give the reason for each item that stays out.
-2. Fill `criteria-sheet-template.md` for Priya's item before your first run. Write four to six criteria from the brief, each with how you will check it, and mark the must-pass ones. Include at least one accuracy criterion (every fact and number traces to the brief) and one for the caveat Priya says must survive. Include one more that checks both facts Priya insists on, with her promise word for word. Then write your good enough line.
+2. Fill `criteria-sheet-template.md` for Noa's item before your first run. Write four to six criteria from the brief, each with how you will check it, and mark the must-pass ones. Include at least one accuracy criterion (every fact and number traces to the brief) and one for the caveat Noa says must survive. Include one more that checks both facts Noa insists on, with her promise word for word. Then write your good enough line.
 3. Write version 1 using the five parts of a prompt, labeled in brackets. Send it in a fresh conversation, and paste the prompt and the response with the tool, the model, and the date. Score every criterion with evidence (a quote or a count), and log the result as v1 in `refinement-log-template.md`.
 
 ### Part 2: Application (Aligns with Objectives 6.1 and 6.2)
 
 4. Run the refinement loop for at least two more versions, each in a fresh conversation, each changing one thing. For each version, write the diagnosis first: the criterion that failed and the strategy from the Prompt Strategy Checklist you chose. If version 1 passes every criterion, re-run it first. If it passes again, aim each version at a weak spot you can name, such as a word count near a limit. Then paste the prompt and the response, score every criterion, and fill the log row with keep or revert. A version that gains nothing is still an honest row.
 5. In the conversation of your best version so far, send one follow-up (narrow, expand, correct, or restyle). Paste the follow-up and the response, and name the move. Decide whether its gain belongs in the prompt. If it does, fold it in as your next version, run that version fresh, and log it. If it does not, explain why in one sentence.
-6. Re-run your best version in a fresh conversation and score it. State whether it met your good enough line both times. If it did not, run and log another version. Then re-run the version just before your biggest gain, and the biggest-gain version too if it is not your best version, so each side of that change has two runs. Then write the final item for Priya from your best output, list every word you changed by hand, and give the final word count.
+6. Re-run your best version in a fresh conversation and score it. State whether it met your good enough line both times. If it did not, run and log another version. Then re-run the version just before your biggest gain, and the biggest-gain version too if it is not your best version, so each side of that change has two runs. Then write the final item for Noa from your best output, list every word you changed by hand, and give the final word count.
 
 ### Part 3: Extension (Aligns with Objectives 6.2 and 6.3)
 

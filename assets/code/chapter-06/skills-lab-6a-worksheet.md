@@ -25,12 +25,12 @@ Give the reason for each item that stays out.
 
 ### Part 1, Task 2
 
-Fill `criteria-sheet-template.md` for Priya's item before your first
+Fill `criteria-sheet-template.md` for Noa's item before your first
 run. Write four to six criteria from the brief, each with how you will
 check it, and mark the must-pass ones. Include at least one accuracy
 criterion (every fact and number traces to the brief) and one for the
-caveat Priya says must survive. Include one more that checks both facts
-Priya insists on, with her promise word for word. Then write your good
+caveat Noa says must survive. Include one more that checks both facts
+Noa insists on, with her promise word for word. Then write your good
 enough line.
 
 Your filled Criteria sheet (paste the whole sheet, with the good enough line):
@@ -116,7 +116,7 @@ Re-run your best version in a fresh conversation and score it. State
 whether it met your good enough line both times. If it did not, run and
 log another version. Then re-run the version just before your biggest
 gain, and the biggest-gain version too if it is not your best version,
-so each side of that change has two runs. Then write the final item for Priya from
+so each side of that change has two runs. Then write the final item for Noa from
 your best output, list every word you changed by hand, and give the
 final word count.
 
@@ -132,7 +132,7 @@ Re-run of the version just before your biggest gain (version number, tool, model
 
 Re-run of your biggest-gain version, if it is not your best version (version number, tool, model, date, response, and score):
 
-Final item for Priya (headline and body):
+Final item for Noa (headline and body):
 
 Every word you changed by hand:
 

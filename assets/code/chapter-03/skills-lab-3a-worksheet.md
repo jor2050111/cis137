@@ -28,7 +28,7 @@ Your two-sentence reason:
 ### Part 1, Task 2: Leads from a chat assistant
 
 Write a prompt that asks a chat assistant for at least five leads on
-Priya's topic, with no statistics. Each lead names the kind of
+Noa's topic, with no statistics. Each lead names the kind of
 organization likely to publish reliable information and what to search
 for on its site. Send the prompt, then paste the prompt and the
 response with the tool, the model, and the date.
@@ -74,14 +74,14 @@ Your statement on the caveat (quote the line):
 Write a prompt that asks a chat assistant to draft the newsletter
 item. Supply only facts from the brief, the three sources, and the
 leads you checked in Part 1, following your privacy plan. Include the
-brief's length, audience, and both facts Priya insists on. Send it,
+brief's length, audience, and both facts Noa insists on. Send it,
 then paste the prompt and the response. Mark every claim in the
 response with where it came from (the brief, Source A, B, or C, or a
 lead you checked). Mark it CHANGED FROM SOURCE if it bends what the
 source said, or NOT SOURCED. The brief and Sources A-C are fictional.
 They can back event details and what attendees reported. A general
 claim about how these scams work or what to do needs a published
-source you opened, so mark it NOT SOURCED until you find one. Priya's
+source you opened, so mark it NOT SOURCED until you find one. Noa's
 standing advice counts as sourced to the brief, because the item
 quotes it as Copperwind's advice.
 
@@ -96,7 +96,7 @@ Your claim marks (each claim, then its source, CHANGED FROM SOURCE, or NOT SOURC
 Revise the draft yourself into the final item, 150 to 200 words with a
 headline. Fix every CHANGED FROM SOURCE claim, and remove or source
 every NOT SOURCED claim. Confirm that every caveat in Sources A-C that
-applies to a claim you kept is still in the item. Keep Priya's second
+applies to a claim you kept is still in the item. Keep Noa's second
 fact word for word, and confirm the first fact's date, time, and place
 match the brief. Give the final word count, then write two sentences
 on the biggest change you made and why.
@@ -171,12 +171,12 @@ Differences from your Part 1 Task 1 plan, and why:
 
 ### Part 3, Task 10: The cover note
 
-Write a cover note to Priya (100 to 150 words). List what the packet
+Write a cover note to Noa (100 to 150 words). List what the packet
 contains, and state the decision you made about Ruth's story in Part 1
-Task 1 and which principles drove it. Then name one thing Priya should
+Task 1 and which principles drove it. Then name one thing Noa should
 confirm before she sends the item.
 
-Your cover note to Priya:
+Your cover note to Noa:
 
 ## Questions & Analysis
 
@@ -184,7 +184,7 @@ Your cover note to Priya:
 
 Find the lead in your Part 1 Task 3 table that came closest to
 failing. Quote the lead from your log and what you found when you
-checked it. Explain what would have reached Priya's readers if you had
+checked it. Explain what would have reached Noa's readers if you had
 trusted it, and which step of your check caught it or would have caught
 it.
 

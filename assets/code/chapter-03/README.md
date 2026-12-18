@@ -10,7 +10,7 @@ any device.
 | File | Type | Used in |
 | ---- | ---- | ------- |
 | `skills-lab-3a-worksheet.md` | Markdown worksheet (the submission file) | All lab parts |
-| `priya-newsletter-brief.txt` | Plain text request from Priya Sharma | All lab parts |
+| `noa-newsletter-brief.txt` | Plain text request from Noa Sharma | All lab parts |
 | `newsletter-sources.txt` | Plain text packet of three short sources | Parts 1 and 2 |
 | `draft-image-description.txt` | Plain text description of a draft image, written by a person | Part 2, Task 7 (text route) |
 
@@ -22,12 +22,12 @@ before their first prompt, and both Questions & Analysis items. Students
 type answers under each task, rename the file
 `skills-lab-3a-lastname.md`, and submit that one file.
 
-**priya-newsletter-brief.txt** is Priya Sharma's request for one item
+**noa-newsletter-brief.txt** is Noa Sharma's request for one item
 in Copperwind's community newsletter. It states the topic, the
 audience, the length and shape, two facts she insists on, one story
 she would like to use, and the five things she wants back.
 
-**newsletter-sources.txt** holds three short sources Priya trusts:
+**newsletter-sources.txt** holds three short sources Noa trusts:
 session notes from a Tech Help Tuesday, a Copperwind security note,
 and an account from a client's front desk. Each source says who wrote
 it. They can back event details and what attendees reported. Students

@@ -1,11 +1,44 @@
 # CIS137 Textbook: HANDOFF
 
-**Last updated:** 2026-12-16, night (the December revision: the December 9 review worked through, vendor and legal facts refreshed, three outside-style reads answered, new front pages, PDF and EPUB editions, a live data pack. Before that: 2026-12-09, the independent review)
+**Last updated:** 2026-12-18 (invented names changed by one scripted sweep, see the next section. Before that: 2026-12-16, night, the December revision: the December 9 review worked through, vendor and legal facts refreshed, three outside-style reads answered, new front pages, PDF and EPUB editions, a live data pack. Before that: 2026-12-09, the independent review)
 **Repo:** https://github.com/jor2050111/cis137
 **Live site:** https://jor2050111.github.io/cis137/
 **Task list:** cis137-fall27 (`export CLAUDE_CODE_TASK_LIST_ID=cis137-fall27`; the term is HQ Decision "First offering term")
 **HQ:** Project recu4GSoXTE381m4m, Context recQcWyyt9Sj7Gr5r, Task recTFTaVUmjkeeoOP, Decisions D10-D15 (ids in the Stand-down section)
 **Brief:** `docs/starter-prompt.md` (moved from the root once the scaffold matched the family layout)
+
+## What was done (2026-12-18): invented names changed
+
+Mr. Vega ruled on 2026-12-18 that invented people never carry the names
+AI models reach for by default (claude-config `rules/preferences.md`,
+"People in Examples and Pictures"). He approved the new names the same
+day. One scripted sweep changed the book, the data pack files, the
+execution logs, the decks, and the Canvas lab sources together.
+
+| Was | Now | Where |
+| --- | --- | --- |
+| Priya Sharma | Noa Sharma | Copperwind's outreach lead: chapters 3, 6, 8, 11 |
+| Marcus Bell | Jules Bell | Copperwind's facilities coordinator: chapter 2 |
+| Marcus (landscaping customer) | Robin | Chapter 4, the "Hi Robin" example |
+| Marcus (law office front desk) | Robin | Chapter 11, Ticket 2 |
+
+Three data pack files changed name with their owner:
+`assets/code/chapter-03/noa-newsletter-brief.txt`,
+`assets/code/chapter-06/noa-newsletter-brief-2.txt`, and
+`assets/code/chapter-11/noa-outreach-brief-3.txt`.
+
+* The execution logs changed too, because `tools/check_samples_vs_log.py`
+  needs every sample in the book to match its log word for word. Each
+  changed log carries a names note under its title. No other captured
+  wording changed.
+* Left alone: "Sharma and others, 2023" in chapter 2 and "Brynjolfsson,
+  Chandar, and Chen" in chapter 9 are real citations. The December 9
+  independent review in co-professor is a record and keeps the old names.
+* Checks: structure, samples against logs for chapters 1 to 12, style,
+  and key terms read the same before and after. The data pack, PDF, and
+  EPUB were rebuilt and hold none of the old names.
+* The sweep script and its config: co-professor,
+  `01-teaching/2027-spring/people-audit/`.
 
 ## What was done (2026-12-16): the December revision
 
