@@ -99,7 +99,7 @@ blockquote { margin: 8pt 0; padding: 2pt 12pt;
 .diagram { text-align: center; break-inside: avoid; margin: 12pt 0; }
 .diagram img, .diagram svg { max-width: 80%; max-height: 6.2in; }
 .picture { text-align: center; break-inside: avoid; margin: 12pt 0; }
-.picture img { max-width: 100%; }
+.picture img { max-width: 100%; max-height: 6.2in; }
 dt { font-weight: 700; color: #7c3626; margin-top: 8pt;
   break-after: avoid; } dd { margin-left: 16pt; }
 hr { border: 0; border-top: 0.75pt solid #cfc9b8; margin: 18pt 0; }
@@ -132,6 +132,7 @@ class Book:
         self.links = []
         self.diagrams = 0
         self.pictures = 0
+        self.picture_pages = []
 
     def link(self, current, match):
         """Point a link between two book files at a place in this file."""
@@ -197,6 +198,7 @@ class Book:
     def picture(self, name, alt, url, filename):
         """Save one infographic beside the book so both files carry it."""
         self.pictures += 1
+        self.picture_pages.append(name)
         out = self.work / filename
         try:
             with urllib.request.urlopen(url, timeout=60) as reply:
@@ -302,17 +304,25 @@ def main():
             sys.exit(f"links with no target: {missing}")
         print(f"{len(book.links)} internal links, "
               f"{book.diagrams} diagrams, {book.pictures} pictures")
+        chapters = [name for _, names in PARTS for name in names
+                    if "chapter-" in name]
+        uneven = [name for name in chapters
+                  if book.picture_pages.count(name) != 1]
+        if uneven:
+            sys.exit(f"chapters without exactly one infographic: {uneven}")
         source = work / "book.md"
         whole = "\n\n".join(body)
-        if re.search(r"!\[[^\]]*\]\(https?://", whole):
-            sys.exit("a picture on the web was not saved into the book")
         source.write_text(whole, encoding="utf-8")
         note = (f"Version {VERSION}, built {today:%B} {today.day}, "
                 f"{today.year}. AI tools change faster than any file. The "
                 f"current version is always at {SITE}")
+        # The scope sentences match LICENSE and the About page.
         rights = ("Copyright 2026 Jorge Vega, Phoenix College. Licensed "
                   "under CC BY-NC-SA 4.0, "
-                  "https://creativecommons.org/licenses/by-nc-sa/4.0/")
+                  "https://creativecommons.org/licenses/by-nc-sa/4.0/ "
+                  "The captured sample responses are quoted output from AI "
+                  "models. The author does not claim them. See About This "
+                  "Book.")
         common = ["pandoc", str(source), "-f", PANDOC_FROM, "--toc",
                   "--toc-depth=3", "--syntax-highlighting=none",
                   "--metadata", f"title=CIS137: {TITLE}",
@@ -322,15 +332,6 @@ def main():
         epub_css.write_text(re.sub(r"@page.*?\} \}\n", "", CSS, flags=re.S)
                             .replace("break-before: page;", ""),
                             encoding="utf-8")
-        run(common + ["-t", "epub3", "--split-level=2",
-                      "--css", str(epub_css),
-                      "--metadata", f"rights={rights}",
-                      "--metadata", "publisher=Phoenix College",
-                      "--metadata", f"date={today.isoformat()}",
-                      "--metadata", f"description={note}",
-                      "--metadata", "accessModes=textual",
-                      "--metadata", "accessModes=visual",
-                      "-o", str(OUT / "cis137-textbook.epub")])
         css = work / "print.html"
         css.write_text(f"<style>{CSS}</style>", encoding="utf-8")
         front = work / "front.html"
@@ -342,6 +343,22 @@ def main():
         page = work / "book.html"
         run(common + ["-t", "html5", "-s", "-H", str(css), "-B", str(front),
                       "-o", str(page)])
+        # Read the rendered page, where a picture is an img element however
+        # the Markdown spelled it, and a picture inside a code sample is not.
+        loose = re.findall(r'<img\b[^>]*\bsrc="(https?://[^"]+)"',
+                           page.read_text(encoding="utf-8"))
+        if loose:
+            sys.exit(f"pictures on the web were not saved into the book: "
+                     f"{loose}")
+        run(common + ["-t", "epub3", "--split-level=2",
+                      "--css", str(epub_css),
+                      "--metadata", f"rights={rights}",
+                      "--metadata", "publisher=Phoenix College",
+                      "--metadata", f"date={today.isoformat()}",
+                      "--metadata", f"description={note}",
+                      "--metadata", "accessModes=textual",
+                      "--metadata", "accessModes=visual",
+                      "-o", str(OUT / "cis137-textbook.epub")])
         run([CHROME, "--headless", "--disable-gpu", "--no-pdf-header-footer",
              "--generate-pdf-document-outline",
              f"--print-to-pdf={OUT / 'cis137-textbook.pdf'}", page.as_uri()])

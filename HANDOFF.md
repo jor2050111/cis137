@@ -44,8 +44,43 @@ of them touch this repo.
   `uv pip install --python .venv/bin/python -r requirements-docs.txt textstat`.
 
 **Raised with him, not acted on:** `LICENSE` still covers "the figures."
-The infographics were drawn by Codex and live in the github.io repo, not
-here.
+The infographics were drawn by Codex. The files live in the github.io
+repo, but the PDF and EPUB carry all twelve inside them, under the
+edition's license notice. So the question reaches the downloads too.
+
+**After two blind reviews the same afternoon (Personal-Codex and
+Gemini).** Fable checked each finding in the files before acting.
+
+* The About page's license paragraph now carries the three scope
+  sentences from `LICENSE`. The PDF title page and the EPUB rights line
+  say the sample responses are not claimed and point to About This Book.
+* `tools/build_downloads.py` reads the rendered page for pictures still
+  on the web, so the way the Markdown spells a picture no longer
+  matters and a picture inside a code sample is never mistaken for one.
+  It runs that check before it writes either file. It also stops unless
+  every chapter carries exactly one infographic. Five planted cases
+  behaved as expected.
+* Two findings were wrong against the record. "Worked counts were
+  recounted" is supported for all twelve chapters (co-professor,
+  `independent-review-2026-12-09/fix-ledgers-2026-12-16/blind-1-6.md`
+  and `blind-7-12.md`). Codex built all twelve infographics
+  (co-professor, `2027-spring/codex-queue.md`, item 3).
+* **Waiting on him, in his name on the About page:**
+    * Fable changed the first bullet of "How this book was made" from
+      his approved draft. The draft said "Claude and Codex drafted and
+      revised." The page says Claude drafted, Codex drew the pictures,
+      and Codex and Gemini reviewed. He has not read that wording.
+    * "Opened at the source and dated" has two exceptions in
+      `../evaluations/cis137-2026-12-16-source-audit.csv`. The IEA
+      report was checked against a full copy saved the day before,
+      because the site blocked every reader, and its date was not read.
+      Anderson and Walker (2015) was confirmed from its DOI record.
+      Offered wording: "checked against their sources and dated."
+    * "Available on request" sits on a page that also links the public
+      repo, where the logs are. A removal from the repo would leave
+      them in its history.
+    * The book says "your syllabus names" the tools in about ten
+      places. His syllabus now points on to Start Here in Canvas.
 
 ## What was done (2026-12-18): invented names changed
 

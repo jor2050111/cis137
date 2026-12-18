@@ -14,7 +14,7 @@ Add the date you read it, because the page you saw may change. To cite one chapt
 
 To read offline, download the whole book as a [PDF](https://jor2050111.github.io/docs/cis137/cis137-textbook.pdf) or an [EPUB](https://jor2050111.github.io/docs/cis137/cis137-textbook.epub). The website is always the newest version.
 
-The book is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may copy it, change it, and share your version for noncommercial use. Credit the original and keep the same license.
+The book is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may copy it, change it, and share your version for noncommercial use. Credit the original and keep the same license. The captured sample responses are quoted output from AI models. The author does not claim them. The license covers the choice of samples and the commentary on them.
 
 ## Versions
 
