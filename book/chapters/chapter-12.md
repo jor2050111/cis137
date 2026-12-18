@@ -489,6 +489,18 @@ The `toolkit-starter/` folder in this chapter's data pack holds a clean copy of 
 * A reflection comes from the log. The Ethics Statement covers privacy, ownership, bias, disclosure, and accountability, and accountability always names a person.
 * The Toolkit is what you keep: every template, your filled artifacts, and a README that names the tools you will use next week.
 
+![A marked trail passes a supervisor's check of two email sorting runs before reaching a presentation that reports the counts and limits.](https://jor2050111.github.io/img/cis137/ch12-summary-infographic.png)
+
+[Open the Chapter 12 infographic full size](https://jor2050111.github.io/img/cis137/ch12-summary-infographic.png)
+
+#### The Infographic in Words
+
+Check your numbers before you present them. The Requirements Sheet defines "done." Choose a tool from the Tool Survey. The Work Order calls for sorting 24 help emails.
+
+Follow the Verification Trail to the prompt log. The supervisor checked every label. Run 1 had 21 correct labels, two errors, and one email flagged unsure. Run 2 had 22 correct labels and two errors.
+
+The Ethics Statement covers privacy, ownership, bias, disclosure, and accountability. Who answers for the result? The student recommends another month of testing but reports a small sample and no privacy office approval for real emails.
+
 ### Key Terms
 
 See course glossary for full definitions

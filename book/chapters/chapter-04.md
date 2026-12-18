@@ -474,6 +474,16 @@ A **prompt library** is a shared set of prompt cards that a team keeps, runs, an
 * Read a response against its prompt part by part, then use the remove-one-part test to discover what each part contributed. A part that changed nothing on one run can still guard against a failure you have already observed.
 * A prompt card records a reusable prompt in standard fields, with slots where each new job's facts go. Names and private details stay out of the card and the tool, and a person adds any real name to the finished reply by hand. A prompt library is a team's shared collection of cards, and version 1 holds three to five.
 
+![Five card catalog tabs help you check a dental office parking text that meets the length limit but leaves out the sender.](https://jor2050111.github.io/img/cis137/ch04-summary-infographic.png)
+
+[Open the Chapter 4 infographic full size](https://jor2050111.github.io/img/cis137/ch04-summary-infographic.png)
+
+#### The Infographic in Words
+
+Check the reply against each prompt part. Role sets the dental coordinator's voice. The task was one text to patients. The context covered the parking change but missed the sender. The format fit at 267 characters, under 300. The reply followed both constraints. It added no facts and asked for no reply.
+
+Remove one part, compare replies, and save your prompt card. Use an instruction for a draft or a question for an explanation. Choose completion to finish text and role play to rehearse a talk. Example-led prompts match a style. Standing instructions set chat rules. Keep private details out.
+
 ### Key Terms
 
 See course glossary for full definitions

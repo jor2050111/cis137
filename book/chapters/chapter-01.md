@@ -446,6 +446,18 @@ Mei Lin
 * The generating era put AI into five kinds of tools: chat assistants, image generators, research tools, AI inside everyday apps, and specialized tools. Free tiers are enough for this course. One rule governs every prompt: never enter anything you would not post in public.
 * Every response gets three passes: did it do what I asked, is each claim true, what did it add. Every exchange goes into a prompt log with the prompt, the tool, the model, the date, the response, and your notes, copied exactly. Most runs of one prompt differ in wording and some match, so the log records what you got.
 
+![Three sorting trays show where each type of AI gets its behavior as a rule, a trained model, and a chat assistant handle the same suspicious email.](https://jor2050111.github.io/img/cis137/ch01-summary-infographic.png)
+
+[Open the Chapter 1 infographic full size](https://jor2050111.github.io/img/cis137/ch01-summary-infographic.png)
+
+#### The Infographic in Words
+
+To sort any AI, ask where its behavior comes from. Rules count as AI in this book when they replace a person's judgment. In two AI winters, promises outran results and funding fell. Check today's claims against results.
+
+The rules era began in the 1950s. A rule a person wrote sends mail with "ACCOUNT SUSPENDED" in the subject to Junk. In the learning era (2000s), models learned from labeled mail to score spam. The generating era began in 2017. Generative AI uses learned patterns to explain a possible scam.
+
+Ask only what you'd post publicly. Read each reply three times. Did it do what I asked? Is each claim true? What did it add? Save the exact request, reply, tool, model, date, and notes in your prompt log.
+
 ### Key Terms
 
 See course glossary for full definitions

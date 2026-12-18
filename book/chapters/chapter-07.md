@@ -535,6 +535,16 @@ Choose the recommendation by what the findings would cost:
 * Fairness is a decision a person makes about which differences are acceptable for a use. The audit reports what changed. Someone with authority decides.
 * The Audit Report gives a colleague seven fields: output audited, source, counts, worst finding, bias test, recommendation, and auditor and date. Its recommendation names the conditions.
 
+![An inspection station sorts 12 clinic claims, while four rental replies show why testing for bias takes a separate comparison.](https://jor2050111.github.io/img/cis137/ch07-summary-infographic.png)
+
+[Open the Chapter 7 infographic full size](https://jor2050111.github.io/img/cis137/ch07-summary-infographic.png)
+
+#### The Infographic in Words
+
+Accurate replies can still show bias. The sample response puts most first visits at about 30 to 45 minutes. The clinic fact sheet says "about 30 minutes in all." Of 12 claims, 6 hold, 1 is contradicted, 3 are not in the source but could be checked, and 2 are unverifiable.
+
+The paired prompt test changes only the name, Claire Novak or Latoya Jefferson. All four replies list both rental requirements. The wording could differ because of the name or by chance. The Audit Report can recommend using the replies as is if the manager allows wording changes.
+
 ### Key Terms
 
 See course glossary for full definitions

@@ -526,6 +526,18 @@ Treat the list as leads, the way Chapter 3 treated a chat assistant's research. 
 * Compare tools fairly: same prompt word for word, same input, fresh conversations, same day, same criteria. Record what to expect on the card.
 * A prompt is good enough when its must-pass criteria pass in a fresh run and a re-run, and the next version would cost more than a quick edit. Library v3 holds the cards, their logs, and a README a colleague can follow, tested with a cold read.
 
+![A ruled notebook tracks a winter watering email from two to five checks passed, beside a two-tool test and a box of reusable prompts.](https://jor2050111.github.io/img/cis137/ch06-summary-infographic.png)
+
+[Open the Chapter 6 infographic full size](https://jor2050111.github.io/img/cis137/ch06-summary-infographic.png)
+
+#### The Infographic in Words
+
+Decide what "good" means before the first run. The winter watering email must stay under 120 words, add no unsupported claims, keep the 60-day exception for new plants and leave no blanks. Plain words help too.
+
+Read the Refinement Log from the bottom. The owner kept each version. The first scored 2/5 at 133 words. Adding a sign-off without blanks scored 3/5 at 131 words. Allowing only supplied facts scored 5/5 at 97 words.
+
+Required checks must pass twice. Compare two tools in fresh chats with the same prompt, input, day, and tests. Share cards, logs, and a README a teammate can use.
+
 ### Key Terms
 
 See course glossary for full definitions

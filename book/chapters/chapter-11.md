@@ -562,6 +562,18 @@ The Decision field is where "no AI here" sits beside adopt, extend, and decline,
 * Three tests decide when the answer is no AI here: the input test, the decision test, and the cost test.
 * A pilot runs the same Work Order several times in fresh conversations, scored in counts and minutes. The Selection Decision records the candidates, the pilot, the Use Evaluation, and one of four decisions, with a Why a colleague can check.
 
+![A tailor's tape lines up eight tickets with two tools' results, and a tag for missing review time marks "Extend the pilot" among four equal choices.](https://jor2050111.github.io/img/cis137/ch11-summary-infographic.png)
+
+[Open the Chapter 11 infographic full size](https://jor2050111.github.io/img/cis137/ch11-summary-infographic.png)
+
+#### The Infographic in Words
+
+The job decides whether AI fits. Use the Requirements Sheet to define the job. Sorting morning tickets by hand takes about 15 minutes. Match each requirement to a Tool Survey card. Set the goal and checks in the Work Order.
+
+In each of three runs, Tool A matched the technician's urgency ratings on all eight tickets. Tool B matched seven, marking routine ticket 4 urgent.
+
+The Selection Decision is to extend the pilot because nobody timed the review. Adopt if the tool beats sorting by hand. Decline a tool that fails. Choose "No AI here" if none fits.
+
 ### Key Terms
 
 See course glossary for full definitions

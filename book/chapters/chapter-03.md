@@ -473,6 +473,18 @@ The check takes two minutes. When a manager asks what you shared, this list is y
 * A privacy check lists what goes into a tool and what stays out, and you make it before the paste, never after.
 * Under the US Copyright Office's 2025 guidance, prompts alone do not make you the author of AI output, though your own additions can be yours.
 
+![On an editor's table, redactions protect private details, a county report confirms an AI lead, and three paper strips show what to disclose.](https://jor2050111.github.io/img/cis137/ch03-summary-infographic.png)
+
+[Open the Chapter 3 infographic full size](https://jor2050111.github.io/img/cis137/ch03-summary-infographic.png)
+
+#### The Infographic in Words
+
+You're the editor when AI writes the first draft. Before pasting, replace names and times with labels like [Patient] and [Day/Time]. Save drafts and prompt logs. A detector score alone can't prove AI use.
+
+A lead is only a tip, so open its primary source before you use it in a research brief. The AI's lead 4, "heat-associated deaths," held. Maricopa County Public Health lists yearly reports on heat-related deaths on its "Heat Reports" page. Credit your sources.
+
+Disclose what AI did, what you did, and what you checked. Did everyone agree to this use? Who could it hurt?
+
 ### Key Terms
 
 See course glossary for full definitions

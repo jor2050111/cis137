@@ -16,7 +16,8 @@ not know (admonitions, snippets, Mermaid fences, links between files).
 This script rewrites those once and hands the same text to both formats,
 so the two files cannot drift from each other or from the chapters.
 
-Needs pandoc, Google Chrome, and internet access for the Mermaid library.
+Needs pandoc, Google Chrome, and internet access for the Mermaid library
+and the chapter infographics.
 """
 
 import datetime
@@ -25,6 +26,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +37,11 @@ SITE = "https://jor2050111.github.io/cis137/"
 VERSION = "1.0"
 TITLE = "Artificial Intelligence Fundamentals"
 MERMAID = "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"
+# Chapter infographics live on the course site, where the Canvas pages load
+# the same files. A line that holds only one of them is a picture.
+PICTURE = re.compile(
+    r"!\[([^\]]+)\]\((https://jor2050111\.github\.io/img/cis137/"
+    r"([\w-]+\.png))\)$")
 
 # Order and Part names follow the nav in zensical.toml.
 PARTS = [
@@ -91,6 +98,8 @@ blockquote { margin: 8pt 0; padding: 2pt 12pt;
   padding: 2pt 12pt; margin: 12pt 0; break-inside: avoid; }
 .diagram { text-align: center; break-inside: avoid; margin: 12pt 0; }
 .diagram img, .diagram svg { max-width: 80%; max-height: 6.2in; }
+.picture { text-align: center; break-inside: avoid; margin: 12pt 0; }
+.picture img { max-width: 100%; }
 dt { font-weight: 700; color: #7c3626; margin-top: 8pt;
   break-after: avoid; } dd { margin-left: 16pt; }
 hr { border: 0; border-top: 0.75pt solid #cfc9b8; margin: 18pt 0; }
@@ -122,6 +131,7 @@ class Book:
         self.ids = set()
         self.links = []
         self.diagrams = 0
+        self.pictures = 0
 
     def link(self, current, match):
         """Point a link between two book files at a place in this file."""
@@ -184,6 +194,20 @@ class Book:
         out.write_text(svg, encoding="utf-8")
         return f"::: {{.diagram}}\n![{alt}]({out})\n:::"
 
+    def picture(self, name, alt, url, filename):
+        """Save one infographic beside the book so both files carry it."""
+        self.pictures += 1
+        out = self.work / filename
+        try:
+            with urllib.request.urlopen(url, timeout=60) as reply:
+                data = reply.read()
+        except OSError as problem:
+            sys.exit(f"{name}: could not fetch {url}: {problem}")
+        if not data.startswith(b"\x89PNG"):
+            sys.exit(f"{name}: {url} is not a PNG file")
+        out.write_bytes(data)
+        return f"::: {{.picture}}\n![{alt}]({out})\n:::\n"
+
     def convert(self, name):
         text = (BOOK / f"{name}.md").read_text(encoding="utf-8")
         # The home page repeats the contract that gets its own chapter here.
@@ -202,6 +226,11 @@ class Book:
                 else:
                     out += block
                 i = end + 1
+                continue
+            picture = PICTURE.match(line)
+            if picture:
+                out.append(self.picture(name, *picture.groups()))
+                i += 1
                 continue
             callout = re.match(r'!!! (\w+) "(.+)"', line)
             if callout:
@@ -272,9 +301,12 @@ def main():
         if missing:
             sys.exit(f"links with no target: {missing}")
         print(f"{len(book.links)} internal links, "
-              f"{book.diagrams} diagrams")
+              f"{book.diagrams} diagrams, {book.pictures} pictures")
         source = work / "book.md"
-        source.write_text("\n\n".join(body), encoding="utf-8")
+        whole = "\n\n".join(body)
+        if re.search(r"!\[[^\]]*\]\(https?://", whole):
+            sys.exit("a picture on the web was not saved into the book")
+        source.write_text(whole, encoding="utf-8")
         note = (f"Version {VERSION}, built {today:%B} {today.day}, "
                 f"{today.year}. AI tools change faster than any file. The "
                 f"current version is always at {SITE}")

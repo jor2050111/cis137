@@ -480,6 +480,18 @@ These skills point ahead. CIS144 builds agents and runs AI-driven analytics, and
 * A real report can still be the wrong source for a sentence. Check what a number counts before you paste it.
 * The Memo puts the recommendation in its first sentence, gives one paragraph per factor with its number and source, says what we do not know, and names one next step.
 
+![A five-pan scale sits above a tally of 30 tutoring summaries and a memo that checks a claim about AI use.](https://jor2050111.github.io/img/cis137/ch09-summary-infographic.png)
+
+[Open the Chapter 9 infographic full size](https://jor2050111.github.io/img/cis137/ch09-summary-infographic.png)
+
+#### The Infographic in Words
+
+AI can draft a summary, but you answer for it. The Use Evaluation covers tool and setup costs, time saved after checking, the cost of one error, risk, and changes to people's jobs. A parent could lose trust.
+
+In a tutoring center pilot, 22 light edits saved about 5 minutes each. Nobody timed 6 rewrites. Two drafts were caught naming a skill the student never practiced.
+
+Open your memo with a recommendation to adopt, extend the pilot, or decline. Check the primary source. The claim "88 percent of organizations use AI" holds only for the executives surveyed.
+
 ### Key Terms
 
 See course glossary for full definitions

@@ -496,6 +496,18 @@ All six items appear, each with an example a teller would recognize, and the clo
 * Under the Copyright Office's 2025 guidance, prompts alone do not make you an author. Your own additions can be protected. Training on copyrighted works is a fair use question that courts decide case by case.
 * An AI Use Policy has seven sections in order: Purpose, Approved tools, What never goes in, Review before use, Disclosure, Who to ask, and Review date. Label each rule with its kind, and cite a law only after you have read it.
 
+![Four binders sort rules by kind above an open AI Use Policy that flags the disclosure question missing from a parks department draft.](https://jor2050111.github.io/img/cis137/ch08-summary-infographic.png)
+
+[Open the Chapter 8 infographic full size](https://jor2050111.github.io/img/cis137/ch08-summary-infographic.png)
+
+#### The Infographic in Words
+
+Each policy section answers a question. Law carries penalties. Which risk tier applies? Policy sets your organization's rules. Voluntary guidance helps you Govern, Map, Measure, and Manage risk. Ethics adds five principles, like honesty and consent.
+
+Protect student and health records. Check your plan's data policy and terms for storage, training, and deletion. For copyright, identify what you created.
+
+The parks department's 269-word AI Use Policy covers Purpose, Approved tools, What never goes in, Review before use, Disclosure, Who to ask, and Review date. Disclosure missed a question about honesty. When do we tell residents AI helped?
+
 ### Key Terms
 
 See course glossary for full definitions

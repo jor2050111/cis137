@@ -493,6 +493,18 @@ That predicts its failures, starting with text inside a generated image, which o
 * The verify habit has four steps. Extract the claims, find a source for each, and mark each one Holds, Contradicted, or Not in source. Then report what held, what did not, and what was left out.
 * Image and multimodal models fail the same way, because they produce what is likely. Check an image against a list of what the prompt required.
 
+![A rail shows nine tokens inside a context window, a die represents chance, and a checklist pairs four errors with ways to catch them.](https://jor2050111.github.io/img/cis137/ch02-summary-infographic.png)
+
+[Open the Chapter 2 infographic full size](https://jor2050111.github.io/img/cis137/ch02-summary-infographic.png)
+
+#### The Infographic in Words
+
+AI predicts the next word. You check the facts. The model learns patterns from training data. Your prompt gives instructions. Chance can affect the next token, a piece of text. The model sees only what fits in its context window. The rail shows one possible nine-token split for "The technician reconnected 22 workstations." Many image models start from static and refine it into a picture.
+
+Look up details the model may have guessed. Use newer sources for stale facts. Compare shortened answers with the original for omissions. Ratings can reward agreement under pressure. Go back to a source, not the model.
+
+List each claim. Find its source. Mark Holds, Contradicted or Not in source. Report results and gaps.
+
 ### Key Terms
 
 See course glossary for full definitions

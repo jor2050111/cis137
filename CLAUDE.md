@@ -654,6 +654,16 @@ one Mermaid diagram. Rules for both: `docs/style-guide.md`.
 - Use relative paths from project root
 - Include descriptive alt text
 - Naming: `ch[NN]-[description].png`
+- One exception to the relative path (Fable's choice on 2026-12-18, the
+  day Mr. Vega approved the infographics for the book): each chapter's
+  summary infographic loads from
+  `https://jor2050111.github.io/img/cis137/chNN-summary-infographic.png`,
+  the same file the Canvas summary page shows. It sits after the Key
+  Concepts bullets in N.5, then a full-size link, then
+  `#### The Infographic in Words`. The alt text and the words come from
+  co-professor, `01-teaching/11-cis137-ai-fundamentals/infographics/chNN-alt.md`.
+  When a picture or its words change there, change the chapter too, then
+  rebuild the PDF and EPUB
 
 **Tables:**
 

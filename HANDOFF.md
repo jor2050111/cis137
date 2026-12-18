@@ -1,11 +1,51 @@
 # CIS137 Textbook: HANDOFF
 
-**Last updated:** 2026-12-18 (invented names changed by one scripted sweep, see the next section. Before that: 2026-12-16, night, the December revision: the December 9 review worked through, vendor and legal facts refreshed, three outside-style reads answered, new front pages, PDF and EPUB editions, a live data pack. Before that: 2026-12-09, the independent review)
+**Last updated:** 2026-12-18, afternoon (four open decisions settled and chapters 10 to 12 approved, see the next section. Before that, the same day: invented names changed by one scripted sweep. Before that: 2026-12-16, night, the December revision: the December 9 review worked through, vendor and legal facts refreshed, three outside-style reads answered, new front pages, PDF and EPUB editions, a live data pack. Before that: 2026-12-09, the independent review)
 **Repo:** https://github.com/jor2050111/cis137
 **Live site:** https://jor2050111.github.io/cis137/
 **Task list:** cis137-fall27 (`export CLAUDE_CODE_TASK_LIST_ID=cis137-fall27`; the term is HQ Decision "First offering term")
 **HQ:** Project recu4GSoXTE381m4m, Context recQcWyyt9Sj7Gr5r, Task recTFTaVUmjkeeoOP, Decisions D10-D15 (ids in the Stand-down section)
 **Brief:** `docs/starter-prompt.md` (moved from the root once the scaffold matched the family layout)
+
+## What was done (2026-12-18, afternoon): four open decisions settled
+
+Mr. Vega answered the thirteen open decisions in the "CIS137 open
+decisions" thread (co-professor,
+`01-teaching/11-cis137-ai-fundamentals/cis137-open-decisions.md`). Four
+of them touch this repo.
+
+* **He approved chapters 10 to 12.** His words: "those are good to go
+  also." All twelve chapters are approved as written.
+* **Decision 1:** `book/about-this-book.md` has a new section, "How this
+  book was made." His change to the wording: the capture logs are
+  "available on request," with no link. The logs still sit in this
+  public repo at `docs/execution-logs/`, because
+  `tools/check_samples_vs_log.py` reads them. Moving them is his call,
+  and he has not asked for it.
+* **Decision 2:** `LICENSE` no longer claims the captured sample
+  responses. It covers the choice of samples and the commentary.
+* **Decision 3:** the About page tells instructors to ask the author for
+  the answer keys from a school email address.
+* **Decision 4:** every chapter's N.5 shows its summary infographic after
+  the Key Concepts bullets, with a full-size link and "The Infographic in
+  Words" under it. That is the layout of the Canvas summary page. The
+  picture loads from `https://jor2050111.github.io/img/cis137/`, so the
+  book and Canvas share one file. One scripted sweep with asserts wrote
+  all twelve from co-professor's `infographics/chNN-alt.md`, with curly
+  quotes made straight. `CLAUDE.md` records the exception under Images.
+* `tools/build_downloads.py` saves each infographic into the PDF and the
+  EPUB (12 pictures, PDF 7.4 MB, EPUB 4.1 MB). It stops if a picture on
+  the web is left unsaved.
+* Checks, before and after: structure 0 errors, no new long sentence,
+  style 0 hits, key terms and samples against logs the same, site build
+  clean. Flesch moved 0.4 at most in any chapter.
+* The Mac Studio had no `.venv`. Made there with
+  `uv venv --python 3.12 .venv`, then
+  `uv pip install --python .venv/bin/python -r requirements-docs.txt textstat`.
+
+**Raised with him, not acted on:** `LICENSE` still covers "the figures."
+The infographics were drawn by Codex and live in the github.io repo, not
+here.
 
 ## What was done (2026-12-18): invented names changed
 

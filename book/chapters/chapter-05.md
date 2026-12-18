@@ -538,6 +538,18 @@ The team knows two facts the prompt leaves out. Copperwind adds someone to a sha
 * The Output Checklist scores every response on five checks: did it do the task, right shape, every claim traceable, nothing added, and tone fits the audience. Quote the line behind each mark.
 * The repair method is diagnose, change one thing, and compare. One change per run is what lets you attribute a gain, and library v2 records the strategies on every card.
 
+![On a nine-switch bench, the examples switch links two library reminders to a new message that matches their style and drops an extra promise.](https://jor2050111.github.io/img/cis137/ch05-summary-infographic.png)
+
+[Open the Chapter 5 infographic full size](https://jor2050111.github.io/img/cis137/ch05-summary-infographic.png)
+
+#### The Infographic in Words
+
+Change one thing in your prompt. Then compare. The Prompt Strategy Checklist covers specificity and context, examples (few-shot), output structure, step-by-step reasoning requests, decomposition, persona and audience framing, grounding, clarifying questions first, and negative constraints and guardrails.
+
+A 29-word library reminder added a promise that people could take seeds home. With two examples in the prompt, the next answer matched the library's style and dropped that promise. Record strategy 2 under Strategies used on the prompt card.
+
+Score both answers with the Output Checklist. Check the task, shape, source for each claim, additions, and tone. Quote the line behind each score.
+
 ### Key Terms
 
 See course glossary for full definitions

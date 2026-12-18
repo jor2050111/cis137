@@ -495,6 +495,20 @@ The Tool Survey goes in your Toolkit, the set of tools you keep, which Chapter 1
 * One run is a lead. Close results get a second fresh run before you rank.
 * The survey stays current through dates on every fact, a review date, and re-test triggers. A tool can check a card for completeness. Only the vendor's page settles currency.
 
+![Two lanes share six checks, and the shelter example shows why a tool that passed the keyboard test still failed on accessibility.](https://jor2050111.github.io/img/cis137/ch10-summary-infographic.png)
+
+[Open the Chapter 10 infographic full size](https://jor2050111.github.io/img/cis137/ch10-summary-infographic.png)
+
+#### The Infographic in Words
+
+Give both tools the same task, prompt, inputs, and criteria on the same day. Start fresh chats with memory and custom instructions off.
+
+Check capability, accuracy on your task, cost, privacy and data policy, accessibility, and integration. Use one Comparison Matrix per task. Rank tools by counts. Run both again if the counts are close.
+
+At the animal shelter, Tool D passed the keyboard test. The screen reader called the send button only "button." Tool D was out.
+
+Record the AI type, such as generative, on the Tool Survey card. Date each fact. Test new models right away.
+
 ### Key Terms
 
 See course glossary for full definitions

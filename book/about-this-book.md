@@ -20,10 +20,18 @@ The book is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/license
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| 1.0 | December 2026 | First release for students. Every chapter corrected after an independent review. Vendor and legal facts rechecked. New Getting Started page, a route for students who cannot open a second tool, and diagrams. |
+| 1.0 | December 2026 | First release for students. Every chapter corrected after an independent review. Vendor and legal facts rechecked. New Getting Started page, a route for students who cannot open a second tool, diagrams, and a summary infographic in every chapter. |
 | Draft | October 2026 | Twelve chapters written and reviewed. |
 
 Small corrections go live as they are made. The [full record of changes](https://github.com/jor2050111/cis137/commits/main) is public.
+
+## How this book was made
+
+Chapter 3 asks you to say what the AI did, what you did, and what you checked. Here is the same statement for this book.
+
+* **What AI did.** Claude drafted and revised the chapters, labs, and slides to the author's specifications. Codex drew the slide pictures and the chapter infographics. Codex and Gemini reviewed drafts. Every sample response came from Claude models, and the capture logs are available on request.
+* **What the author did.** Jorge Vega set the design, the level, and the rules every chapter follows. He ruled on open questions and reviewed all twelve chapters.
+* **What was checked.** Laws, studies, and figures were opened at the source and dated. Sample responses were matched to their logs. Worked counts were recounted.
 
 ## How the facts stay current
 
@@ -53,7 +61,7 @@ If a box no longer matches your screen, the vendor's page wins. [File a correcti
 The book aims to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at Level AA.
 
 * Every page uses real headings, tables with header rows, and link text that says where the link goes.
-* Every diagram has the same information in the text beside it.
+* Every diagram and infographic has the same information in the text beside it.
 * No lab requires you to see an image or hear a recording. Each one that uses them gives an equal route.
 * The whole book works with a keyboard, and it has a light and a dark theme.
 
@@ -67,6 +75,7 @@ If something in the book does not work for you, tell your instructor, or [file a
 * **Schedule:** chapters never name a week or a due date. The four Parts fit courses of 9 to 16 weeks.
 * **Order:** chapters build on each other in skill, and every lab supplies its own files. A student never needs saved work from an earlier chapter to finish one.
 * **Grading:** every lab uses one [rubric](skills-lab-rubric.md). You set the points.
+* **Answer keys:** ask the author for them from a school email address.
 * **Tools:** your syllabus names them. Choose at least two your students can reach for free, including one that admits students under 18.
 
 ### Using one chapter alone
