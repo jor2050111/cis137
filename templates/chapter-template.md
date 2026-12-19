@@ -10,8 +10,10 @@ Replace these placeholder tokens before authoring:
 
 This course has no executable code. A worked example is a prompt and
 its sample response, both in `text` fences. Capture every sample
-response from a real run, label it as a sample, and log the tool and
-date in docs/execution-logs/. Never invent a response.
+response from a real run and label it as a sample. Record the tool
+and date in the chapter log under
+co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/.
+The folder is private. The logs are shared on request.
 -->
 
 # Chapter N: [Descriptive Title]
@@ -303,7 +305,9 @@ COURSE-SPECIFIC REQUIREMENTS (adapt each to web-based generative AI tools (chat 
 * Tone matched to community college students in their first AI course
 * Split prose sentences before they reach 35 words
 * Every sample response captured from a real run, labeled as a
-  sample, and logged in docs/execution-logs/
+  sample, and recorded in the chapter log under
+  `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request.
 * Tool names only in `!!! note "Tool check"` callouts, never in MLOs
   or glossary definitions
 * Follow the course style guide (docs/style-guide.md)

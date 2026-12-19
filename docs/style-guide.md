@@ -83,10 +83,11 @@ Language and tool rules the core delegates to the course guide.
   decision labels inside the prompt fence.
 * **Real output only:** every sample response and every Fix It output
   is captured from a real run. Record the
-  tool, the model, the date, and the full response in
-  `docs/execution-logs/chapter-NN-responses.md`. Never invent, edit,
-  or "improve" a response. If a response is too long, trim it and mark
-  the cut.
+  tool, the model, the date, and the full response in the chapter log
+  (`chapter-NN-responses.md`) under
+  `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request. Quote the response
+  verbatim. If it is too long, trim it and mark the cut.
 * **Naming scheme:** prompts in a log are labeled `Prompt 1`,
   `Prompt 2`, and so on, in the order sent. Starter files use
   kebab-case (`support-reply-brief.txt`). Lab deliverables are named

@@ -18,10 +18,9 @@ of them touch this repo.
   also." All twelve chapters are approved as written.
 * **Decision 1:** `book/about-this-book.md` has a new section, "How this
   book was made." His change to the wording: the capture logs are
-  "available on request," with no link. The logs still sit in this
-  public repo at `docs/execution-logs/`, because
-  `tools/check_samples_vs_log.py` reads them. Moving them is his call,
-  and he has not asked for it.
+  "available on request," with no link. Later that day, Mr. Vega
+  directed the move to `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request.
 * **Decision 2:** `LICENSE` no longer claims the captured sample
   responses. It covers the choice of samples and the commentary.
 * **Decision 3:** the About page tells instructors to ask the author for
@@ -1195,7 +1194,9 @@ python3 tools/check_sentence_length.py book/chapters/chapter-01.md
 
 Read `CLAUDE.md`, then `docs/part-structure.md`, then
 `docs/CIS137_CLOs.md`. Every sample AI response in a chapter is
-captured from a real run and logged in `docs/execution-logs/`.
+captured from a real run. The logs live in
+`co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+The folder is private. The logs are shared on request.
 
 ## Stand-down (2026-10-21)
 

@@ -67,7 +67,9 @@ canonical copy lives outside this repository.
 ### Rule 2. Every sample response is a logged capture, never edited
 
 Each prompt and sample response in the book came from a real run of a
-named tool, and the run is logged in `docs/execution-logs/`. A capture
+named tool. The capture logs live in
+`co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+The folder is private. The logs are shared on request. A capture
 may be trimmed to the lines the lesson needs, with `[...]` marking a
 cut. Nothing else in it changes, not even a typo.
 
@@ -106,13 +108,18 @@ district's.
 
 ## Checks to run before a pull request
 
-From the repository root, with `NN` as the two-digit chapter number:
+Run these checks from the repository root. Replace `NN` with the
+two-digit chapter number and `/path/to` with the parent of your
+`co-professor` checkout. Request the chapter log if you need access.
+Point `capture_logs` at the folder that holds it.
 
 ```bash
 python3 tools/check_course_structure.py book/chapters/chapter-NN.md
 python3 tools/check_style.py book/chapters/chapter-NN.md
 python3 tools/check_sentence_length.py book/chapters/chapter-NN.md
-python3 tools/check_samples_vs_log.py book/chapters/chapter-NN.md docs/execution-logs/chapter-NN-responses.md
+capture_logs="/path/to/co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs"
+python3 tools/check_samples_vs_log.py book/chapters/chapter-NN.md \
+    "$capture_logs/chapter-NN-responses.md"
 python3 tools/check_key_terms.py book/chapters/chapter-NN.md book/glossary.md
 python3 tools/check_readability.py
 ```

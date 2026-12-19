@@ -1,7 +1,9 @@
 #!/bin/bash
 # Capture one real chat-assistant response for a CIS137 worked example.
 #
-# Provenance (record this in docs/execution-logs/chapter-NN-responses.md):
+# Record this provenance in chapter-NN-responses.md in the folder below.
+# co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/
+# The folder is private. The logs are shared on request.
 #   Claude (Anthropic), Sonnet, run through the Claude Code CLI in print
 #   mode with no tools, a plain-assistant system prompt, no settings or
 #   instruction files loaded, from a clean working directory, as a fresh

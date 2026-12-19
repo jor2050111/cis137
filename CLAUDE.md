@@ -498,8 +498,9 @@ properties). Rebuild the data pack with the command documented in
 
 **All worked examples (a prompt and its sample response) must:**
 
-- Be real: every sample response is captured from a run and logged in
-  `docs/execution-logs/`, never invented or edited
+- Capture every sample response from a real run and record it in the
+  chapter log under `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request. Keep the response verbatim.
 - Be concise: the shortest prompt that teaches the decision, and a
   response trimmed with `[...]` to the lines the lesson needs
 - Be self-contained: every fact the model needs sits inside the prompt,
@@ -531,8 +532,10 @@ settings) lives in a `!!! note "Tool check"` admonition that names the
 month it was verified, so it can be refreshed without touching the
 lesson. MLOs, competencies, and glossary definitions never name a
 vendor. The course tool roster is `docs/tool-roster.md` (HQ Decision
-"Tool roster"). Capture every sample response from a real run, note
-the tool and date in `docs/execution-logs/`, and label the response as
+"Tool roster"). Capture every sample response from a real run. Record
+the tool and date in the chapter log under
+`co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+The folder is private. The logs are shared on request. Label the response as
 a sample in the chapter.
 
 ### Summary and Retrieval Format
@@ -581,8 +584,10 @@ chapter instead of retrofitting them. Summary:
   Never Predict/Run/Explain inside a Fix It. In this course the
   "broken code" is a prompt that fails and its REAL captured output:
   a response that invents a fact, ignores a constraint, answers the
-  wrong question, or refuses. Capture it from a real run, note the
-  tool and date in `docs/execution-logs/`, and paste the relevant
+  wrong question, or refuses. Capture it from a real run. Record the
+  tool and date in the chapter log under
+  `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request. Paste the relevant
   lines in a `text` fence. Never invent an output. At least one Fix
   It in the book is a silent failure (fluent, confident, wrong).
 * **Fading:** one TIY per chapter is a completion problem in chapters
@@ -725,7 +730,9 @@ one Mermaid diagram. Rules for both: `docs/style-guide.md`.
    - Create summary and review questions
 
 4. **Quality checks:**
-   - Verify every sample response matches its entry in docs/execution-logs/
+   - Verify every sample response against the chapter log under
+     `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+     The folder is private. The logs are shared on request.
    - Check terminology against glossary
    - Ensure learning objectives are measurable at the course's target Bloom's levels
    - Confirm heading hierarchy is correct
@@ -828,7 +835,9 @@ Before considering a chapter complete, verify:
 **Content Quality:**
 
 - [ ] Second-person voice ("you") used throughout
-- [ ] Every sample response was captured from a real run, is labeled as a sample, and is logged in docs/execution-logs/
+- [ ] Every sample response is labeled and matches a real run in the
+  chapter log under `co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs/`.
+  The folder is private. The logs are shared on request.
 - [ ] Prompts and responses sit in `text` fences, never in a language fence
 - [ ] Exactly one Fix It N.1 block (Symptom/Diagnose/Repair/Verify, real captured output, no Predict/Run/Explain inside)
 - [ ] Subgoal step labels on the two flagship worked examples name decisions, not wording

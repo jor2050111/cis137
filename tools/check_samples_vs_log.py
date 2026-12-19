@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify every shown sample AI response is in the chapter's execution log.
+r"""Verify every shown sample AI response is in the chapter's execution log.
 
 Finds each ``text`` fence (three or more backticks) that follows a
 "Sample response (captured ..." label, a "Sample output from the last
@@ -12,8 +12,12 @@ and checks that every non-blank line of the fence, other than a
 -----" and "----- Response ends -----" markers the same way.
 
 Usage:
-    check_samples_vs_log.py book/chapters/chapter-02.md \
-        docs/execution-logs/chapter-02-responses.md [packet files ...]
+    capture_logs="/path/to/co-professor/01-teaching/11-cis137-ai-fundamentals/textbook-capture-logs"
+    python3 tools/check_samples_vs_log.py book/chapters/chapter-02.md \
+        "$capture_logs/chapter-02-responses.md" [packet files ...]
+
+The folder is private. The logs are shared on request. If you have a
+copy of the log, pass its path as the second argument.
 
 Exit 0 when every line of every file matches.
 """
@@ -50,7 +54,13 @@ def main() -> int:
     if len(sys.argv) < 3:
         print(__doc__)
         return 2
-    log = Path(sys.argv[2]).read_text(encoding="utf-8")
+    log_path = Path(sys.argv[2])
+    try:
+        log = log_path.read_text(encoding="utf-8")
+    except (OSError, UnicodeError) as error:
+        print(f"Cannot read capture log {log_path}.\n"
+              f"{error}", file=sys.stderr)
+        return 2
     total_bad = 0
     for name in [sys.argv[1]] + sys.argv[3:]:
         path = Path(name)
